@@ -1,0 +1,58 @@
+name: APK 2
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch or tag of the private repository to build (empty = aniketai/admiring-meitner-rbi7hn)
+        required: false
+permissions:
+  contents: write
+env:
+  PYQ_DIR: ${{ secrets.PYQ_DIR }}
+  SOURCE_REPO: ${{ secrets.SOURCE_REPO }}
+  M1: ${{ secrets.M1 }}
+  M2: ${{ secrets.M2 }}
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ${{ env.PYQ_DIR }}/app
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ secrets.SOURCE_REPO }}
+          ref: ${{ github.event.inputs.ref || 'aniketai/admiring-meitner-rbi7hn' }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python ../pipeline/validate.py
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: subosito/flutter-action@v2
+        with: { channel: stable, cache: true }
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+      - name: Signing (optional)
+        env:
+          KEYSTORE: ${{ secrets.PYQ_KEYSTORE_BASE64 }}
+          STORE_PW: ${{ secrets.PYQ_KEYSTORE_PASSWORD }}
+          ALIAS: ${{ secrets.PYQ_KEY_ALIAS }}
+          KEY_PW: ${{ secrets.PYQ_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE" ]; then
+            echo "$KEYSTORE" | base64 -d > android/upload.jks
+            printf 'storeFile=../upload.jks\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' "$STORE_PW" "$ALIAS" "$KEY_PW" > android/key.properties
+          fi
+      - run: echo "BUILD_NUMBER=$(( ($(date -u +%s) - 1790000000) / 60 ))" >> $GITHUB_ENV
+      - run: flutter build apk --release --build-number=$BUILD_NUMBER
+      - name: Attach the APK to a release in the private repository
+        env:
+          GH_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+        run: |
+          cp build/app/outputs/flutter-apk/app-release.apk "apk2-$BUILD_NUMBER.apk"
+          gh release create "apk2-build-$BUILD_NUMBER" --repo "$SOURCE_REPO" --prerelease \
+            --title "APK 2 build $BUILD_NUMBER" --notes "Test APK." "apk2-$BUILD_NUMBER.apk"
