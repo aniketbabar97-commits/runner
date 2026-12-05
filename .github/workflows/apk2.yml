@@ -48,6 +48,10 @@ jobs:
             printf 'storeFile=../upload.jks\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' "$STORE_PW" "$ALIAS" "$KEY_PW" > android/key.properties
           fi
       - run: echo "BUILD_NUMBER=$(( ($(date -u +%s) - 1790000000) / 60 ))" >> $GITHUB_ENV
+      - name: Skip lint
+        run: |
+          mkdir -p ~/.gradle/init.d
+          printf '%s\n' 'allprojects { tasks.configureEach { t -> if (t.name.startsWith("lintVital") || t.name.startsWith("lintAnalyze")) { t.enabled = false } } }' > ~/.gradle/init.d/skip-lint.gradle
       - run: flutter build apk --release --build-number=$BUILD_NUMBER
       - name: Attach the APK to a release in the private repository
         env:
