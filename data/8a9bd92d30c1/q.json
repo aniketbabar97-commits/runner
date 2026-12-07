@@ -1,5 +1,5 @@
 {
- "version": 202611201017,
+ "version": 202612070351,
  "fixes": [
   {
    "id": "rp-mat-g204516",
@@ -23,6 +23,75 @@
    "a": 0,
    "e_hi": "छूट की गणना हमेशा वस्तु पर छपे अंकित मूल्य (Marked Price) पर की जाती है। लाभ और हानि का प्रतिशत क्रय मूल्य पर निकाला जाता है (विक्रय मूल्य पर नहीं), और विक्रय मूल्य क्रय मूल्य से तभी अधिक होता है जब लाभ हो।",
    "e_en": "Discount is always calculated on the marked price printed on the item. Profit and loss percentages are worked out on the cost price (not the selling price), and the selling price is higher than the cost price only when there is a profit."
+  },
+  {
+   "id": "rp-rea-o01485",
+   "s": "reasoning",
+   "t": "blood_relations",
+   "d": 2,
+   "q_hi": "A, B, C और D एक ही परिवार के हैं। A और B पति-पत्नी हैं। C का A से मामा का संबंध है। D, C की बहन है। D का A से क्या संबंध है?",
+   "q_en": "A, B, C and D belong to the same family. A and B are husband and wife. C is the maternal uncle of A. D is C's sister. What is D's relation to A?",
+   "o_hi": [
+    "मौसी",
+    "मामा की पत्नी",
+    "परदादा की पत्नी",
+    "चाची की बहन"
+   ],
+   "o_en": [
+    "Maternal Aunt",
+    "Maternal Uncle's wife",
+    "Great-grandmother",
+    "Aunt's sister"
+   ],
+   "a": 0,
+   "e_hi": "C, A का मामा (माँ का भाई) है। D, C की बहन है, यानी A की माँ की बहन। माँ की बहन को मौसी कहा जाता है। अतः D, A की मौसी है।",
+   "e_en": "C is A's maternal uncle. D is C's sister. The sister of one's maternal uncle is the maternal aunt. Therefore, D is A's maternal aunt."
+  },
+  {
+   "id": "rp-rea-s00157",
+   "s": "reasoning",
+   "t": "blood_relations",
+   "d": 1,
+   "q_hi": "माँ के भाई को क्या कहा जाता है?",
+   "q_en": "What is the term for your mother's brother?",
+   "o_hi": [
+    "पिता",
+    "चाची",
+    "भैया",
+    "मामा"
+   ],
+   "o_en": [
+    "father",
+    "aunt",
+    "brother",
+    "maternal uncle"
+   ],
+   "a": 3,
+   "e_hi": "माँ के भाई को मामा कहा जाता है।",
+   "e_en": "Your mother's brother is called a maternal uncle (mama)."
+  },
+  {
+   "id": "rp-rea-s00172",
+   "s": "reasoning",
+   "t": "blood_relations",
+   "d": 2,
+   "q_hi": "यदि किसी का कोई भाई-बहन नहीं है, तो उसकी माँ के भाई का उससे क्या संबंध है?",
+   "q_en": "If a person has no siblings, what is the relation of their mother’s brother to them?",
+   "o_hi": [
+    "मामा",
+    "भतीजा",
+    "पिता",
+    "चाची"
+   ],
+   "o_en": [
+    "Maternal uncle",
+    "Niece",
+    "Father",
+    "Aunt"
+   ],
+   "a": 0,
+   "e_hi": "माँ के भाई को मामा कहा जाता है।",
+   "e_en": "The brother of one's mother is a maternal uncle (mama)."
   }
  ]
 }
