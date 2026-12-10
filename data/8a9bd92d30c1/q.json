@@ -1,5 +1,5 @@
 {
- "version": 202612071603,
+ "version": 202612101545,
  "fixes": [
   {
    "id": "rp-mat-g204516",
@@ -69,6 +69,29 @@
    "a": 0,
    "e_hi": "C, A का मामा (माँ का भाई) है। D, C की बहन है, यानी A की माँ की बहन। माँ की बहन को मौसी कहा जाता है। अतः D, A की मौसी है।",
    "e_en": "C is A's maternal uncle. D is C's sister. The sister of one's maternal uncle is the maternal aunt. Therefore, D is A's maternal aunt."
+  },
+  {
+   "id": "rp-rea-r03208",
+   "s": "reasoning",
+   "t": "coding_decoding",
+   "d": 3,
+   "q_hi": "एक निश्चित कूट भाषा में 'GIRL' को 'OQZT' लिखा जाता है, तो उसी भाषा में 'BOY' को क्या लिखा जाएगा?",
+   "q_en": "In a certain code language, 'GIRL' is coded as 'OQZT', how will 'BOY' be coded in that language?",
+   "o_hi": [
+    "JWG",
+    "JWP",
+    "IXP",
+    "HWQ"
+   ],
+   "o_en": [
+    "JWG",
+    "JWP",
+    "IXP",
+    "HWQ"
+   ],
+   "a": 0,
+   "e_hi": "प्रत्येक अक्षर को 8 स्थान आगे खिसकाया जाता है (+8, वर्णमाला चक्र सहित): G+8=O, I+8=Q, R+8=Z, L+8=T। इसी नियम से BOY: B+8=J, O+8=W, Y+8=G (25+8=33, चक्र: 33-26=7=G)।",
+   "e_en": "Each letter is shifted forward by 8 positions (+8, wrapping around the alphabet): G+8=O, I+8=Q, R+8=Z, L+8=T. Applying the same rule to BOY: B+8=J, O+8=W, Y+8=G (25+8=33, wrapping: 33-26=7=G)."
   },
   {
    "id": "rp-rea-s00157",
