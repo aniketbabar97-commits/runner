@@ -1,5 +1,5 @@
 {
- "version": 202612101545,
+ "version": 202612111936,
  "fixes": [
   {
    "id": "rp-mat-g204516",
@@ -23,6 +23,29 @@
    "a": 0,
    "e_hi": "छूट की गणना हमेशा वस्तु पर छपे अंकित मूल्य (Marked Price) पर की जाती है। लाभ और हानि का प्रतिशत क्रय मूल्य पर निकाला जाता है (विक्रय मूल्य पर नहीं), और विक्रय मूल्य क्रय मूल्य से तभी अधिक होता है जब लाभ हो।",
    "e_en": "Discount is always calculated on the marked price printed on the item. Profit and loss percentages are worked out on the cost price (not the selling price), and the selling price is higher than the cost price only when there is a profit."
+  },
+  {
+   "id": "rp-rea-j02104",
+   "s": "reasoning",
+   "t": "coding_decoding",
+   "d": 2,
+   "q_hi": "यदि 'APPLE' को 'ZKKOV' लिखा जाता है, तो 'ORANGE' को कैसे लिखा जाएगा?",
+   "q_en": "If 'APPLE' is written as 'ZKKOV', how will 'ORANGE' be written?",
+   "o_hi": [
+    "LIZMVT",
+    "LIZMTU",
+    "LIZMTV",
+    "LIZMVU"
+   ],
+   "o_en": [
+    "LIZMVT",
+    "LIZMTU",
+    "LIZMTV",
+    "LIZMVU"
+   ],
+   "a": 2,
+   "e_hi": "यहाँ विपरीत अक्षरों (Opposite pairs) का प्रयोग हुआ है। A-Z, P-K, L-O, E-V। अतः O-L, R-I, A-Z, N-M, G-T, E-V होगा।",
+   "e_en": "Opposite letters are used here. A-Z, P-K, L-O, E-V. Therefore, O-L, R-I, A-Z, N-M, G-T, E-V."
   },
   {
    "id": "rp-rea-j02186",
