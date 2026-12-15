@@ -1,5 +1,5 @@
 {
- "version": 202612111936,
+ "version": 202612151300,
  "fixes": [
   {
    "id": "rp-mat-g204516",
@@ -23,6 +23,29 @@
    "a": 0,
    "e_hi": "छूट की गणना हमेशा वस्तु पर छपे अंकित मूल्य (Marked Price) पर की जाती है। लाभ और हानि का प्रतिशत क्रय मूल्य पर निकाला जाता है (विक्रय मूल्य पर नहीं), और विक्रय मूल्य क्रय मूल्य से तभी अधिक होता है जब लाभ हो।",
    "e_en": "Discount is always calculated on the marked price printed on the item. Profit and loss percentages are worked out on the cost price (not the selling price), and the selling price is higher than the cost price only when there is a profit."
+  },
+  {
+   "id": "rp-rea-j01618",
+   "s": "reasoning",
+   "t": "alphabet_test",
+   "d": 2,
+   "q_hi": "विषम अक्षर समूह की पहचान करें: ए. BD, बी. FH, सी. KM, डी. PR",
+   "q_en": "Identify the odd letter group: A. BD, B. FH, C. KM, D. PR",
+   "o_hi": [
+    "BD",
+    "FH",
+    "KM",
+    "PR"
+   ],
+   "o_en": [
+    "BD",
+    "FH",
+    "KM",
+    "PR"
+   ],
+   "a": 2,
+   "e_hi": "चारों समूहों में दोनों अक्षरों के बीच एक अक्षर का अंतर है (BD में C, FH में G, KM में L, PR में Q)। फ़र्क अक्षरों के क्रमांक में है: B=2, D=4; F=6, H=8; P=16, R=18 सभी सम संख्याएँ हैं, जबकि K=11, M=13 विषम संख्याएँ हैं। इसलिए KM विषम है।",
+   "e_en": "In all four groups there is a gap of one letter between the two letters (C in BD, G in FH, L in KM, Q in PR). The difference is in the letter positions: B=2, D=4; F=6, H=8; P=16, R=18 are all even numbers, while K=11, M=13 are odd numbers. So KM is the odd one out."
   },
   {
    "id": "rp-rea-j02104",
