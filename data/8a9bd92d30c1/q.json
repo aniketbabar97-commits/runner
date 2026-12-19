@@ -1,6 +1,75 @@
 {
- "version": 202612151300,
+ "version": 202612191723,
  "fixes": [
+  {
+   "id": "rp-mat-g204127",
+   "s": "maths",
+   "t": "trigonometry",
+   "d": 3,
+   "q_hi": "यदि एक सीढ़ी दीवार के साथ 60 डिग्री का कोण बनाती है और सीढ़ी का निचला हिस्सा दीवार से 5 मीटर दूर है, तो सीढ़ी की लंबाई क्या है?",
+   "q_en": "If a ladder makes an angle of 60 degrees with the wall and the base is 5 meters away from the wall, what is the length of the ladder?",
+   "o_hi": [
+    "10/√3 मीटर",
+    "5 मीटर",
+    "10 मीटर",
+    "5√3 मीटर"
+   ],
+   "o_en": [
+    "10/√3 meters",
+    "5 meters",
+    "10 meters",
+    "5√3 meters"
+   ],
+   "a": 0,
+   "e_hi": "यहाँ 60° का कोण सीढ़ी और दीवार के बीच है (ज़मीन के साथ नहीं)। दीवार से पाद की दूरी = सीढ़ी × sin 60°। 5 = L × (√3/2), इसलिए L = 10/√3 मीटर। (अगर 60° ज़मीन के साथ होता, तो L = 5 ÷ cos 60° = 10 मीटर होता।)",
+   "e_en": "Here the 60° is between the ladder and the wall (not the ground). Distance of the foot from the wall = ladder × sin 60°. 5 = L × (√3/2), so L = 10/√3 meters. (If the 60° were with the ground, L = 5 ÷ cos 60° = 10 meters.)"
+  },
+  {
+   "id": "rp-mat-g204265",
+   "s": "maths",
+   "t": "trigonometry",
+   "d": 3,
+   "q_hi": "एक सीढ़ी दीवार के साथ साठ डिग्री का कोण बनाती है। यदि सीढ़ी का निचला सिरा दीवार से दस मीटर दूर है, तो सीढ़ी की लंबाई क्या है?",
+   "q_en": "A ladder makes an angle of 60 degrees with the wall. If the foot of the ladder is 10 meters from the wall, what is its length?",
+   "o_hi": [
+    "दस मीटर",
+    "बीस मीटर",
+    "बीस बटा वर्गमूल तीन मीटर",
+    "पंद्रह मीटर"
+   ],
+   "o_en": [
+    "10 meters",
+    "20 meters",
+    "20/√3 meters",
+    "15 meters"
+   ],
+   "a": 2,
+   "e_hi": "60° का कोण सीढ़ी और दीवार के बीच है, इसलिए दीवार से पाद की दूरी = सीढ़ी × sin 60°। 10 = L × (√3/2), अतः L = 20/√3 मीटर।",
+   "e_en": "The 60° is between the ladder and the wall, so the distance of the foot from the wall = ladder × sin 60°. 10 = L × (√3/2), so L = 20/√3 meters."
+  },
+  {
+   "id": "rp-mat-g204270",
+   "s": "maths",
+   "t": "trigonometry",
+   "d": 3,
+   "q_hi": "यदि एक सीढ़ी दीवार के साथ 60 डिग्री का कोण बनाती है और दीवार से 5 मीटर दूर है, तो सीढ़ी की लंबाई क्या है?",
+   "q_en": "If a ladder makes a 60-degree angle with the wall and is 5 meters away from the wall, what is the length of the ladder?",
+   "o_hi": [
+    "10 मीटर",
+    "10/वर्गमूल 3 मीटर",
+    "5 मीटर",
+    "5 वर्गमूल 3 मीटर"
+   ],
+   "o_en": [
+    "10 meters",
+    "10/√3 meters",
+    "5 meters",
+    "5 square root of 3 meters"
+   ],
+   "a": 1,
+   "e_hi": "60° का कोण सीढ़ी और दीवार के बीच है, इसलिए दीवार से पाद की दूरी = सीढ़ी × sin 60°। 5 = L × (√3/2), अतः L = 10/√3 मीटर। (10 मीटर तब आता जब 60° ज़मीन के साथ होता।)",
+   "e_en": "The 60° is between the ladder and the wall, so the distance of the foot from the wall = ladder × sin 60°. 5 = L × (√3/2), so L = 10/√3 meters. (10 meters would be the answer only if the 60° were with the ground.)"
+  },
   {
    "id": "rp-mat-g204516",
    "s": "maths",
