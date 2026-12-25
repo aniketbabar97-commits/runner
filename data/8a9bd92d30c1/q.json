@@ -1,5 +1,5 @@
 {
- "version": 202612191723,
+ "version": 202612250711,
  "fixes": [
   {
    "id": "rp-mat-g204127",
@@ -207,6 +207,29 @@
    "a": 0,
    "e_hi": "प्रत्येक अक्षर को 8 स्थान आगे खिसकाया जाता है (+8, वर्णमाला चक्र सहित): G+8=O, I+8=Q, R+8=Z, L+8=T। इसी नियम से BOY: B+8=J, O+8=W, Y+8=G (25+8=33, चक्र: 33-26=7=G)।",
    "e_en": "Each letter is shifted forward by 8 positions (+8, wrapping around the alphabet): G+8=O, I+8=Q, R+8=Z, L+8=T. Applying the same rule to BOY: B+8=J, O+8=W, Y+8=G (25+8=33, wrapping: 33-26=7=G)."
+  },
+  {
+   "id": "rp-rea-r03340",
+   "s": "reasoning",
+   "t": "puzzle_seating",
+   "d": 3,
+   "q_hi": "छह नेता - P, Q, R, S, T और U - एक वृत्ताकार घेरे में केंद्र की ओर मुख करके बैठे हैं। P, T के दाएं दूसरा है और S के बाएं तीसरा है। Q, R के ठीक बाएं बैठा है। U, T के पास बैठा है। Q के ठीक दाएं कौन बैठा है?",
+   "q_en": "Six leaders - P, Q, R, S, T, and U - are sitting in a circle facing the center. P is second to the right of T and third to the left of S. Q is immediate left of R. U is sitting next to T. Who is sitting to the immediate right of Q?",
+   "o_hi": [
+    "R",
+    "S",
+    "U",
+    "P"
+   ],
+   "o_en": [
+    "R",
+    "S",
+    "U",
+    "P"
+   ],
+   "a": 0,
+   "e_hi": "सीधा उत्तर: Q, R के ठीक बाएं बैठा है, तो R, Q के ठीक दाएं बैठा है। बाकी कथन पूरा बैठने का क्रम बनाने और इसकी पुष्टि करने के लिए हैं। P को संदर्भ सीट 0 (घड़ी की दिशा में) पर रखें। सभी केंद्र की ओर मुख किए हुए हैं, इसलिए दायां घड़ी की विपरीत दिशा और बायां घड़ी की दिशा दर्शाता है। P, T के दाएं दूसरा है, अतः T = P + 2. P, S के बाएं तीसरा है, अतः S = P + 3. Q, R के ठीक बाएं है, अतः Q = R + 1. बची सीटों {P+1, P+4, P+5} में R = P+4, Q = P+5, और U = P+1 फिट होता है, जो T (P+2) के पास भी है, जो व्यवस्था की पुष्टि करता है। घड़ी की दिशा में क्रम है: P, U, T, S, R, Q. Q के ठीक दाएं (घड़ी की विपरीत दिशा में पड़ोसी) R बैठा है।",
+   "e_en": "Direct answer: Q sits immediately to the left of R, so R sits immediately to the right of Q. The other statements build the full seating order and confirm it. Let P be at a reference seat 0 (clockwise numbering). Since everyone faces the centre, right corresponds to the anticlockwise direction and left to the clockwise direction. P is second to the right of T, so T = P + 2 (clockwise). P is third to the left of S, so S = P + 3. Q is immediate left of R, so Q = R + 1 (clockwise). The only seats left, {P+1, P+4, P+5}, fit R = P+4, Q = P+5, and U = P+1, which is indeed next to T (P+2), confirming the arrangement. The clockwise order is P, U, T, S, R, Q. The immediate right (anticlockwise neighbour) of Q is R."
   },
   {
    "id": "rp-rea-s00157",
