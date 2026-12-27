@@ -1,0 +1,77 @@
+name: store upload
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release in the private repository that holds the bundle (for example build-139573)
+        required: true
+      name:
+        description: Version name shown in the console (for example 1.0.14)
+        required: true
+      ref:
+        description: Branch, tag or commit the build was made from (store notes are read from it)
+        default: main
+      track:
+        description: Track (internal, alpha, beta, production)
+        default: production
+      status:
+        description: draft (only save) or completed (send for review, then release to everyone)
+        default: draft
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: store-upload
+
+env:
+  APP_DIR: ${{ secrets.APP_DIR }}
+  SOURCE_REPO: ${{ secrets.SOURCE_REPO }}
+  M1: ${{ secrets.M1 }}
+  M2: ${{ secrets.M2 }}
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ secrets.SOURCE_REPO }}
+          ref: main
+          token: ${{ secrets.SOURCE_TOKEN }}
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Get the bundle and its store notes
+        env:
+          GH_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+          TAG: ${{ github.event.inputs.tag }}
+          REF: ${{ github.event.inputs.ref }}
+          SOURCE_REPO: ${{ secrets.SOURCE_REPO }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/up/notes"
+          gh release download "$TAG" --repo "$SOURCE_REPO" --pattern "*.aab" --dir "$RUNNER_TEMP/up"
+          sha=$(git rev-parse --verify --quiet "origin/$REF^{commit}" || git rev-parse --verify "$REF^{commit}")
+          for f in whatsnew-en-IN whatsnew-hi-IN; do
+            git show "$sha:$APP_DIR/docs/store/whatsnew/$f" > "$RUNNER_TEMP/up/notes/$f"
+          done
+      - name: Sign in
+        id: auth
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
+        with:
+          workload_identity_provider: projects/87488657348/locations/global/workloadIdentityPools/github-builds/providers/github
+          service_account: "114275782660121298483"
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+          access_token_lifetime: 1200s
+          create_credentials_file: false
+      - name: Upload
+        env:
+          PLAY_TOKEN: ${{ steps.auth.outputs.access_token }}
+          PKG: ${{ secrets.PKG_NAME }}
+          TRACK: ${{ github.event.inputs.track }}
+          STATUS: ${{ github.event.inputs.status }}
+          NAME: ${{ github.event.inputs.name }}
+        run: |
+          python "$APP_DIR/ops/play_upload.py" --package "$PKG" --bundle "$RUNNER_TEMP"/up/*.aab --track "$TRACK" --status "$STATUS" --name "$NAME" --notes "$RUNNER_TEMP/up/notes"
