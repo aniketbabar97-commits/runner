@@ -1,5 +1,5 @@
 {
- "version": 202612280708,
+ "version": 202612280713,
  "fixes": [
   {
    "id": "pyqb-09bd99c425d2",
@@ -99,6 +99,29 @@
    ],
    "e_hi": "A को (0, 0) मानें। 25 km उत्तर → (0, 25); बाएँ यानी पश्चिम 15 km → (−15, 25); बाएँ यानी दक्षिण 26 km → (−15, −1); बाएँ यानी पूर्व 19 km → (4, −1); बाएँ यानी उत्तर 1 km → P (4, 0)। P, A से 4 km पूर्व में है, इसलिए A तक पहुँचने के लिए 4 km पश्चिम जाना होगा। प्रकाशित उत्तर कुंजी में दूसरा विकल्प दिया है, जो गणना से मेल नहीं खाता।",
    "tr": "hi"
+  },
+  {
+   "id": "pyqb-615318151f6a",
+   "s": "je_mechanical",
+   "t": "manufacturing_processes",
+   "d": 1,
+   "q_en": "Which of the following tools is used on the lathe to cut screw threads?",
+   "o_en": [
+    "Knurling tool",
+    "Parting tool",
+    "Threading tool",
+    "Boring tool"
+   ],
+   "a": 2,
+   "e_en": "A threading tool cuts screw threads on the lathe. A parting tool cuts off the job, a knurling tool makes a rough grip pattern and a boring tool enlarges a hole.",
+   "q_hi": "खराद (Lathe) पर चूड़ियाँ काटने के लिए निम्नलिखित में से किस औज़ार का उपयोग किया जाता है?",
+   "o_hi": [
+    "नर्लिंग औज़ार",
+    "पार्टिंग औज़ार",
+    "थ्रेडिंग औज़ार",
+    "बोरिंग औज़ार"
+   ],
+   "e_hi": "थ्रेडिंग औज़ार से खराद पर चूड़ियाँ काटी जाती हैं। पार्टिंग औज़ार जॉब को काटकर अलग करता है, नर्लिंग औज़ार पकड़ के लिए खुरदरा पैटर्न बनाता है और बोरिंग औज़ार छेद को बड़ा करता है।"
   },
   {
    "id": "pyqb-6b2ebcf06793",
@@ -223,6 +246,31 @@
     "19,520 m³"
    ],
    "e_en": "Wall area = 11,000 ÷ 10 = 1,100 m², so height = 1,100 ÷ 220 = 5 m. From 2πr = 220, r = 35 m, so floor area = 22/7 × 35 × 35 = 3,850 m². Volume = 3,850 × 5 = 19,250 m³. (The original question called the hall rectangular, which fits none of the options, so the wording has been corrected.)",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-cef7af041ec7",
+   "s": "computer",
+   "t": "computer_fundamentals",
+   "d": 1,
+   "q_hi": "निम्नलिखित में से कौन-सी मेमोरी अस्थि र होती है, अर्थात कंप्यूटर ऑफ होने पर इसका कंटेंट (contents) हट हो जाता है?",
+   "o_hi": [
+    "हार्ड डिस्क (Hard Disk)",
+    "पेन ड्राइव (Pen Drive)",
+    "रोम (ROM)",
+    "रैम (RAM)"
+   ],
+   "a": 3,
+   "e_hi": "रैम (RAM) अस्थिर मेमोरी है: इसमें डेटा केवल कंप्यूटर चालू रहने तक रहता है। रोम, हार्ड डिस्क और पेन ड्राइव में डेटा बिजली बंद होने पर भी बना रहता है।",
+   "pyq": "RRB NTPC UG CBT-1 · 12 Aug 2025 · Shift 2",
+   "q_en": "Which of the following memories is volatile, that is, its contents are erased when the computer is switched off?",
+   "o_en": [
+    "Hard Disk",
+    "Pen Drive",
+    "ROM",
+    "RAM"
+   ],
+   "e_en": "RAM is volatile memory: it holds data only while the computer is on. ROM, hard disks and pen drives keep their contents without power.",
    "tr": "en"
   },
   {
