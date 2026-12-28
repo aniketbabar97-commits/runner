@@ -1,5 +1,5 @@
 {
- "version": 202612280941,
+ "version": 202612281004,
  "fixes": [
   {
    "id": "caauto-00048",
@@ -202,6 +202,206 @@
    "date": "2026-12-15"
   },
   {
+   "id": "pyqb-0095fa92a1b1",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "x(3x - 8) + 3(x² -5) + 11 को सरल कीजिए।",
+   "o_hi": [
+    "-6x² -8x + 4",
+    "6x² - 8x - 4",
+    "-6x² -8x -4",
+    "6x² - 8x + 4"
+   ],
+   "a": 1,
+   "e_hi": "सही उत्तर: 6x² - 8x - 4 (आधिकारिक उत्तर कुंजी)।",
+   "pyq": "RRB NTPC UG CBT-1 · 3 Sep 2025 · Shift 1",
+   "q_en": "Simplify x(3x - 8) + 3(x² -5) + 11.",
+   "o_en": [
+    "-6x² -8x + 4",
+    "6x² - 8x - 4",
+    "-6x² -8x -4",
+    "6x² - 8x + 4"
+   ],
+   "e_en": "Correct answer: 6x² - 8x - 4 (official answer key).",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-01984f24e169",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "एक द्विघात समीकरण x² − 6x + k = 0 द्वारा दिया गया है। k का वह मान ज्ञात कीजिए जिसके लिए समीकरण के वास्तविक मूल बराबर हों।",
+   "o_hi": [
+    "7",
+    "5",
+    "11",
+    "9"
+   ],
+   "a": 3,
+   "e_hi": "समान मूलों के लिए विविक्तकर b² − 4ac = 0: 36 − 4k = 0, अतः k = 9। अतः उत्तर 9 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 13 Jun 2025 · Shift 3",
+   "q_en": "A quadratic equation is given by x² − 6x + k = 0. Find the value of k for which the equation has equal real roots.",
+   "o_en": [
+    "7",
+    "5",
+    "11",
+    "9"
+   ],
+   "e_en": "Equal roots need discriminant b² − 4ac = 0: 36 − 4k = 0, so k = 9. So the answer is 9.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-0223c1859667",
+   "s": "science",
+   "t": "physics_basics",
+   "d": 2,
+   "q_hi": "बल के लिए S.I. व्युत्पन्न मात्रक न्यूटन (N) है। S.I. मूल मात्रक का कौन-सा संयोजन न्यूटन के तुल्य है?",
+   "o_hi": [
+    "kg⋅m/s",
+    "kg⋅m²/s²",
+    "kg⋅m/s²",
+    "kg⋅m⋅s"
+   ],
+   "a": 2,
+   "e_hi": "F = m × a से 1 N = 1 kg × 1 m/s², अतः न्यूटन = kg⋅m/s²। kg⋅m/s संवेग का और kg⋅m²/s² ऊर्जा (जूल) का मात्रक है।",
+   "pyq": "RRB NTPC UG CBT-1 · 7 May 2026 · Shift 2",
+   "q_en": "The S.I. derived unit for force is the newton (N). Which combination of S.I. base units is equivalent to the newton?",
+   "o_en": [
+    "kg⋅m/s",
+    "kg⋅m²/s²",
+    "kg⋅m/s²",
+    "kg⋅m⋅s"
+   ],
+   "e_en": "From F = m × a, 1 N = 1 kg × 1 m/s², so the newton equals kg⋅m/s². kg⋅m/s is momentum and kg⋅m²/s² is energy (joule).",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-02e2edebcc91",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "द्विघात समीकरण 3x² − 5x + 2 = 0 के मूलों की प्रकृति क्‍या है?",
+   "o_hi": [
+    "बराबर वास्‍तविक मूल",
+    "दो भिन्न वास्तविक मूल",
+    "मूलों की अनंत संख्या",
+    "सम्मिश्र मूल"
+   ],
+   "a": 1,
+   "e_hi": "विविक्तकर D = b² − 4ac = 25 − 4 × 3 × 2 = 1, जो धनात्मक है। अतः समीकरण के दो भिन्न वास्तविक मूल हैं (x = 1 और x = 2/3)।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 14 Jun 2025 · Shift 1",
+   "q_en": "What is the nature of the roots of the quadratic equation 3x² − 5x + 2 = 0?",
+   "o_en": [
+    "Equal real roots",
+    "Two distinct real roots",
+    "Infinite number of roots",
+    "Complex roots"
+   ],
+   "e_en": "Discriminant D = b² − 4ac = 25 − 4 × 3 × 2 = 1, which is positive. So the equation has two distinct real roots (x = 1 and x = 2/3).",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-039e5166c31a",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "निम्न को सरल कीजिए। x(3x − 6) + 5(x² − 4) + 19",
+   "o_hi": [
+    "−8x² − 6x + 1",
+    "−8x² − 6x − 1",
+    "8x² − 6x + 1",
+    "8x² − 6x − 1"
+   ],
+   "a": 3,
+   "e_hi": "x(3x − 6) = 3x² − 6x और 5(x² − 4) = 5x² − 20। जोड़ने पर: 3x² − 6x + 5x² − 20 + 19 = 8x² − 6x − 1।",
+   "pyq": "RRB NTPC UG CBT-1 · 18 Aug 2025 · Shift 3",
+   "q_en": "Simplify the following. x(3x − 6) + 5(x² − 4) + 19",
+   "o_en": [
+    "−8x² − 6x + 1",
+    "−8x² − 6x − 1",
+    "8x² − 6x + 1",
+    "8x² − 6x − 1"
+   ],
+   "e_en": "x(3x − 6) = 3x² − 6x and 5(x² − 4) = 5x² − 20. Sum: 3x² − 6x + 5x² − 20 + 19 = 8x² − 6x − 1.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-06e583908d15",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "दो क्रमागत धनात्मक पूर्णांकों का गुणनफल 960 है। यदि इन दो पूर्णांकों में से छोटे पूर्णांक को x द्वारा निरूपित किया जाता है, तो नीचे दिए गए विकल्पों में से कौन-सा विकल्प x का मान ज्ञात करने के लिए समीकरण के संगत होगा?",
+   "o_hi": [
+    "x² − x + 960 = 0",
+    "x² + x + 960 = 0",
+    "x² − x − 960 = 0",
+    "x² + x − 960 = 0"
+   ],
+   "a": 3,
+   "e_hi": "सही उत्तर: x² + x − 960 = 0 (आधिकारिक उत्तर कुंजी)।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 11 Jun 2025 · Shift 2",
+   "q_en": "The product of two consecutive positive integers is 960. If the smaller of these two integers is denoted by x, which of the options given below corresponds to the equation for finding the value of x?",
+   "o_en": [
+    "x² − x + 960 = 0",
+    "x² + x + 960 = 0",
+    "x² − x − 960 = 0",
+    "x² + x − 960 = 0"
+   ],
+   "e_en": "Correct answer: x² + x − 960 = 0 (official answer key).",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-08b55515228e",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "x(5x − 9) + 7(x² − 2) + 17 को सरल करें।",
+   "o_hi": [
+    "12x² − 9x − 3",
+    "−12x² − 9x − 3",
+    "12x² − 9x + 3",
+    "−12x² − 9x + 3"
+   ],
+   "a": 2,
+   "e_hi": "x(5x − 9) + 7(x² − 2) + 17 = 5x² − 9x + 7x² − 14 + 17 = 12x² − 9x + 3।",
+   "pyq": "RRB NTPC UG CBT-1 · 14 Aug 2025 · Shift 3",
+   "q_en": "Simplify x(5x − 9) + 7(x² − 2) + 17.",
+   "o_en": [
+    "12x² − 9x − 3",
+    "−12x² − 9x − 3",
+    "12x² − 9x + 3",
+    "−12x² − 9x + 3"
+   ],
+   "e_en": "x(5x − 9) + 7(x² − 2) + 17 = 5x² − 9x + 7x² − 14 + 17 = 12x² − 9x + 3.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-08f9d0951def",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "नीचे दिए गए विकल्पों में से कौन-सा, 27x³ + 343y³ + 189x²y + 441xy² के तुल्‍य है?",
+   "o_hi": [
+    "(3x + 10y)³",
+    "(5x + 7y)³",
+    "(7x + 3y)³",
+    "(3x + 7y)³"
+   ],
+   "a": 3,
+   "e_hi": "(a + b)³ = a³ + 3a²b + 3ab² + b³ में a = 3x, b = 7y रखें: 27x³ + 3(9x²)(7y) + 3(3x)(49y²) + 343y³ = 27x³ + 189x²y + 441xy² + 343y³। अतः उत्तर (3x + 7y)³ है।",
+   "pyq": "RRB NTPC Graduate CBT-2 · 10 Jul 2026",
+   "q_en": "Which of the options given below is equivalent to 27x³ + 343y³ + 189x²y + 441xy²?",
+   "o_en": [
+    "(3x + 10y)³",
+    "(5x + 7y)³",
+    "(7x + 3y)³",
+    "(3x + 7y)³"
+   ],
+   "e_en": "(a + b)³ = a³ + 3a²b + 3ab² + b³ with a = 3x, b = 7y: 27x³ + 3(9x²)(7y) + 3(3x)(49y²) + 343y³ = 27x³ + 189x²y + 441xy² + 343y³. So the answer is (3x + 7y)³.",
+   "tr": "en"
+  },
+  {
    "id": "pyqb-09bd99c425d2",
    "s": "maths",
    "t": "algebra",
@@ -224,6 +424,406 @@
    "e_en": "x³ + y³ = (x + y)³ − 3xy(x + y), so 16 = 64 − 12xy, which gives 12xy = 48 and xy = 4.",
    "e_hi": "x³ + y³ = (x + y)³ − 3xy(x + y), इसलिए 16 = 64 − 12xy, यानी 12xy = 48 और xy = 4।",
    "pyq": "RRB ALP CBT-1 · 2 May 2025 · Shift 1"
+  },
+  {
+   "id": "pyqb-0b3ece7b945b",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 1,
+   "q_hi": "एक वर्ग का परिमाप 160 m है। इसका क्षेत्रफल (m² में) ज्ञात कीजिए।",
+   "o_hi": [
+    "1588",
+    "1572",
+    "1597",
+    "1600"
+   ],
+   "a": 3,
+   "e_hi": "भुजा = 160 ÷ 4 = 40 m. क्षेत्रफल = 40² = 1600 m². अतः उत्तर 1600 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 9 Sep 2025 · Shift 1",
+   "q_en": "The perimeter of a square is 160 m. Find its area (in m²).",
+   "o_en": [
+    "1588",
+    "1572",
+    "1597",
+    "1600"
+   ],
+   "e_en": "Side = 160 ÷ 4 = 40 m. Area = 40² = 1600 m². So the answer is 1600.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-0c6daddfc62f",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "दिए गए व्यंजक को सरल कीजिए। (5z − 9y)² + (9z + 5y)² − 81z²",
+   "o_hi": [
+    "15z² + 103y²",
+    "30z² + 105y²",
+    "25z² + 106y²",
+    "16z² + 114y²"
+   ],
+   "a": 2,
+   "e_hi": "(5z − 9y)² = 25z² − 90yz + 81y² और (9z + 5y)² = 81z² + 90yz + 25y²। जोड़ने पर 106z² + 106y²; इसमें से 81z² घटाने पर 25z² + 106y² शेष रहता है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 12 Jun 2025 · Shift 1",
+   "q_en": "Simplify the given expression. (5z − 9y)² + (9z + 5y)² − 81z²",
+   "o_en": [
+    "15z² + 103y²",
+    "30z² + 105y²",
+    "25z² + 106y²",
+    "16z² + 114y²"
+   ],
+   "e_en": "(5z − 9y)² = 25z² − 90yz + 81y² and (9z + 5y)² = 81z² + 90yz + 25y². Adding gives 106z² + 106y²; subtracting 81z² leaves 25z² + 106y².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-125b8a7a0d38",
+   "s": "je_electrical",
+   "t": "circuit_theory",
+   "d": 1,
+   "q_en": "If the length of a resistor is doubled, what happens to its resistance, assuming all other factors remain constant?",
+   "o_en": [
+    "The resistance quadruples.",
+    "The resistance is halved.",
+    "The resistance is doubled.",
+    "The resistance remains the same."
+   ],
+   "a": 2,
+   "e_en": "Resistance R = ρL/A is directly proportional to length. Doubling the length doubles the resistance.",
+   "pyq": "RRB ALP CBT-1 · 2 May 2025",
+   "q_hi": "यदि किसी प्रतिरोधक की लंबाई दोगुनी कर दी जाए, तो यह मानते हुए कि अन्य सभी कारक नियत रहते हैं, उसके प्रतिरोध का क्या होता है?",
+   "o_hi": [
+    "प्रतिरोध चौगुना हो जाता है।",
+    "प्रतिरोध आधा हो जाता है।",
+    "प्रतिरोध दोगुना हो जाता है।",
+    "प्रतिरोध समान रहता है।"
+   ],
+   "e_hi": "प्रतिरोध R = ρL/A लंबाई के अनुक्रमानुपाती है। लंबाई दोगुनी करने पर प्रतिरोध दोगुना हो जाता है।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-1b1b5d52efa9",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 1,
+   "q_hi": "यदि एक घनाभ की लंबाई 4 cm, चौड़ाई 46 cm और आयतन 8832 cm³ है, तो घनाभ की ऊंचाई (cm में) ज्ञात कीजिए।",
+   "o_hi": [
+    "48",
+    "43",
+    "57",
+    "41"
+   ],
+   "a": 0,
+   "e_hi": "आयतन = l × b × h, अतः h = 8832 ÷ (4 × 46) = 8832 ÷ 184 = 48 cm।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 24 Jun 2025 · Shift 3",
+   "q_en": "If the length of a cuboid is 4 cm, its breadth is 46 cm and its volume is 8832 cm³, find the height of the cuboid (in cm).",
+   "o_en": [
+    "48",
+    "43",
+    "57",
+    "41"
+   ],
+   "e_en": "Volume = l × b × h, so h = 8832 ÷ (4 × 46) = 8832 ÷ 184 = 48 cm.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-1bcd3f22418b",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 1,
+   "q_hi": "एक वर्गाकार मैदान का क्षेत्रफल 1369 m² है। इसका परिमाप (m में) कितना है?",
+   "o_hi": [
+    "146",
+    "152",
+    "148",
+    "139"
+   ],
+   "a": 2,
+   "e_hi": "भुजा = √1369 = 37 m. परिमाप = 4 × 37 = 148 m. अतः उत्तर 148 है।",
+   "pyq": "RRB NTPC UG CBT-2 · 20 Dec 2025",
+   "q_en": "The area of a square field is 1369 m². What is its perimeter (in m)?",
+   "o_en": [
+    "146",
+    "152",
+    "148",
+    "139"
+   ],
+   "e_en": "Side = √1369 = 37 m. Perimeter = 4 × 37 = 148 m. So the answer is 148.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-1cf2f82ffa3b",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_hi": "एक आयताकार पिच की लंबाई, इसकी चौड़ाई से 30 m अधिक है। इसका क्षेत्रफल 18,271 m² है। इसकी चौड़ाई (m में) ज्ञात कीजिए।",
+   "o_hi": [
+    "131",
+    "121",
+    "113",
+    "124"
+   ],
+   "a": 1,
+   "e_hi": "चौड़ाई = b मानें। b(b + 30) = 18271। b = 121 रखने पर 121 × 151 = 18271। अतः चौड़ाई 121 मी है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 14 Jun 2025 · Shift 1",
+   "q_en": "The length of a rectangular pitch is 30 m more than its breadth. Its area is 18,271 m². Find its breadth (in m).",
+   "o_en": [
+    "131",
+    "121",
+    "113",
+    "124"
+   ],
+   "e_en": "Let breadth = b. b(b + 30) = 18271. Try b = 121: 121 × 151 = 18271. So the breadth is 121 m.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-1de4bb037da4",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "4³ × 6² × 15, 4² × 15² × 19 और 6³ × 15² × 19² का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
+   "o_hi": [
+    "2⁹ x 3⁵ x 5² x 19²",
+    "2⁸ x 3⁴ x 5² x 19²",
+    "2⁸ x 3⁵ x 5² x 19²",
+    "2⁸ x 3⁵ x 5³ x 19²"
+   ],
+   "a": 2,
+   "e_hi": "4³ × 6² × 15 = 2⁸ × 3³ × 5; 4² × 15² × 19 = 2⁴ × 3² × 5² × 19; 6³ × 15² × 19² = 2³ × 3⁵ × 5² × 19²। LCM में अधिकतम घात: 2⁸ × 3⁵ × 5² × 19²। अतः उत्तर 28 x 35 x 52 x 192 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 28 Aug 2025 · Shift 2",
+   "q_en": "Find the LCM of 4³ × 6² × 15, 4² × 15² × 19 and 6³ × 15² × 19².",
+   "o_en": [
+    "2⁹ x 3⁵ x 5² x 19²",
+    "2⁸ x 3⁴ x 5² x 19²",
+    "2⁸ x 3⁵ x 5² x 19²",
+    "2⁸ x 3⁵ x 5³ x 19²"
+   ],
+   "e_en": "4³ × 6² × 15 = 2⁸ × 3³ × 5; 4² × 15² × 19 = 2⁴ × 3² × 5² × 19; 6³ × 15² × 19² = 2³ × 3⁵ × 5² × 19². LCM takes highest powers: 2⁸ × 3⁵ × 5² × 19². So the answer is 28 x 35 x 52 x 192.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-1e05d4827118",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "यदि x = 5 और y = −5 है, तो 64x³ + 27y³ + 144x²y + 108xy² का मान ज्ञात कीजिए।",
+   "o_hi": [
+    "120",
+    "100",
+    "150",
+    "125"
+   ],
+   "a": 3,
+   "e_hi": "व्यंजक (4x + 3y)³ = 64x³ + 27y³ + 144x²y + 108xy² है। x = 5, y = −5 रखने पर: (20 − 15)³ = 5³ = 125।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 23 Jun 2025 · Shift 3",
+   "q_en": "If x = 5 and y = −5, find the value of 64x³ + 27y³ + 144x²y + 108xy².",
+   "o_en": [
+    "120",
+    "100",
+    "150",
+    "125"
+   ],
+   "e_en": "The expression is (4x + 3y)³ = 64x³ + 27y³ + 144x²y + 108xy². With x = 5, y = −5: (20 − 15)³ = 5³ = 125.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-208a4fc67fcd",
+   "s": "maths",
+   "t": "algebra",
+   "d": 3,
+   "q_hi": "यदि समीकरण x² – 3px + q = 0 और x² – 2kx + t = 0 का एक मूल उभयनिष्ठ है, और पहले समीकरण के मूल बराबर हैं, तो (t + q)² का मान क्या है?",
+   "o_hi": [
+    "9p2k2",
+    "4pk",
+    "(3p – 2k)",
+    "0"
+   ],
+   "a": 0,
+   "e_hi": "पहले समीकरण के मूल बराबर हैं, अतः मूल 3p/2 और q = (3p/2)² = 9p²/4। यह मूल x² − 2kx + t = 0 का भी मूल है: 9p²/4 − 3pk + t = 0, अतः t = 3pk − 9p²/4। तब t + q = 3pk और (t + q)² = 9p²k²।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 16 Mar 2026 · Shift 2",
+   "q_en": "If the equations x² – 3px + q = 0 and x² – 2kx + t = 0 have one root in common, and the roots of the first equation are equal, then what is the value of (t + q)²?",
+   "o_en": [
+    "9p2k2",
+    "4pk",
+    "(3p – 2k)",
+    "0"
+   ],
+   "e_en": "The first equation has equal roots, so the root is 3p/2 and q = (3p/2)² = 9p²/4. This root is also a root of x² − 2kx + t = 0: 9p²/4 − 3pk + t = 0, so t = 3pk − 9p²/4. Then t + q = 3pk and (t + q)² = 9p²k².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-26e1861999fb",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "दिए गए व्यंजक को सरलीकृत कीजिए। x(7x − 5) + 7(x² − 2) + 18",
+   "o_hi": [
+    "14x² − 5x − 4",
+    "−14x² − 5x + 4",
+    "14x² − 5x + 4",
+    "−14x² − 5x − 4"
+   ],
+   "a": 2,
+   "e_hi": "x(7x − 5) = 7x² − 5x और 7(x² − 2) = 7x² − 14। जोड़ने पर: 7x² − 5x + 7x² − 14 + 18 = 14x² − 5x + 4। अतः उत्तर 14x² − 5x + 4 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 19 Aug 2025 · Shift 3",
+   "q_en": "Simplify the given expression. x(7x − 5) + 7(x² − 2) + 18",
+   "o_en": [
+    "14x² − 5x − 4",
+    "−14x² − 5x + 4",
+    "14x² − 5x + 4",
+    "−14x² − 5x − 4"
+   ],
+   "e_en": "x(7x − 5) = 7x² − 5x and 7(x² − 2) = 7x² − 14. Sum: 7x² − 5x + 7x² − 14 + 18 = 14x² − 5x + 4. So the answer is 14x² − 5x + 4.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-28852e8915be",
+   "s": "reasoning",
+   "t": "statement_conclusion",
+   "d": 2,
+   "q_en": "Read the given statement and conclusions carefully. Assuming that the information given in the statement is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusion(s) logically follow(s) from the statement.\nStatement: Over the past year, there has been a noticeable increase in respiratory diseases in City W. According to a public health study, this increase is related to an increase in the number of cars on the road, which has raised air pollution levels.\nConclusions:\nI. Increased vehicular traffic contributes to higher levels of air pollution.\nII. Improving public transportation would reduce respiratory illnesses in City W.",
+   "o_en": [
+    "Only conclusion II follows.",
+    "Both conclusions I and II follow.",
+    "Neither conclusion I nor II follows.",
+    "Only conclusion I follows."
+   ],
+   "a": 1,
+   "e_en": "Correct answer: Both conclusions I and II follow. (official answer key).",
+   "pyq": "RRB ALP CBT-1 · 2 May 2025",
+   "q_hi": "दिए गए कथन और निष्कर्षों को ध्यानपूर्वक पढ़ें। यह मानते हुए कि कथन में दी गई जानकारी सत्य है, भले ही वह सामान्यतः ज्ञात तथ्यों से भिन्न प्रतीत होती हो, तय करें कि दिए गए निष्कर्षों में से कौन-सा/से निष्कर्ष कथन का तार्किक रूप से अनुसरण करता है/करते हैं।\nकथन: पिछले वर्ष के दौरान, शहर W में श्वसन रोगों में उल्लेखनीय वृद्धि हुई है। एक सार्वजनिक स्वास्थ्य अध्ययन के अनुसार, यह वृद्धि सड़कों पर कारों की संख्या में वृद्धि से संबंधित है, जिसने वायु प्रदूषण के स्तर को बढ़ा दिया है।\nनिष्कर्ष:\nI. वाहनों के यातायात में वृद्धि वायु प्रदूषण के उच्च स्तर में योगदान देती है।\nII. सार्वजनिक परिवहन में सुधार से शहर W में श्वसन रोगों में कमी आएगी।",
+   "o_hi": [
+    "केवल निष्कर्ष II अनुसरण करता है।",
+    "निष्कर्ष I और II दोनों अनुसरण करते हैं।",
+    "न तो निष्कर्ष I और न ही II अनुसरण करता है।",
+    "केवल निष्कर्ष I अनुसरण करता है।"
+   ],
+   "e_hi": "सही उत्तर: निष्कर्ष I और II दोनों अनुसरण करते हैं। (आधिकारिक उत्तर कुंजी)।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-2d6149874f17",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "दिए गए व्यंजक को सरलीकृत कीजिए। x(3x − 5) + 5(x² − 3) + 16",
+   "o_hi": [
+    "−8x² − 5x − 1",
+    "8x² − 5x + 1",
+    "8x² − 5x −1",
+    "8x² − 5x − 1"
+   ],
+   "a": 1,
+   "e_hi": "सही उत्तर: 8x² − 5x + 1 (आधिकारिक उत्तर कुंजी)।",
+   "pyq": "RRB NTPC UG CBT-1 · 8 Aug 2025 · Shift 2",
+   "q_en": "Simplify the given expression. x(3x − 5) + 5(x² − 3) + 16",
+   "o_en": [
+    "−8x² − 5x − 1",
+    "8x² − 5x + 1",
+    "8x² − 5x −1",
+    "8x² − 5x − 1"
+   ],
+   "e_en": "Correct answer: 8x² − 5x + 1 (official answer key).",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-2e2448816740",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "निम्न को सरल कीजिए। x(5x − 5) + 7(x² − 2) + 15",
+   "o_hi": [
+    "−12x² − 5x − 1",
+    "−12x² − 5x + 1",
+    "12x² − 5x + 1",
+    "12x² − 5x − 1"
+   ],
+   "a": 2,
+   "e_hi": "x(5x − 5) + 7(x² − 2) + 15 = 5x² − 5x + 7x² − 14 + 15 = 12x² − 5x + 1. अतः उत्तर 12x² − 5x + 1 है।",
+   "pyq": "RRB NTPC UG CBT-2 · 20 Dec 2025",
+   "q_en": "Simplify the following. x(5x − 5) + 7(x² − 2) + 15",
+   "o_en": [
+    "−12x² − 5x − 1",
+    "−12x² − 5x + 1",
+    "12x² − 5x + 1",
+    "12x² − 5x − 1"
+   ],
+   "e_en": "x(5x − 5) + 7(x² − 2) + 15 = 5x² − 5x + 7x² − 14 + 15 = 12x² − 5x + 1. So the answer is 12x² − 5x + 1.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-326f0dc03684",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_hi": "पाँच ठोस घन, जिनमें से प्रत्येक का आयतन 15625 cm³ है, उनके सिरों को जोड़कर एक घनाभ बनाया जाता है। घनाभ का पार्श्व पृष्ठीय क्षेत्रफल (cm² में) कितना होगा?",
+   "o_hi": [
+    "7591",
+    "7500",
+    "7280",
+    "7593"
+   ],
+   "a": 1,
+   "e_hi": "प्रत्येक घन की भुजा = ∛15625 = 25 cm। पाँच घन सिरे से सिरा जोड़ने पर घनाभ 125 × 25 × 25 cm बनता है। पार्श्व पृष्ठीय क्षेत्रफल = 2(l + b) × h = 2 × (125 + 25) × 25 = 7500। उत्तर 7500 cm² है।",
+   "pyq": "RRB NTPC UG CBT-1 · 18 Aug 2025 · Shift 1",
+   "q_en": "Five solid cubes, each of volume 15625 cm³, are joined end to end to form a cuboid. What will be the lateral surface area (in cm²) of the cuboid?",
+   "o_en": [
+    "7591",
+    "7500",
+    "7280",
+    "7593"
+   ],
+   "e_en": "Edge of each cube = ∛15625 = 25 cm. Five cubes end to end give a cuboid 125 × 25 × 25 cm. Lateral surface area = 2(l + b) × h = 2 × (125 + 25) × 25 = 7500. So the answer is 7500 cm².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-32afa8a01f40",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_hi": "एक आयताकार पार्क की लंबाई और चौड़ाई के बीच का अनुपात 3 : 8 है, और पार्क का परिमाप 264 m है। पार्क का क्षेत्रफल (m² में) ज्ञात कीजिए।",
+   "o_hi": [
+    "3455",
+    "3460",
+    "3456",
+    "3451"
+   ],
+   "a": 2,
+   "e_hi": "लंबाई + चौड़ाई = 264 ÷ 2 = 132। लंबाई = 132 × 3/11 = 36 m, चौड़ाई = 132 × 8/11 = 96 m। क्षेत्रफल = 36 × 96 = 3456 m²। अतः उत्तर: 3456।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 20 Jun 2025 · Shift 1",
+   "q_en": "The ratio between the length and the breadth of a rectangular park is 3 : 8, and the perimeter of the park is 264 m. Find the area of the park (in m²).",
+   "o_en": [
+    "3455",
+    "3460",
+    "3456",
+    "3451"
+   ],
+   "e_en": "Length + breadth = 264 ÷ 2 = 132. Length = 132 × 3/11 = 36 m, breadth = 132 × 8/11 = 96 m. Area = 36 × 96 = 3456 m². So the answer is 3456.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-34db7fdfbeb4",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "निम्नलिखित को सरल कीजिए: (2x +3)² − (x + 1)²",
+   "o_hi": [
+    "3x² + 10x + 8",
+    "4x² + 12x + 8",
+    "3x² + 7x + 6",
+    "4x² + 10x + 6"
+   ],
+   "a": 0,
+   "e_hi": "(2x + 3)² = 4x² + 12x + 9 और (x + 1)² = x² + 2x + 1। अंतर = 3x² + 10x + 8। अतः उत्तर 3x² + 10x + 8 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 5 Jun 2025 · Shift 2",
+   "q_en": "Simplify: (2x +3)² − (x + 1)²",
+   "o_en": [
+    "3x² + 10x + 8",
+    "4x² + 12x + 8",
+    "3x² + 7x + 6",
+    "4x² + 10x + 6"
+   ],
+   "e_en": "(2x + 3)² = 4x² + 12x + 9 and (x + 1)² = x² + 2x + 1. Difference = 3x² + 10x + 8. So the answer is 3x² + 10x + 8.",
+   "tr": "en"
   },
   {
    "id": "pyqb-35f08eaa6adf",
@@ -276,6 +876,404 @@
    "tr": "hi"
   },
   {
+   "id": "pyqb-3b2af44701a6",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "सरल कीजिए: x(8x − 7) + 7(x² − 5) + 14",
+   "o_hi": [
+    "−15x² − 7x − 21",
+    "15x² − 7x − 21",
+    "−15x² − 7x + 21",
+    "15x² − 7x + 21"
+   ],
+   "a": 1,
+   "e_hi": "x(8x − 7) + 7(x² − 5) + 14 = 8x² − 7x + 7x² − 35 + 14 = 15x² − 7x − 21। अतः उत्तर 15x² − 7x − 21 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 28 Aug 2025 · Shift 2",
+   "q_en": "Simplify: x(8x − 7) + 7(x² − 5) + 14",
+   "o_en": [
+    "−15x² − 7x − 21",
+    "15x² − 7x − 21",
+    "−15x² − 7x + 21",
+    "15x² − 7x + 21"
+   ],
+   "e_en": "x(8x − 7) + 7(x² − 5) + 14 = 8x² − 7x + 7x² − 35 + 14 = 15x² − 7x − 21. So the answer is 15x² − 7x − 21.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-3f6bf3dec8d2",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "नीचे दिए गए विकल्पों में से कौन-सा विकल्प 216x³ + 343y³ + 756x²y + 882xy² के समतुल्य है?",
+   "o_hi": [
+    "(8x + 7y)³",
+    "(7x + 6y)³",
+    "(6x + 10y)³",
+    "(6x + 7y)³"
+   ],
+   "a": 3,
+   "e_hi": "(6x + 7y)³ = 216x³ + 3(6x)²(7y) + 3(6x)(7y)² + 343y³ = 216x³ + 756x²y + 882xy² + 343y³। अतः उत्तर (6x + 7y)³ है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 11 Jun 2025 · Shift 3",
+   "q_en": "Which of the options given below is equivalent to 216x³ + 343y³ + 756x²y + 882xy²?",
+   "o_en": [
+    "(8x + 7y)³",
+    "(7x + 6y)³",
+    "(6x + 10y)³",
+    "(6x + 7y)³"
+   ],
+   "e_en": "(6x + 7y)³ = 216x³ + 3(6x)²(7y) + 3(6x)(7y)² + 343y³ = 216x³ + 756x²y + 882xy² + 343y³. So the answer is (6x + 7y)³.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-3f7f2d16c39a",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "यदि x² + y² − 12x + 18y + 117 = 0, तो x² + y² का मान ज्ञात कीजिए।",
+   "o_hi": [
+    "121",
+    "117",
+    "116",
+    "109"
+   ],
+   "a": 1,
+   "e_hi": "x² − 12x + 36 + y² + 18y + 81 = 36 + 81 − 117 = 0, अतः (x − 6)² + (y + 9)² = 0। इसलिए x = 6, y = −9। x² + y² = 36 + 81 = 117।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 24 Jun 2025 · Shift 2",
+   "q_en": "If x² + y² − 12x + 18y + 117 = 0, then find the value of x² + y².",
+   "o_en": [
+    "121",
+    "117",
+    "116",
+    "109"
+   ],
+   "e_en": "x² − 12x + 36 + y² + 18y + 81 = 36 + 81 − 117 = 0, so (x − 6)² + (y + 9)² = 0. Hence x = 6, y = −9. x² + y² = 36 + 81 = 117.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-414269961d74",
+   "s": "maths",
+   "t": "geometry",
+   "d": 1,
+   "q_hi": "9 cm, 12 cm और 15 cm भुजा वाले त्रिभुज का क्षेत्रफल ज्ञात कीजिए।",
+   "o_hi": [
+    "42 cm²",
+    "48 cm²",
+    "54 cm²",
+    "60 cm²"
+   ],
+   "a": 2,
+   "e_hi": "9² + 12² = 81 + 144 = 225 = 15², अतः यह समकोण त्रिभुज है। क्षेत्रफल = ½ × 9 × 12 = 54 सेमी²।",
+   "pyq": "RRB NTPC UG CBT-1 · 14 Aug 2025 · Shift 1",
+   "q_en": "Find the area of a triangle with sides 9 cm, 12 cm and 15 cm.",
+   "o_en": [
+    "42 cm²",
+    "48 cm²",
+    "54 cm²",
+    "60 cm²"
+   ],
+   "e_en": "9² + 12² = 81 + 144 = 225 = 15², so it is a right triangle. Area = ½ × 9 × 12 = 54 cm².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-41f180bd38a7",
+   "s": "je_electrical",
+   "t": "power_systems",
+   "d": 2,
+   "q_en": "Which type of line is used to represent hidden edges or surfaces in a technical drawing, as per BIS SP 46-2003?",
+   "o_en": [
+    "Continuous thin line",
+    "Chain thin line",
+    "Dashed thin line",
+    "Continuous thick line"
+   ],
+   "a": 2,
+   "e_en": "As per BIS SP 46, hidden edges and outlines are drawn with a dashed thin line; continuous thick lines show visible outlines and chain thin lines show centre lines.",
+   "pyq": "RRB ALP CBT-1 · 2 May 2025",
+   "q_hi": "BIS SP 46-2003 के अनुसार, तकनीकी ड्राइंग में छिपे हुए किनारों या पृष्ठों को निरूपित करने के लिए किस प्रकार की रेखा का उपयोग किया जाता है?",
+   "o_hi": [
+    "सतत पतली रेखा",
+    "पतली चेन रेखा",
+    "असतत (dashed) पतली रेखा",
+    "सतत मोटी रेखा"
+   ],
+   "e_hi": "BIS SP 46 के अनुसार छिपे किनारे व रूपरेखा डैश्ड पतली रेखा से दिखाए जाते हैं; सतत मोटी रेखा दृश्य रूपरेखा और चेन पतली रेखा केंद्र रेखा दर्शाती है।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-44d1a39a445f",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "यदि द्विघात समीकरण x² − 8x + P = 0 और x² + 4x + Q = 0 का सार्व मूल 3 है, तो P + Q का मान ज्ञात कीजिए।",
+   "o_hi": [
+    "6",
+    "−6",
+    "−3",
+    "3"
+   ],
+   "a": 1,
+   "e_hi": "x = 3 रखने पर पहले समीकरण से 9 − 24 + P = 0, अतः P = 15। दूसरे से 9 + 12 + Q = 0, अतः Q = −21। P + Q = 15 − 21 = −6।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 11 Jun 2025 · Shift 3",
+   "q_en": "If 3 is a common root of the quadratic equations x² − 8x + P = 0 and x² + 4x + Q = 0, find the value of P + Q.",
+   "o_en": [
+    "6",
+    "−6",
+    "−3",
+    "3"
+   ],
+   "e_en": "Put x = 3. First equation: 9 − 24 + P = 0, so P = 15. Second: 9 + 12 + Q = 0, so Q = −21. P + Q = 15 − 21 = −6.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-49e95f71880c",
+   "s": "maths",
+   "t": "geometry",
+   "d": 2,
+   "q_hi": "किसी समलम्ब चतुर्भुज की दो समांतर भुजाओं की लंबाइयों का अंतर 6 cm है। उनके बीच की लंबवत दूरी 24 cm है। यदि समलम्ब चतुर्भुज का क्षेत्रफल 648 cm² है, तो समांतर भुजाओं की लंबाई ज्ञात कीजिए।",
+   "o_hi": [
+    "28 cm, 22 cm",
+    "30 cm, 24 cm",
+    "23 cm, 29 cm",
+    "36 cm, 30 cm"
+   ],
+   "a": 1,
+   "e_hi": "क्षेत्रफल = ½ × (a + b) × h: ½ × (a + b) × 24 = 648, अतः a + b = 54। a − b = 6 के साथ a = 30 सेमी और b = 24 सेमी।",
+   "pyq": "RRB NTPC UG CBT-1 · 14 Aug 2025 · Shift 3",
+   "q_en": "The difference between the lengths of the two parallel sides of a trapezium is 6 cm. The perpendicular distance between them is 24 cm. If the area of the trapezium is 648 cm², find the lengths of the parallel sides.",
+   "o_en": [
+    "28 cm, 22 cm",
+    "30 cm, 24 cm",
+    "23 cm, 29 cm",
+    "36 cm, 30 cm"
+   ],
+   "e_en": "Area = ½ × (a + b) × h: ½ × (a + b) × 24 = 648, so a + b = 54. With a − b = 6, a = 30 cm and b = 24 cm.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-4ee3315e0f03",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "10x² और 30xy का तृतीयानुपाती ज्ञात कीजिए।",
+   "o_hi": [
+    "87y²",
+    "90y²",
+    "92y²",
+    "93y²"
+   ],
+   "a": 1,
+   "e_hi": "सही उत्तर: 90y² (आधिकारिक उत्तर कुंजी)।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 12 Jun 2025 · Shift 3",
+   "q_en": "Find the third proportional to 10x² and 30xy.",
+   "o_en": [
+    "87y²",
+    "90y²",
+    "92y²",
+    "93y²"
+   ],
+   "e_en": "Correct answer: 90y² (official answer key).",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-508312d8bf4a",
+   "s": "science",
+   "t": "everyday_science",
+   "d": 1,
+   "q_hi": "स्थितिज ऊर्जा, ऊर्जा की निम्नलिखित में से किस श्रेणी में आती है?",
+   "o_hi": [
+    "रासायनिक ऊर्जा",
+    "ऊष्मीय ऊर्जा",
+    "यांत्रिक ऊर्जा",
+    "प्रकाश ऊर्जा"
+   ],
+   "a": 2,
+   "e_hi": "स्थितिज ऊर्जा और गतिज ऊर्जा मिलकर यांत्रिक ऊर्जा बनाती हैं, अतः स्थितिज ऊर्जा यांत्रिक ऊर्जा की श्रेणी में आती है।",
+   "pyq": "RRB ALP CBT-1 · 2 May 2025 · Shift 1",
+   "q_en": "Potential energy falls under which of the following categories of energy?",
+   "o_en": [
+    "Chemical energy",
+    "Thermal energy",
+    "Mechanical energy",
+    "Light energy"
+   ],
+   "e_en": "Potential energy and kinetic energy together form mechanical energy, so potential energy is a category of mechanical energy.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-50ab81686da9",
+   "s": "maths",
+   "t": "algebra",
+   "d": 3,
+   "q_hi": "मान लीजिए कि a एक विषम धनात्मक पूर्णांक है। यदि द्विघात समीकरण x² − (a − 1)x + 4a + 7 = 0 के मूल पूर्णांक हैं, तो a का न्यूनतम मान कितना होगा?",
+   "o_hi": [
+    "23",
+    "25",
+    "21",
+    "19"
+   ],
+   "a": 2,
+   "e_hi": "पूर्णांक मूल p और q मानें: p + q = a − 1 और pq = 4a + 7। तब pq = 4(p + q + 1) + 7, अतः (p − 4)(q − 4) = 27। युग्म (7, 13) से a = 21 और (5, 31) से a = 37; ऋणात्मक मूलों से a ऋणात्मक आता है। a का न्यूनतम मान 21 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 19 Jun 2025 · Shift 3",
+   "q_en": "Let a be an odd positive integer. If the roots of the quadratic equation x² − (a − 1)x + 4a + 7 = 0 are integers, what will be the minimum value of a?",
+   "o_en": [
+    "23",
+    "25",
+    "21",
+    "19"
+   ],
+   "e_en": "Let the integer roots be p and q: p + q = a − 1 and pq = 4a + 7. Then pq = 4(p + q + 1) + 7, so (p − 4)(q − 4) = 27. Pairs (7, 13) give a = 21 and (5, 31) give a = 37; negative-root pairs give a negative a. The minimum value of a is 21.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-50ddd7f97b54",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_hi": "पाँच ठोस घन, जिनमें से प्रत्येक का आयतन 39304 cm³ है, उनके सिरों को जोड़कर एक घनाभ बनाया जाता है। घनाभ का पार्श्व पृष्ठीय क्षेत्रफल (cm² में) कितना होगा?",
+   "o_hi": [
+    "13872",
+    "13905",
+    "13877",
+    "13838"
+   ],
+   "a": 0,
+   "e_hi": "भुजा = ∛39304 = 34 सेमी। घनाभ = 170 × 34 × 34। पार्श्व पृष्ठीय क्षेत्रफल = 2(l + b) × h = 2(170 + 34) × 34 = 13872 सेमी²। अतः उत्तर 13872 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 29 Aug 2025 · Shift 1",
+   "q_en": "Five solid cubes, each of volume 39304 cm³, are joined end to end to form a cuboid. Find the lateral surface area (in cm²) of the cuboid.",
+   "o_en": [
+    "13872",
+    "13905",
+    "13877",
+    "13838"
+   ],
+   "e_en": "Side = ∛39304 = 34 cm. Cuboid = 170 × 34 × 34. LSA = 2(l + b) × h = 2(170 + 34) × 34 = 13872 cm². So the answer is 13872.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-5300c04c3e24",
+   "s": "maths",
+   "t": "ratio_proportion",
+   "d": 3,
+   "q_hi": "8, 12 और 4 के चतुर्थ अनुपात तथा 6 और 9 के तृतीय अनुपात के बीच का अनुपात ज्ञात कीजिए।",
+   "o_hi": [
+    "4:9",
+    "5:11",
+    "7:11",
+    "9:13"
+   ],
+   "q_en": "Find the ratio between the fourth proportional of 8, 12 and 4, and the third proportional of 6 and 9.",
+   "o_en": [
+    "4:9",
+    "5:11",
+    "7:11",
+    "9:13"
+   ],
+   "a": 0,
+   "e_en": "Fourth proportional of 8, 12, 4 = 12 × 4 ÷ 8 = 6. Third proportional of 6 and 9 = 9² ÷ 6 = 13.5. Ratio = 6 : 13.5 = 4 : 9. So the answer is 4:9.",
+   "e_hi": "8, 12, 4 का चतुर्थानुपाती = 12 × 4 ÷ 8 = 6। 6 और 9 का तृतीयानुपाती = 9² ÷ 6 = 13.5। अनुपात = 6 : 13.5 = 4 : 9। अतः उत्तर 4:9 है।",
+   "pyq": "RRB JE CBT-1 · 25 Feb 2026"
+  },
+  {
+   "id": "pyqb-55a4d0746226",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "दो क्रमागत धनात्मक पूर्णांकों का गुणनफल 247 है। यदि इन दो पूर्णांकों में से छोटे पूर्णांक को x द्वारा निरूपित किया जाता है, तो निम्नलिखित में से कौन-सा, x का मान ज्ञात करने के लिए समीकरण के संगत होगा?",
+   "o_hi": [
+    "x² − x − 247 = 0",
+    "x² − x + 247 = 0",
+    "x² + x − 247 = 0",
+    "x² + x + 247 = 0"
+   ],
+   "a": 2,
+   "e_hi": "पूर्णांक x और x + 1 हैं, अतः x(x + 1) = 247, अर्थात् x² + x = 247। अतः समीकरण x² + x − 247 = 0 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 12 Jun 2025 · Shift 2",
+   "q_en": "The product of two consecutive positive integers is 247. If the smaller of these two integers is denoted by x, which of the following corresponds to the equation for finding the value of x?",
+   "o_en": [
+    "x² − x − 247 = 0",
+    "x² − x + 247 = 0",
+    "x² + x − 247 = 0",
+    "x² + x + 247 = 0"
+   ],
+   "e_en": "The integers are x and x + 1, so x(x + 1) = 247, i.e. x² + x = 247. So the equation is x² + x − 247 = 0.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-587a024952c6",
+   "s": "science",
+   "t": "everyday_science",
+   "d": 1,
+   "q_en": "Why does a combination of two thin blankets keep you warmer in the winter than a single thick blanket?",
+   "o_en": [
+    "Two thin blankets allow more heat to escape, keeping you warmer.",
+    "Two blankets create an additional insulating layer of air, reducing heat loss.",
+    "Two thin blankets absorb more heat from the surroundings than one thick blanket.",
+    "Two thin blankets generate more heat than one thick blanket."
+   ],
+   "a": 1,
+   "e_en": "Air is a poor conductor of heat. The layer of air trapped between two thin blankets acts as extra insulation and reduces heat loss from the body.",
+   "pyq": "RRB ALP CBT-1 · 2 May 2025",
+   "q_hi": "सर्दियों में एक मोटे कंबल की तुलना में दो पतले कंबलों का संयोजन आपको अधिक गर्म क्यों रखता है?",
+   "o_hi": [
+    "दो पतले कंबल अधिक ऊष्मा को बाहर निकलने देते हैं, जिससे आप अधिक गर्म रहते हैं।",
+    "दो कंबल वायु की एक अतिरिक्त विद्युतरोधी (insulating) परत बनाते हैं, जिससे ऊष्मा हानि कम होती है।",
+    "दो पतले कंबल आसपास के वातावरण से एक मोटे कंबल की तुलना में अधिक ऊष्मा अवशोषित करते हैं।",
+    "दो पतले कंबल एक मोटे कंबल से अधिक ऊष्मा उत्पन्न करते हैं।"
+   ],
+   "e_hi": "वायु ऊष्मा की कुचालक है। दो पतले कंबलों के बीच फँसी वायु की परत अतिरिक्त ऊष्मारोधी का कार्य करती है और शरीर से ऊष्मा की हानि घटाती है।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-58e3c5d06654",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_hi": "एक बेलनाकार पाइप का वक्र पृष्ठीय क्षेत्रफल और आयतन क्रमशः 565.2 m² और 1,695.6 m³ है। पाइप का संपूर्ण पृष्ठीय क्षेत्रफल ज्ञात कीजिए। (π = 3.14 का प्रयोग करें)",
+   "o_hi": [
+    "428.36 m²",
+    "791.28 m²",
+    "658.76 m²",
+    "548.29 m²"
+   ],
+   "q_en": "The curved surface area and the volume of a cylindrical pipe is 565.2 m² and 1,695.6 m³, respectively. Find the total surface area of the pipe. (Use π = 3.14)",
+   "o_en": [
+    "428.36 m²",
+    "791.28 m²",
+    "658.76 m²",
+    "548.29 m²"
+   ],
+   "a": 1,
+   "e_en": "V/CSA = (πr²h)/(2πrh) = r/2 = 1695.6/565.2 = 3, so r = 6 m. CSA = 2πrh gives h = 565.2/(2×3.14×6) = 15 m. TSA = CSA + 2πr² = 565.2 + 2×3.14×36 = 565.2 + 226.08 = 791.28 m².",
+   "e_hi": "V/वक्र पृष्ठ = (πr²h)/(2πrh) = r/2 = 1695.6/565.2 = 3, अतः r = 6 m। TSA = वक्र पृष्ठ + 2πr² = 565.2 + 2×3.14×36 = 565.2 + 226.08 = 791.28 m²।",
+   "pyq": "RRB Group D CBT · 11 Dec 2025 · Shift 1"
+  },
+  {
+   "id": "pyqb-5993730d435d",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "x(2x - 3) + 2(x² - 4) + 16 को सरल कीजिए।",
+   "o_hi": [
+    "4x² - 3x + 8",
+    "-4x² - 3x - 8",
+    "4x² - 3x - 8",
+    "-4x² - 3x + 8"
+   ],
+   "a": 0,
+   "e_hi": "x(2x − 3) + 2(x² − 4) + 16 = 2x² − 3x + 2x² − 8 + 16 = 4x² − 3x + 8। अतः उत्तर 4x² - 3x + 8 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 29 Aug 2025 · Shift 1",
+   "q_en": "Simplify x(2x - 3) + 2(x² - 4) + 16.",
+   "o_en": [
+    "4x² - 3x + 8",
+    "-4x² - 3x - 8",
+    "4x² - 3x - 8",
+    "-4x² - 3x + 8"
+   ],
+   "e_en": "x(2x − 3) + 2(x² − 4) + 16 = 2x² − 3x + 2x² − 8 + 16 = 4x² − 3x + 8. So the answer is 4x² - 3x + 8.",
+   "tr": "en"
+  },
+  {
    "id": "pyqb-5c85dd6e261f",
    "s": "reasoning",
    "t": "direction_sense",
@@ -301,6 +1299,56 @@
    "tr": "hi"
   },
   {
+   "id": "pyqb-5d239662ae78",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "यदि x² + y² − 10x + 26y + 194 = 0, तो x² + y² का मान ज्ञात कीजिए।",
+   "o_hi": [
+    "194",
+    "190",
+    "198",
+    "200"
+   ],
+   "a": 0,
+   "e_hi": "x² − 10x + 25 + y² + 26y + 169 = 25 + 169 − 194 = 0, अतः (x − 5)² + (y + 13)² = 0। इसलिए x = 5, y = −13। x² + y² = 25 + 169 = 194।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 24 Jun 2025 · Shift 3",
+   "q_en": "If x² + y² − 10x + 26y + 194 = 0, then find the value of x² + y².",
+   "o_en": [
+    "194",
+    "190",
+    "198",
+    "200"
+   ],
+   "e_en": "x² − 10x + 25 + y² + 26y + 169 = 25 + 169 − 194 = 0, so (x − 5)² + (y + 13)² = 0. Hence x = 5, y = −13. x² + y² = 25 + 169 = 194.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-5ff12692839e",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "(2x − 5y)² + (5x + 2y)² + (2x + 5y)(2x − 5y) को सरल कीजिए।",
+   "o_hi": [
+    "34x² − 4y²",
+    "−33x² − 4y²",
+    "−34x² + 4y²",
+    "33x² + 4y²"
+   ],
+   "a": 3,
+   "e_hi": "(2x − 5y)² = 4x² − 20xy + 25y²; (5x + 2y)² = 25x² + 20xy + 4y²; (2x + 5y)(2x − 5y) = 4x² − 25y²। योग = 33x² + 4y²। अतः उत्तर 33x² + 4y² है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 5 Jun 2025 · Shift 1",
+   "q_en": "Simplify (2x − 5y)² + (5x + 2y)² + (2x + 5y)(2x − 5y).",
+   "o_en": [
+    "34x² − 4y²",
+    "−33x² − 4y²",
+    "−34x² + 4y²",
+    "33x² + 4y²"
+   ],
+   "e_en": "(2x − 5y)² = 4x² − 20xy + 25y²; (5x + 2y)² = 25x² + 20xy + 4y²; (2x + 5y)(2x − 5y) = 4x² − 25y². Sum = 33x² + 4y². So the answer is 33x² + 4y².",
+   "tr": "en"
+  },
+  {
    "id": "pyqb-615318151f6a",
    "s": "je_mechanical",
    "t": "manufacturing_processes",
@@ -322,6 +1370,180 @@
     "बोरिंग औज़ार"
    ],
    "e_hi": "थ्रेडिंग औज़ार से खराद पर चूड़ियाँ काटी जाती हैं। पार्टिंग औज़ार जॉब को काटकर अलग करता है, नर्लिंग औज़ार पकड़ के लिए खुरदरा पैटर्न बनाता है और बोरिंग औज़ार छेद को बड़ा करता है।"
+  },
+  {
+   "id": "pyqb-6312a117f6f3",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "द्विघात समीकरण 2x² + 4x + 8 = 0 के ____________ हैं।",
+   "o_hi": [
+    "दो भिन्न वास्तविक मूल",
+    "कोई वास्तविक मूल नहीं",
+    "2 से अधिक वास्तविक मूल",
+    "दो समान वास्तविक मूल"
+   ],
+   "a": 1,
+   "e_hi": "विविक्तकर = b² − 4ac = 4² − 4 × 2 × 8 = 16 − 64 = −48, जो ऋणात्मक है। अतः समीकरण के कोई वास्तविक मूल नहीं हैं।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 11 Jun 2025 · Shift 2",
+   "q_en": "The quadratic equation 2x² + 4x + 8 = 0 has ____________.",
+   "o_en": [
+    "two distinct real roots",
+    "no real roots",
+    "more than 2 real roots",
+    "two equal real roots"
+   ],
+   "e_en": "Discriminant = b² − 4ac = 4² − 4 × 2 × 8 = 16 − 64 = −48, which is negative. So the equation has no real roots.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-6489e8d435ba",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "द्विघात समीकरण 3x² + 2x + 5 = 0 के मूलों की प्रकृति निर्धारित कीजिए।",
+   "o_hi": [
+    "वास्तविक और समान मूल",
+    "2 से अधिक वास्तविक मूल",
+    "वास्तविक और भिन्न मूल",
+    "सम्मिश्र मूल (काल्पनिक मूल)"
+   ],
+   "a": 3,
+   "e_hi": "विविक्तकर D = b² − 4ac = 2² − 4 × 3 × 5 = 4 − 60 = −56, जो ऋणात्मक है। अतः मूल सम्मिश्र (काल्पनिक) हैं।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 9 Jun 2025 · Shift 3",
+   "q_en": "Determine the nature of the roots of the quadratic equation 3x² + 2x + 5 = 0.",
+   "o_en": [
+    "Real and equal roots",
+    "More than 2 real roots",
+    "Real and distinct roots",
+    "Complex roots (imaginary roots)"
+   ],
+   "e_en": "Discriminant D = b² − 4ac = 2² − 4 × 3 × 5 = 4 − 60 = −56, which is negative. So the roots are complex (imaginary).",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-6541908afa3d",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 3,
+   "q_hi": "एक घनाभ की लंबाई, चौड़ाई और ऊंचाई का अनुपात 10 : 17 : 14 है, तथा इसका संपूर्ण पृष्ठीय क्षेत्रफल 1096 cm² है। घनाभ की लंबाई (cm में) ज्ञात कीजिए।",
+   "o_hi": [
+    "5",
+    "10",
+    "1",
+    "17"
+   ],
+   "a": 1,
+   "e_hi": "मान लें l, b, h = 10k, 17k, 14k। संपूर्ण पृष्ठीय क्षेत्रफल = 2(lb + bh + hl) = 2k²(170 + 238 + 140) = 1096k²। क्षेत्रफल 1096 है, अतः k² = 1 और k = 1। लंबाई = 10k = 10। इसलिए उत्तर 10 cm है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 9 Jun 2025 · Shift 1",
+   "q_en": "The ratio of the length, breadth and height of a cuboid is 10 : 17 : 14, and its total surface area is 1096 cm². Find the length (in cm) of the cuboid.",
+   "o_en": [
+    "5",
+    "10",
+    "1",
+    "17"
+   ],
+   "e_en": "Let l, b, h = 10k, 17k, 14k. TSA = 2(lb + bh + hl) = 2k²(170 + 238 + 140) = 1096k². Since TSA = 1096, k² = 1 and k = 1. Length = 10k = 10. So the answer is 10 cm.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-667def032ec7",
+   "s": "reasoning",
+   "t": "syllogism",
+   "d": 2,
+   "q_hi": "दिए गए कथनों और निष्कर्षों को ध्यानपूर्वक पढ़ें। आपको दिए गए कथनों को सत्य मानना है, भले ही वे सामान्यतः ज्ञात तथ्यों से भिन्न प्रतीत होते हों। आपको यह तय करना है कि कौन-से निष्कर्ष दिए गए कथनों का तार्किक रूप से अनुसरण करते हैं।\nकथन: सभी रग, पंखे हैं। कोई भी पंखा, कार नहीं है।\nनिष्कर्ष (I) : कुछ रग, कारें हैं।\nनिष्कर्ष (II) : कुछ पंखे, रग हैं।",
+   "o_hi": [
+    "केवल निष्कर्ष (I) अनुसरण करता है",
+    "न तो निष्कर्ष (I) और न ही (II) अनुसरण करता है",
+    "निष्कर्ष (I) और (II) दोनों अनुसरण करते हैं",
+    "केवल निष्कर्ष (II) अनुसरण करता है"
+   ],
+   "a": 3,
+   "e_hi": "सभी रग फैन हैं और कोई फैन कार नहीं, अतः कोई रग कार नहीं; निष्कर्ष I नहीं निकलता। सभी रग फैन हैं, इसलिए कुछ फैन रग हैं; निष्कर्ष II निकलता है। अतः केवल निष्कर्ष II अनुसरण करता है।",
+   "pyq": "RRB ALP CBT-2 Wiremen · 28 Jul 2026 · Shift 2",
+   "q_en": "Read the given statements and conclusions carefully. You have to take the given statements to be true, even if they seem to be at variance with commonly known facts. You have to decide which conclusions logically follow from the given statements.\nStatements: All rugs are fans. No fan is a car.\nConclusion (I): Some rugs are cars.\nConclusion (II): Some fans are rugs.",
+   "o_en": [
+    "Only conclusion (I) follows",
+    "Neither conclusion (I) nor (II) follows",
+    "Both conclusions (I) and (II) follow",
+    "Only conclusion (II) follows"
+   ],
+   "e_en": "All rugs are fans and no fan is a car, so no rug is a car; I does not follow. Since all rugs are fans, some fans are rugs; II follows. So only conclusion II follows.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-671ea4134a4b",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "x(9x − 8) + 7(x² − 3) + 18 को सरल करें।",
+   "o_hi": [
+    "16x² − 8x − 3",
+    "16x² − 8x + 3",
+    "−16x² − 8x + 3",
+    "−16x² − 8x − 3"
+   ],
+   "a": 0,
+   "e_hi": "x(9x − 8) + 7(x² − 3) + 18 = 9x² − 8x + 7x² − 21 + 18 = 16x² − 8x − 3।",
+   "pyq": "RRB NTPC UG CBT-1 · 12 Aug 2025 · Shift 2",
+   "q_en": "Simplify x(9x − 8) + 7(x² − 3) + 18.",
+   "o_en": [
+    "16x² − 8x − 3",
+    "16x² − 8x + 3",
+    "−16x² − 8x + 3",
+    "−16x² − 8x − 3"
+   ],
+   "e_en": "x(9x − 8) + 7(x² − 3) + 18 = 9x² − 8x + 7x² − 21 + 18 = 16x² − 8x − 3.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-6906e360f0e8",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 3,
+   "q_hi": "एक समलंब चतुर्भुज के आकार के मैदान की समांतर भुजाएँ 60 m और 77 m हैं। असमांतर भुजाएँ 25 m और 26 m हैं। मैदान का क्षेत्रफल कितना है?",
+   "o_hi": [
+    "1,720 m²",
+    "1,812 m²",
+    "1,644 m²",
+    "1,524 m²"
+   ],
+   "q_en": "A field in the shape of a trapezium has parallel sides of 60 m and 77 m. The non-parallel sides are 25 m and 26 m. What is the area of the field?",
+   "o_en": [
+    "1,720 m²",
+    "1,812 m²",
+    "1,644 m²",
+    "1,524 m²"
+   ],
+   "a": 2,
+   "e_en": "Remove the 60 m rectangle: a triangle with sides 25, 26, 17 remains. s = 34, area = √(34 × 9 × 8 × 17) = 204, so height = 2 × 204 ÷ 17 = 24 m. Area = ½ × (60 + 77) × 24 = 1644. So the answer is 1,644 m².",
+   "e_hi": "60 m का आयत हटाने पर 25, 26, 17 भुजाओं वाला त्रिभुज बचता है। s = 34, क्षेत्रफल = √(34 × 9 × 8 × 17) = 204, अतः ऊँचाई = 2 × 204 ÷ 17 = 24 m। क्षेत्रफल = ½ × (60 + 77) × 24 = 1644। अतः उत्तर 1,644 m² है।",
+   "pyq": "RRB Group D CBT · 28 Nov 2025 · Shift 2"
+  },
+  {
+   "id": "pyqb-6a296b6fa633",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "दिए गए व्यंजक का गुणनखंड कीजिए। 100a² + 300ab + 225b²",
+   "o_hi": [
+    "(10a + 15b)²",
+    "(15a − 10b)²",
+    "(15a + 10b)²",
+    "(10a − 15b)²"
+   ],
+   "a": 0,
+   "e_hi": "100a² + 300ab + 225b² = (10a)² + 2 × 10a × 15b + (15b)² = (10a + 15b)²। अतः उत्तर (10a + 15b)² है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 12 Jun 2025 · Shift 3",
+   "q_en": "Factorise the given expression. 100a² + 300ab + 225b²",
+   "o_en": [
+    "(10a + 15b)²",
+    "(15a − 10b)²",
+    "(15a + 10b)²",
+    "(10a − 15b)²"
+   ],
+   "e_en": "100a² + 300ab + 225b² = (10a)² + 2 × 10a × 15b + (15b)² = (10a + 15b)². So the answer is (10a + 15b)².",
+   "tr": "en"
   },
   {
    "id": "pyqb-6b2ebcf06793",
@@ -349,6 +1571,80 @@
    "tr": "en"
   },
   {
+   "id": "pyqb-6b749edd4df6",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 1,
+   "q_hi": "यदि एक घनाभ की लंबाई 33 cm, चौड़ाई 4 cm और आयतन 7524 cm³ है, तो घनाभ की ऊंचाई (cm में) ज्ञात कीजिए।",
+   "o_hi": [
+    "57",
+    "67",
+    "54",
+    "60"
+   ],
+   "a": 0,
+   "e_hi": "आयतन = l × b × h, अतः h = 7524 ÷ (33 × 4) = 7524 ÷ 132 = 57। अतः उत्तर 57 cm है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 21 Jun 2025 · Shift 2",
+   "q_en": "If the length of a cuboid is 33 cm, its breadth is 4 cm and its volume is 7524 cm³, find the height of the cuboid (in cm).",
+   "o_en": [
+    "57",
+    "67",
+    "54",
+    "60"
+   ],
+   "e_en": "Volume = l × b × h, so h = 7524 ÷ (33 × 4) = 7524 ÷ 132 = 57. So the answer is 57 cm.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-6b76272a4d3e",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "x(7x − 2) + 5(x² − 3) + 13 को सरल करें।",
+   "o_hi": [
+    "−12x² − 2x + 2",
+    "−12x² − 2x − 2",
+    "12x² − 2x − 2",
+    "12x² − 2x + 2"
+   ],
+   "a": 2,
+   "e_hi": "x(7x − 2) = 7x² − 2x तथा 5(x² − 3) = 5x² − 15। योग + 13 = 12x² − 2x − 15 + 13। अतः उत्तर 12x² − 2x − 2 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 22 Aug 2025 · Shift 3",
+   "q_en": "Simplify x(7x − 2) + 5(x² − 3) + 13.",
+   "o_en": [
+    "−12x² − 2x + 2",
+    "−12x² − 2x − 2",
+    "12x² − 2x − 2",
+    "12x² − 2x + 2"
+   ],
+   "e_en": "x(7x − 2) = 7x² − 2x and 5(x² − 3) = 5x² − 15. Sum + 13 = 12x² − 2x − 15 + 13. So the answer is 12x² − 2x − 2.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-6b968a2b5ff9",
+   "s": "gk",
+   "t": "indian_polity",
+   "d": 1,
+   "q_hi": "भारतीय संविधान के अनुच्छेद 75 के अनुसार, मंत्रिपरिषद में मंत्रियों (प्रधानमंत्री सहित) की कुल संख्या, हाउस ऑफ द पीपल, अर्थात् लोकसभा के कुल सदस्यों के कितने प्रतिशत से अधिक नहीं होगी?",
+   "o_hi": [
+    "15%",
+    "25%",
+    "20%",
+    "10%"
+   ],
+   "q_en": "According to the Article 75 of the Indian Constitution, the total number of ministers (including the Prime Minister) in the Council of Ministers shall NOT exceed what percentage of the total members of the House of the People, i.e., Lok Sabha?",
+   "o_en": [
+    "15%",
+    "25%",
+    "20%",
+    "10%"
+   ],
+   "a": 0,
+   "e_en": "Article 75(1A), added by the 91st Amendment Act 2003, limits the total number of ministers including the PM to 15% of the total members of the Lok Sabha.",
+   "e_hi": "91वें संशोधन अधिनियम 2003 द्वारा जोड़ा गया अनुच्छेद 75(1A) प्रधानमंत्री सहित कुल मंत्रियों की संख्या लोकसभा के कुल सदस्यों के 15% तक सीमित करता है।",
+   "pyq": "RRB JE CBT-2 Civil · 2 Jul 2026"
+  },
+  {
    "id": "pyqb-6c8560c7b0de",
    "s": "reasoning",
    "t": "direction_sense",
@@ -371,6 +1667,31 @@
     "4 km, towards west"
    ],
    "e_en": "Take A as (0, 0). North 25 km → (0, 25); left, west 15 km → (−15, 25); left, south 26 km → (−15, −1); left, east 19 km → (4, −1); left, north 1 km → P (4, 0). P is 4 km east of A, so to reach A he must go 4 km west. The published key marks a different option, which does not match the working.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-6dcd1063058c",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 1,
+   "q_hi": "किसी वर्ग का परिमाप 336 m है। इसका क्षेत्रफल (m² में) ज्ञात कीजिए।",
+   "o_hi": [
+    "7052",
+    "7057",
+    "7036",
+    "7056"
+   ],
+   "a": 3,
+   "e_hi": "भुजा = 336 ÷ 4 = 84 मी। क्षेत्रफल = 84² = 7056 मी²। अतः उत्तर 7056 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 12 Aug 2025 · Shift 1",
+   "q_en": "The perimeter of a square is 336 m. Find its area (in m²).",
+   "o_en": [
+    "7052",
+    "7057",
+    "7036",
+    "7056"
+   ],
+   "e_en": "Side = 336 ÷ 4 = 84 m. Area = 84² = 7056 m². So the answer is 7056.",
    "tr": "en"
   },
   {
@@ -399,6 +1720,206 @@
    "tr": "en"
   },
   {
+   "id": "pyqb-7136e6692212",
+   "s": "maths",
+   "t": "algebra",
+   "d": 3,
+   "q_hi": "दो द्विघात समीकरण, x² - 5x + 6 = 0 और 2x² - kx + 6 = 0, का एक मूल सार्व है। k का संभावित मान क्या है?",
+   "o_hi": [
+    "9",
+    "7",
+    "11",
+    "5"
+   ],
+   "a": 1,
+   "e_hi": "x² − 5x + 6 = 0 के मूल 2 और 3 हैं। 2x² − kx + 6 = 0 में x = 2 रखने पर 8 − 2k + 6 = 0, अतः k = 7। (x = 3 से k = 8 आता है, जो विकल्प में नहीं है।) अतः उत्तर 7 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 21 Jun 2025 · Shift 1",
+   "q_en": "The two quadratic equations x² - 5x + 6 = 0 and 2x² - kx + 6 = 0 have a common root. What is a possible value of k?",
+   "o_en": [
+    "9",
+    "7",
+    "11",
+    "5"
+   ],
+   "e_en": "x² − 5x + 6 = 0 has roots 2 and 3. Putting x = 2 in 2x² − kx + 6 = 0: 8 − 2k + 6 = 0, so k = 7. (x = 3 would give k = 8, which is not an option.) So the answer is 7.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-71c8574e554d",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "यदि x = asinθ और y = acosθ है, तो x, y और a के बीच संबंध ज्ञात कीजिए।",
+   "o_hi": [
+    "x² - y² = -a²",
+    "x² + y² = a²",
+    "x² - y² = a²",
+    "x² + y² = -a²"
+   ],
+   "a": 1,
+   "e_hi": "सही उत्तर: x2 + y2 = a2 (आधिकारिक उत्तर कुंजी)।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 18 Mar 2026 · Shift 1",
+   "q_en": "If x = asinθ and y = acosθ, find the relationship between x, y and a.",
+   "o_en": [
+    "x² - y² = -a²",
+    "x² + y² = a²",
+    "x² - y² = a²",
+    "x² + y² = -a²"
+   ],
+   "e_en": "Correct answer: x2 + y2 = a2 (official answer key).",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-72de9d9a63cd",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "(2x + 3)(x − 5) − (x − 2)(3x + 4) को सरल कीजिए।",
+   "o_hi": [
+    "x² −5x −7",
+    "−x² +5x −7",
+    "−x² −5x +7",
+    "−x² −5x −7"
+   ],
+   "a": 3,
+   "e_hi": "(2x + 3)(x − 5) = 2x² − 7x − 15 और (x − 2)(3x + 4) = 3x² − 2x − 8। अंतर = 2x² − 7x − 15 − 3x² + 2x + 8 = −x² − 5x − 7।",
+   "pyq": "RRB Group D CBT · 28 Nov 2025 · Shift 2",
+   "q_en": "Simplify (2x + 3)(x − 5) − (x − 2)(3x + 4).",
+   "o_en": [
+    "x² −5x −7",
+    "−x² +5x −7",
+    "−x² −5x +7",
+    "−x² −5x −7"
+   ],
+   "e_en": "(2x + 3)(x − 5) = 2x² − 7x − 15 and (x − 2)(3x + 4) = 3x² − 2x − 8. Difference = 2x² − 7x − 15 − 3x² + 2x + 8 = −x² − 5x − 7.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-72ef0a5a8a5f",
+   "s": "je_mechanical",
+   "t": "thermodynamics",
+   "d": 1,
+   "q_en": "The SI unit of temperature is/are _____.",
+   "o_en": [
+    "celsius",
+    "fahrenheit",
+    "kelvin",
+    "both kelvin and celsius"
+   ],
+   "a": 2,
+   "e_en": "Kelvin (K) is the SI base unit of thermodynamic temperature. Celsius is a derived/commonly used scale and Fahrenheit is not an SI unit.",
+   "pyq": "RRB ALP CBT-1 · 2 May 2025",
+   "q_hi": "ताप का SI मात्रक _____ है/हैं।",
+   "o_hi": [
+    "सेल्सियस",
+    "फारेनहाइट",
+    "केल्विन",
+    "केल्विन और सेल्सियस दोनों"
+   ],
+   "e_hi": "केल्विन (K) ऊष्मागतिक ताप का SI मूल मात्रक है। सेल्सियस प्रचलित पैमाना है और फ़ारेनहाइट SI मात्रक नहीं है।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-74f5beddeb64",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "(5x − 2y)² + (2x + 5y)² + (5x + 2y)(5x − 2y) को सरल कीजिए।",
+   "o_hi": [
+    "−55x² + 25y²",
+    "−54x² − 25y²",
+    "54x² + 25y²",
+    "55x² − 25y²"
+   ],
+   "a": 2,
+   "e_hi": "(5x − 2y)² = 25x² − 20xy + 4y²; (2x + 5y)² = 4x² + 20xy + 25y²; (5x + 2y)(5x − 2y) = 25x² − 4y²। योग = 54x² + 25y²। अतः उत्तर 54x² + 25y² है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 6 Jun 2025 · Shift 2",
+   "q_en": "Simplify (5x − 2y)² + (2x + 5y)² + (5x + 2y)(5x − 2y).",
+   "o_en": [
+    "−55x² + 25y²",
+    "−54x² − 25y²",
+    "54x² + 25y²",
+    "55x² − 25y²"
+   ],
+   "e_en": "(5x − 2y)² = 25x² − 20xy + 4y²; (2x + 5y)² = 4x² + 20xy + 25y²; (5x + 2y)(5x − 2y) = 25x² − 4y². Sum = 54x² + 25y². So the answer is 54x² + 25y².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-75755e4150d9",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "6x² और 18xy का तृतीयानुपाती ज्ञात कीजिए।",
+   "o_hi": [
+    "52y²",
+    "53y²",
+    "54y²",
+    "51y²"
+   ],
+   "a": 2,
+   "e_hi": "a और b का तृतीयानुपाती b² ÷ a = (18xy)² ÷ 6x² = 324x²y² ÷ 6x² = 54y²। अतः उत्तर 54y² है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 13 Jun 2025 · Shift 2",
+   "q_en": "Find the third proportional to 6x² and 18xy.",
+   "o_en": [
+    "52y²",
+    "53y²",
+    "54y²",
+    "51y²"
+   ],
+   "e_en": "Third proportional to a and b is b² ÷ a = (18xy)² ÷ 6x² = 324x²y² ÷ 6x² = 54y². So the answer is 54y².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-7def110f2223",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "द्विघात समीकरण x² + 3x + k = 0 का विविक्तकर 9 के बराबर है। k का मान क्या है?",
+   "o_hi": [
+    "−1",
+    "0",
+    "2",
+    "1"
+   ],
+   "a": 1,
+   "e_hi": "विविक्तकर = b² − 4ac = 3² − 4(1)(k) = 9 − 4k। 9 − 4k = 9 रखने पर k = 0।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 16 Jun 2025 · Shift 2",
+   "q_en": "The discriminant of the quadratic equation x² + 3x + k = 0 is equal to 9. What is the value of k?",
+   "o_en": [
+    "−1",
+    "0",
+    "2",
+    "1"
+   ],
+   "e_en": "Discriminant = b² − 4ac = 3² − 4(1)(k) = 9 − 4k. Setting 9 − 4k = 9 gives k = 0.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-7f140f09ed58",
+   "s": "maths",
+   "t": "trigonometry",
+   "d": 2,
+   "q_hi": "(sec∅ − tan∅)² (1 + sin∅)² ÷ cos²∅ का मान ज्ञात कीजिए।",
+   "o_hi": [
+    "0",
+    "2",
+    "−2",
+    "1"
+   ],
+   "a": 3,
+   "e_hi": "(sec∅ − tan∅)² = (1 − sin∅)² / cos²∅। (1 + sin∅)² से गुणा करने पर (1 − sin²∅)² / cos²∅ = cos⁴∅ / cos²∅ = cos²∅। cos²∅ से भाग देने पर 1 प्राप्त होता है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 11 Jun 2025 · Shift 1",
+   "q_en": "Find the value of (sec∅ − tan∅)² (1 + sin∅)² ÷ cos²∅.",
+   "o_en": [
+    "0",
+    "2",
+    "−2",
+    "1"
+   ],
+   "e_en": "(sec∅ − tan∅)² = (1 − sin∅)² / cos²∅. Multiplying by (1 + sin∅)² gives (1 − sin²∅)² / cos²∅ = cos⁴∅ / cos²∅ = cos²∅. Dividing by cos²∅ gives 1.",
+   "tr": "en"
+  },
+  {
    "id": "pyqb-7fa7a008836f",
    "s": "maths",
    "t": "algebra",
@@ -422,6 +1943,56 @@
    ],
    "e_hi": "x³ + y³ = (x + y)³ − 3xy(x + y), इसलिए 16 = 64 − 12xy, यानी 12xy = 48 और xy = 4।",
    "tr": "hi"
+  },
+  {
+   "id": "pyqb-88d245f2c0d7",
+   "s": "maths",
+   "t": "geometry",
+   "d": 3,
+   "q_en": "Which of the following options is NOT a necessary characteristic of a kite?",
+   "o_en": [
+    "At least one diagonal is bisected by the other diagonal.",
+    "At least one pair of opposite angles is congruent.",
+    "The pairs of opposite angles are bisected by the corresponding diagonals.",
+    "The diagonals are perpendicular to each other."
+   ],
+   "a": 2,
+   "e_en": "In a kite, only one diagonal (the axis of symmetry) bisects the pair of angles it joins; the other pair of angles is not bisected. So 'pairs of opposite angles are bisected' is not a necessary property.",
+   "pyq": "RRB ALP CBT-1 · 2 May 2025",
+   "q_hi": "निम्नलिखित में से कौन-सा विकल्प पतंग (kite) की आवश्यक विशेषता नहीं है?",
+   "o_hi": [
+    "कम से कम एक विकर्ण दूसरे विकर्ण द्वारा समद्विभाजित होता है।",
+    "सम्मुख कोणों का कम से कम एक युग्म सर्वांगसम होता है।",
+    "सम्मुख कोणों के युग्म संगत विकर्णों द्वारा समद्विभाजित होते हैं।",
+    "विकर्ण एक-दूसरे के लंबवत होते हैं।"
+   ],
+   "e_hi": "पतंग में केवल एक विकर्ण (सममिति अक्ष) अपने जोड़े गए कोणों को समद्विभाजित करता है; दूसरे युग्म के कोण समद्विभाजित नहीं होते। अतः 'दोनों युग्म समद्विभाजित' आवश्यक गुण नहीं है।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-896acdc07d21",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "समीकरणों x² − 21x + 110 = 0 और 110 + x − x² = 0 का उभयनिष्ठ मूल (common root) ज्ञात कीजिए।",
+   "o_hi": [
+    "10",
+    "11",
+    "–10",
+    "–11"
+   ],
+   "a": 1,
+   "e_hi": "x² − 21x + 110 = (x − 10)(x − 11) = 0 से x = 10, 11। 110 + x − x² = 0 अर्थात x² − x − 110 = (x − 11)(x + 10) = 0 से x = 11, −10। उभयनिष्ठ मूल 11 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 19 Mar 2026 · Shift 1",
+   "q_en": "Find the common root of the equations x² − 21x + 110 = 0 and 110 + x − x² = 0.",
+   "o_en": [
+    "10",
+    "11",
+    "–10",
+    "–11"
+   ],
+   "e_en": "x² − 21x + 110 = (x − 10)(x − 11) = 0 gives x = 10, 11. 110 + x − x² = 0 means x² − x − 110 = (x − 11)(x + 10) = 0 gives x = 11, −10. The common root is 11.",
+   "tr": "en"
   },
   {
    "id": "pyqb-8a1e614093b8",
@@ -449,11 +2020,909 @@
    "tr": "en"
   },
   {
+   "id": "pyqb-8c836e80098a",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "द्विघात समीकरण 2x² + x + 3 = 0 के मूलों की प्रकृति ज्ञात कीजिए।",
+   "o_hi": [
+    "परिमेय मूल",
+    "वास्तविक मूल और बराबर",
+    "भिन्‍न वास्‍तविक मूल",
+    "अधिकल्पित मूल"
+   ],
+   "a": 3,
+   "e_hi": "विविक्तकर D = b² − 4ac = 1 − 4 × 2 × 3 = −23 < 0, अतः मूल काल्पनिक (अवास्तविक) हैं।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 24 Jun 2025 · Shift 2",
+   "q_en": "Find the nature of the roots of the quadratic equation 2x² + x + 3 = 0.",
+   "o_en": [
+    "Rational roots",
+    "Real and equal roots",
+    "Distinct real roots",
+    "Imaginary roots"
+   ],
+   "e_en": "Discriminant D = b² − 4ac = 1 − 4 × 2 × 3 = −23 < 0, so the roots are imaginary (not real).",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-90a7e9c6265d",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_hi": "5 m लंबाई और 3 m चौड़ाई वाली एक आयताकार पानी की टंकी में 1.5 m की गहराई तक पानी भरा हुआ है। गीले पृष्ठ का क्षेत्रफल ज्ञात कीजिए।",
+   "o_hi": [
+    "24 m²",
+    "39 m²",
+    "36 m²",
+    "54 m²"
+   ],
+   "a": 1,
+   "e_hi": "गीला पृष्ठ = तल + पानी की गहराई तक चारों दीवारें = lb + 2h(l + b) = 5 × 3 + 2 × 1.5 × (5 + 3) = 15 + 24 = 39। अतः उत्तर 39 m² है।",
+   "pyq": "RRB Group D CBT · 9 Feb 2026 · Shift 3",
+   "q_en": "A rectangular water tank of length 5 m and breadth 3 m is filled with water up to a depth of 1.5 m. Find the area of the wet surface.",
+   "o_en": [
+    "24 m²",
+    "39 m²",
+    "36 m²",
+    "54 m²"
+   ],
+   "e_en": "Wet surface = base + four walls up to water depth = lb + 2h(l + b) = 5 × 3 + 2 × 1.5 × (5 + 3) = 15 + 24 = 39. So the answer is 39 m².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-941da29a44df",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "X, A² के अनुक्रमानुपाती है और A, Y के व्युत्क्रमानुपाती है। यदि Y का मान 6 होने पर X का मान 97 होता है, तो Y का मान 2 होने पर X का मान ज्ञात कीजिए।",
+   "o_hi": [
+    "871",
+    "873",
+    "872",
+    "875"
+   ],
+   "a": 1,
+   "e_hi": "X ∝ A² और A ∝ 1/Y, अतः X ∝ 1/Y², अर्थात X × Y² अचर है। 97 × 6² = 97 × 36 = 3492। Y = 2 पर X = 3492 ÷ 4 = 873। अतः उत्तर 873 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 9 Jun 2025 · Shift 1",
+   "q_en": "X is directly proportional to A² and A is inversely proportional to Y. If the value of X is 97 when the value of Y is 6, find the value of X when the value of Y is 2.",
+   "o_en": [
+    "871",
+    "873",
+    "872",
+    "875"
+   ],
+   "e_en": "X ∝ A² and A ∝ 1/Y, so X ∝ 1/Y², i.e. X × Y² is constant. 97 × 6² = 97 × 36 = 3492. For Y = 2: X = 3492 ÷ 4 = 873. So the answer is 873.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-9468a0bac0e9",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "द्विघात व्यंजक 10(x −1) − 5x² + 4(2 − x) + 8 का अधिकतम मान क्या होगा?",
+   "o_hi": [
+    "8.7",
+    "9.6",
+    "7.8",
+    "6.9"
+   ],
+   "a": 2,
+   "e_hi": "प्रसार करने पर: 10x − 10 − 5x² + 8 − 4x + 8 = −5x² + 6x + 6। अधिकतम मान x = −b/2a = 0.6 पर: −5(0.36) + 3.6 + 6 = −1.8 + 9.6 = 7.8। इसलिए उत्तर 7.8 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 22 Mar 2026 · Shift 3",
+   "q_en": "What will be the maximum value of the quadratic expression 10(x −1) − 5x² + 4(2 − x) + 8?",
+   "o_en": [
+    "8.7",
+    "9.6",
+    "7.8",
+    "6.9"
+   ],
+   "e_en": "Expand: 10x − 10 − 5x² + 8 − 4x + 8 = −5x² + 6x + 6. Maximum at x = −b/2a = 0.6: −5(0.36) + 3.6 + 6 = −1.8 + 9.6 = 7.8. So the answer is 7.8.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-94b6a3eada7b",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 3,
+   "q_hi": "यदि एक आयत की लंबाई 6 m बढ़ा दी जाए और चौड़ाई 5 m घटा दी जाए, तो इसका क्षेत्रफल 7 m² बढ़ जाता है। यदि लंबाई 6 m घटा दी जाए और चौड़ाई 7 m बढ़ा दी जाए, तो इसका क्षेत्रफल 31 m² जाता है। मूल आयत का परिमाप (m में) कितना है?",
+   "o_hi": [
+    "214",
+    "215",
+    "217",
+    "216"
+   ],
+   "a": 0,
+   "e_hi": "(l+6)(b−5) = lb+7 से 6b − 5l = 37। (l−6)(b+7) = lb+31 से 7l − 6b = 73। जोड़ने पर 2l = 110, l = 55 और b = 52। परिमाप = 2(55 + 52) = 214। अतः उत्तर 214 m है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 20 Jun 2025 · Shift 1",
+   "q_en": "If the length of a rectangle is increased by 6 m and the breadth is decreased by 5 m, its area increases by 7 m². If the length is decreased by 6 m and the breadth is increased by 7 m, its area increases by 31 m². What is the perimeter (in m) of the original rectangle?",
+   "o_en": [
+    "214",
+    "215",
+    "217",
+    "216"
+   ],
+   "e_en": "(l+6)(b−5) = lb+7 gives 6b − 5l = 37. (l−6)(b+7) = lb+31 gives 7l − 6b = 73. Adding: 2l = 110, l = 55; then b = 52. Perimeter = 2(55 + 52) = 214. So the answer is 214 m.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-95130164cf89",
+   "s": "maths",
+   "t": "trigonometry",
+   "d": 1,
+   "q_hi": "नीचे दिए गए व्यंजकों में से किसका मान cos²(θ) + sin²(θ) के मान के बराबर है?",
+   "o_hi": [
+    "cosec²(θ) + cot²(θ)",
+    "1 + tan²(θ) + (1- sec²(θ))",
+    "1 + tan²(θ) - (1- sec²(θ))",
+    "cosec²(θ) + sec²(θ)"
+   ],
+   "a": 1,
+   "e_hi": "cos²θ + sin²θ = 1। विकल्प 2: 1 + tan²θ + 1 − sec²θ = 2 + (tan²θ − sec²θ) = 2 − 1 = 1। अन्य विकल्प 1 के बराबर नहीं हैं।",
+   "pyq": "RRB NTPC UG CBT-1 · 18 Jun 2026 · Shift 1",
+   "q_en": "Which of the expressions given below is equal in value to cos²(θ) + sin²(θ)?",
+   "o_en": [
+    "cosec²(θ) + cot²(θ)",
+    "1 + tan²(θ) + (1- sec²(θ))",
+    "1 + tan²(θ) - (1- sec²(θ))",
+    "cosec²(θ) + sec²(θ)"
+   ],
+   "e_en": "cos²θ + sin²θ = 1. Option 2: 1 + tan²θ + 1 − sec²θ = 2 + (tan²θ − sec²θ) = 2 − 1 = 1. The other options do not equal 1.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-9a206d2d84a2",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_hi": "एक बेलन का वक्र पृष्ठीय क्षेत्रफल उसके सम्‍पूर्ण पृष्ठीय क्षेत्रफल का आधा है। यदि इसकी ऊँचाई 10 cm है, तो बेलन का आयतन (cm³ में) ज्ञात कीजिए।",
+   "o_hi": [
+    "1000π",
+    "992π",
+    "1005π",
+    "993π"
+   ],
+   "a": 0,
+   "e_hi": "वक्र पृष्ठीय क्षेत्रफल = ½ कुल पृष्ठीय क्षेत्रफल, अर्थात 2πrh = 2πr² (क्योंकि TSA = 2πrh + 2πr²), अतः r = h = 10 cm। आयतन = πr²h = π × 100 × 10 = 1000π cm³। अतः उत्तर: 1000π।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 19 Jun 2025 · Shift 2",
+   "q_en": "The curved surface area of a cylinder is half of its total surface area. If its height is 10 cm, find the volume of the cylinder (in cm³).",
+   "o_en": [
+    "1000π",
+    "992π",
+    "1005π",
+    "993π"
+   ],
+   "e_en": "CSA = ½ TSA means 2πrh = 2πr² (since TSA = 2πrh + 2πr²), so r = h = 10 cm. Volume = πr²h = π × 100 × 10 = 1000π cm³. So the answer is 1000π.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-9b2a282c38f4",
+   "s": "maths",
+   "t": "trigonometry",
+   "d": 3,
+   "q_hi": "सरल कीजिए: (cos⁴ A −sin⁴A + 1) cosec² A",
+   "o_hi": [
+    "tan²A",
+    "cot²A",
+    "2 tan²A",
+    "2 cot²A"
+   ],
+   "a": 3,
+   "e_hi": "cos⁴A − sin⁴A = (cos²A − sin²A)(cos²A + sin²A) = cos²A − sin²A। इसमें 1 = sin²A + cos²A जोड़ने पर 2cos²A मिलता है। cosec²A = 1/sin²A से गुणा करने पर 2cot²A।",
+   "pyq": "RRB NTPC UG CBT-1 · 12 Aug 2025 · Shift 2",
+   "q_en": "Simplify: (cos⁴ A −sin⁴A + 1) cosec² A",
+   "o_en": [
+    "tan²A",
+    "cot²A",
+    "2 tan²A",
+    "2 cot²A"
+   ],
+   "e_en": "cos⁴A − sin⁴A = (cos²A − sin²A)(cos²A + sin²A) = cos²A − sin²A. Adding 1 = sin²A + cos²A gives 2cos²A. Multiplying by cosec²A = 1/sin²A gives 2cot²A.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-a00d493d49dd",
+   "s": "maths",
+   "t": "algebra",
+   "d": 3,
+   "q_hi": "'c' का मान ज्ञात कीजिए ताकि द्विघात समीकरण 2x² − 3x + c = 0 और x² - 9x − 22 = 0 का एक उभयनिष्ठ मूल 11 हो।",
+   "o_hi": [
+    "−157",
+    "−237",
+    "−209",
+    "−107"
+   ],
+   "a": 2,
+   "e_hi": "11, 2x² − 3x + c = 0 का मूल है, अतः 2 × 121 − 33 + c = 0, अर्थात् 242 − 33 + c = 0 और c = −209। (जाँच: 11² − 99 − 22 = 0।) अतः उत्तर −209 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 13 Jun 2025 · Shift 1",
+   "q_en": "Find the value of 'c' such that the quadratic equations 2x² − 3x + c = 0 and x² - 9x − 22 = 0 have a common root 11.",
+   "o_en": [
+    "−157",
+    "−237",
+    "−209",
+    "−107"
+   ],
+   "e_en": "11 is a root of 2x² − 3x + c = 0, so 2 × 121 − 33 + c = 0, i.e. 242 − 33 + c = 0 and c = −209. (Check: 11² − 99 − 22 = 0.) So the answer is −209.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-a03faefadbdf",
+   "s": "maths",
+   "t": "geometry",
+   "d": 1,
+   "q_hi": "एक समद्विबाहु त्रिभुज ABC में, बराबर भुजाएं AB और AC प्रत्येक 10 cm हैं, और आधार BC, 12 cm है। त्रिभुज का क्षेत्रफल ज्ञात कीजिए।",
+   "o_hi": [
+    "48 cm²",
+    "45 cm²",
+    "36 cm²",
+    "40 cm²"
+   ],
+   "a": 0,
+   "e_hi": "A से BC पर ऊँचाई = √(10² − 6²) = √64 = 8 cm। क्षेत्रफल = ½ × 12 × 8 = 48। अतः उत्तर 48 cm² है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 27 Mar 2026 · Shift 1",
+   "q_en": "In an isosceles triangle ABC, the equal sides AB and AC are each 10 cm, and the base BC is 12 cm. Find the area of the triangle.",
+   "o_en": [
+    "48 cm²",
+    "45 cm²",
+    "36 cm²",
+    "40 cm²"
+   ],
+   "e_en": "Height from A to BC = √(10² − 6²) = √64 = 8 cm. Area = ½ × 12 × 8 = 48. So the answer is 48 cm².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-a066a2550f22",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "2³ × 7² × 12, 2² × 12² × 18 और 7³ × 12² × 18² का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
+   "o_hi": [
+    "2⁷ x 3⁵ x 7³",
+    "2⁷ x 3⁶ x 7²",
+    "2⁷ x 3⁶ x 7³",
+    "2⁷ x 3⁶ x 7⁴"
+   ],
+   "a": 2,
+   "e_hi": "अभाज्य गुणनखंड: 2³ × 7² × 12 = 2⁵ × 3 × 7²; 2² × 12² × 18 = 2⁷ × 3⁴; 7³ × 12² × 18² = 2⁶ × 3⁶ × 7³। LCM में सबसे बड़ी घातें: 2⁷ × 3⁶ × 7³। अतः उत्तर 27 x 36 x 73 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 22 Aug 2025 · Shift 2",
+   "q_en": "Find the LCM of 2³ × 7² × 12, 2² × 12² × 18 and 7³ × 12² × 18².",
+   "o_en": [
+    "2⁷ x 3⁵ x 7³",
+    "2⁷ x 3⁶ x 7²",
+    "2⁷ x 3⁶ x 7³",
+    "2⁷ x 3⁶ x 7⁴"
+   ],
+   "e_en": "Prime factors: 2³ × 7² × 12 = 2⁵ × 3 × 7²; 2² × 12² × 18 = 2⁷ × 3⁴; 7³ × 12² × 18² = 2⁶ × 3⁶ × 7³. LCM takes highest powers: 2⁷ × 3⁶ × 7³. So the answer is 27 x 36 x 73.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-a4ac52a6822d",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "x(3x - 7) + 7(x² -4) + 18 को सरल कीजिए।",
+   "o_hi": [
+    "10x² - 7x - 10",
+    "-10x² -7x + 10",
+    "-10x² -7x -10",
+    "10x² - 7x + 10"
+   ],
+   "a": 0,
+   "e_hi": "x(3x − 7) + 7(x² − 4) + 18 = 3x² − 7x + 7x² − 28 + 18 = 10x² − 7x − 10।",
+   "pyq": "RRB NTPC UG CBT-1 · 13 Aug 2025 · Shift 2",
+   "q_en": "Simplify x(3x - 7) + 7(x² -4) + 18.",
+   "o_en": [
+    "10x² - 7x - 10",
+    "-10x² -7x + 10",
+    "-10x² -7x -10",
+    "10x² - 7x + 10"
+   ],
+   "e_en": "x(3x − 7) + 7(x² − 4) + 18 = 3x² − 7x + 7x² − 28 + 18 = 10x² − 7x − 10.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-a5547a99e65d",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "(x + y)² और (x - y)² के बीच माध्यानुपाती ज्ञात कीजिए, (जहाँ x और y प्राकृतिक संख्याएँ हैं और x > y है)।",
+   "o_hi": [
+    "x² + y²",
+    "xy + y²",
+    "xy + x²",
+    "x² – y²"
+   ],
+   "a": 3,
+   "e_hi": "सही उत्तर: x² – y² (आधिकारिक उत्तर कुंजी)।",
+   "pyq": "RRB NTPC UG CBT-1 · 16 Jun 2026 · Shift 1",
+   "q_en": "Find the mean proportional between (x + y)² and (x - y)² (where x and y are natural numbers and x > y).",
+   "o_en": [
+    "x² + y²",
+    "xy + y²",
+    "xy + x²",
+    "x² – y²"
+   ],
+   "e_en": "Correct answer: x² – y² (official answer key).",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-a9277fa44fc1",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 3,
+   "q_hi": "यदि एक आयत की लंबाई 7 m कम कर दी जाए और चौड़ाई 5 m बढ़ा दी जाए, तो उसका क्षेत्रफल 21 m² कम हो जाता है, तथा यदि उसकी लंबाई 4 m बढ़ा दी जाए और चौड़ाई 5 m बढ़ा दी जाए, तो क्षेत्रफल 67 m² बढ़ जाता है। आयत का मूल क्षेत्रफल ज्ञात कीजिए।",
+   "o_hi": [
+    "21.8 m²",
+    "12.8 m²",
+    "15.6 m²",
+    "21 m²"
+   ],
+   "q_en": "The area of a rectangle gets reduced by 21 m² if its length is reduced by 7 m and breadth is increased by 5 m and if its length is increased by 4 m and breadth is increased by 5 m, the area is increased by 67 m². Find the original area of the rectangle.",
+   "o_en": [
+    "21.8 m²",
+    "12.8 m²",
+    "15.6 m²",
+    "21 m²"
+   ],
+   "a": 3,
+   "e_en": "(l − 7)(b + 5) = lb − 21 gives 5l − 7b = 14. (l + 4)(b + 5) = lb + 67 gives 5l + 4b = 47. Subtracting, 11b = 33, so b = 3 and l = 7. Area = 7 × 3 = 21. So the answer is 21 m².",
+   "e_hi": "(l − 7)(b + 5) = lb − 21 से 5l − 7b = 14। (l + 4)(b + 5) = lb + 67 से 5l + 4b = 47। घटाने पर 11b = 33, अतः b = 3 और l = 7। क्षेत्रफल = 7 × 3 = 21। अतः उत्तर 21 m² है।",
+   "pyq": "RRB Group D CBT · 9 Feb 2026 · Shift 3"
+  },
+  {
+   "id": "pyqb-a9a9de04b9ac",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 1,
+   "q_hi": "एक वर्ग का परिमाप 248 m है। इसका क्षेत्रफल (m² में) ज्ञात कीजिए।",
+   "o_hi": [
+    "3840",
+    "3816",
+    "3848",
+    "3844"
+   ],
+   "a": 3,
+   "e_hi": "भुजा = 248 ÷ 4 = 62 मी। क्षेत्रफल = 62² = 3844 मी²। अतः उत्तर 3844 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 11 Aug 2025 · Shift 2",
+   "q_en": "The perimeter of a square is 248 m. Find its area (in m²).",
+   "o_en": [
+    "3840",
+    "3816",
+    "3848",
+    "3844"
+   ],
+   "e_en": "Side = 248 ÷ 4 = 62 m. Area = 62² = 3844 m². So the answer is 3844.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-ad330ba815fa",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "x(2x - 8) + 5(x² -3) + 12 को सरल कीजिए।",
+   "o_hi": [
+    "-7x² -8x + 3",
+    "7x² - 8x + 3",
+    "-7x² -8x -3",
+    "7x² - 8x - 3"
+   ],
+   "a": 3,
+   "e_hi": "x(2x − 8) + 5(x² − 3) + 12 = 2x² − 8x + 5x² − 15 + 12 = 7x² − 8x − 3।",
+   "pyq": "RRB NTPC UG CBT-1 · 13 Aug 2025 · Shift 1",
+   "q_en": "Simplify x(2x - 8) + 5(x² -3) + 12.",
+   "o_en": [
+    "-7x² -8x + 3",
+    "7x² - 8x + 3",
+    "-7x² -8x -3",
+    "7x² - 8x - 3"
+   ],
+   "e_en": "x(2x − 8) + 5(x² − 3) + 12 = 2x² − 8x + 5x² − 15 + 12 = 7x² − 8x − 3.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-aec6877593a0",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_hi": "पाँच ठोस घन, जिनमें से प्रत्येक का आयतन 512000 cm³ है, उनके सिरों को जोड़कर एक घनाभ बनाया जाता है। घनाभ का पार्श्व पृष्ठीय क्षेत्रफल (cm² में) कितना होगा?",
+   "o_hi": [
+    "76949",
+    "76800",
+    "76903",
+    "76820"
+   ],
+   "a": 1,
+   "e_hi": "भुजा = ∛512000 = 80 सेमी। घनाभ = 400 × 80 × 80। पार्श्व पृष्ठीय क्षेत्रफल = 2(l + b) × h = 2(400 + 80) × 80 = 76800 सेमी²। अतः उत्तर 76800 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 28 Aug 2025 · Shift 2",
+   "q_en": "Five solid cubes, each of volume 512000 cm³, are joined end to end to form a cuboid. Find the lateral surface area (in cm²) of the cuboid.",
+   "o_en": [
+    "76949",
+    "76800",
+    "76903",
+    "76820"
+   ],
+   "e_en": "Side = ∛512000 = 80 cm. Cuboid = 400 × 80 × 80. LSA = 2(l + b) × h = 2(400 + 80) × 80 = 76800 cm². So the answer is 76800.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-b0369340313b",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 3,
+   "q_en": "The area of a rectangle decreases by 9 m² when its length is reduced by 5 m and its breadth is increased by 3 m. However, if the length is increased by 3 m and the breadth is increased by 2 m, the area increases by 67 m². Find the original area of the rectangle.",
+   "o_en": [
+    "152 m²",
+    "156 m²",
+    "151 m²",
+    "153 m²"
+   ],
+   "a": 3,
+   "e_en": "Let length l, breadth b. (l−5)(b+3) = lb − 9 gives 3l − 5b = 6. (l+3)(b+2) = lb + 67 gives 2l + 3b = 61. Solving: b = 9, l = 17. Area = 17 × 9 = 153. So the answer is 153 m².",
+   "pyq": "RRB Group D CBT · 15 Dec 2025 · Shift 1",
+   "q_hi": "किसी आयत की लंबाई 5 m घटाने और चौड़ाई 3 m बढ़ाने पर उसका क्षेत्रफल 9 m² घट जाता है। परंतु, यदि लंबाई 3 m और चौड़ाई 2 m बढ़ाई जाए, तो क्षेत्रफल 67 m² बढ़ जाता है। आयत का मूल क्षेत्रफल ज्ञात कीजिए।",
+   "o_hi": [
+    "152 m²",
+    "156 m²",
+    "151 m²",
+    "153 m²"
+   ],
+   "e_hi": "माना लंबाई l, चौड़ाई b। (l−5)(b+3) = lb − 9 से 3l − 5b = 6। (l+3)(b+2) = lb + 67 से 2l + 3b = 61। हल करने पर b = 9, l = 17। क्षेत्रफल = 17 × 9 = 153। अतः उत्तर 153 m² है।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-b214e365987d",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 3,
+   "q_hi": "एक घनाभ की लंबाई, चौड़ाई और ऊँचाई का अनुपात 5 : 3 : 2 है। यदि घनाभ का संपूर्ण पृष्ठीय क्षेत्रफल 992 m² है, तो इसका आयतन ज्ञात कीजिए।",
+   "o_hi": [
+    "1,980 m³",
+    "1,920 m³",
+    "2,040 m³",
+    "2,070 m³"
+   ],
+   "q_en": "The length, breadth and height of a cuboid are in the ratio 5 : 3 : 2. If the total surface area of the cuboid is 992 m², find its volume.",
+   "o_en": [
+    "1,980 m³",
+    "1,920 m³",
+    "2,040 m³",
+    "2,070 m³"
+   ],
+   "a": 1,
+   "e_en": "Let sides be 5x, 3x, 2x. TSA = 2(15 + 6 + 10)x² = 62x² = 992, so x² = 16, x = 4. Volume = 20 × 12 × 8 = 1,920 m3.",
+   "e_hi": "माना भुजाएँ 5x, 3x, 2x. कुल पृष्ठीय क्षेत्रफल = 2(15 + 6 + 10)x² = 62x² = 992, अतः x² = 16, x = 4. आयतन = 20 × 12 × 8 = 1,920 m3.",
+   "pyq": "RRB Group D CBT · 3 Dec 2025 · Shift 1"
+  },
+  {
+   "id": "pyqb-b819d5f4258c",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "सरल कीजिए: x(6x − 9) + 6(x² − 3) + 19",
+   "o_hi": [
+    "−12x² − 9x − 1",
+    "−12x² − 9x + 1",
+    "12x² − 9x −1",
+    "12x² − 9x + 1"
+   ],
+   "a": 3,
+   "e_hi": "x(6x − 9) + 6(x² − 3) + 19 = 6x² − 9x + 6x² − 18 + 19 = 12x² − 9x + 1।",
+   "pyq": "RRB NTPC UG CBT-1 · 3 Sep 2025 · Shift 3",
+   "q_en": "Simplify: x(6x − 9) + 6(x² − 3) + 19",
+   "o_en": [
+    "−12x² − 9x − 1",
+    "−12x² − 9x + 1",
+    "12x² − 9x −1",
+    "12x² − 9x + 1"
+   ],
+   "e_en": "x(6x − 9) + 6(x² − 3) + 19 = 6x² − 9x + 6x² − 18 + 19 = 12x² − 9x + 1.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-bbf2adee512b",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_hi": "एक आयताकार पार्क की लंबाई उसकी चौड़ाई से 27 m अधिक है। इसका क्षेत्रफल 2268 m² है। इसकी चौड़ाई (m में) ज्ञात कीजिए।",
+   "o_hi": [
+    "38",
+    "40",
+    "23",
+    "36"
+   ],
+   "a": 3,
+   "e_hi": "माना चौड़ाई = b, लंबाई = b + 27। b(b + 27) = 2268। b = 36 लेने पर 36 × 63 = 2268। अतः चौड़ाई 36 m है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 9 Jun 2025 · Shift 2",
+   "q_en": "The length of a rectangular park is 27 m more than its breadth. Its area is 2268 m². Find its breadth (in m).",
+   "o_en": [
+    "38",
+    "40",
+    "23",
+    "36"
+   ],
+   "e_en": "Let breadth = b, length = b + 27. b(b + 27) = 2268. Try b = 36: 36 × 63 = 2268. So the breadth is 36 m.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-be7323b3a6d0",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 1,
+   "q_hi": "यदि एक कमरे की लंबाई, चौड़ाई और ऊंचाई क्रमशः 10.5 m, 8.5 m और 11 m है, तो कमरे की चारों दीवारों का क्षेत्रफल (m² में) कितना है?",
+   "o_hi": [
+    "418",
+    "414",
+    "412",
+    "416"
+   ],
+   "a": 0,
+   "e_hi": "चारों दीवारों का क्षेत्रफल = 2(l + b) × h = 2(10.5 + 8.5) × 11 = 2 × 19 × 11 = 418। अतः उत्तर 418 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 22 Aug 2025 · Shift 2",
+   "q_en": "If the length, breadth and height of a room are 10.5 m, 8.5 m and 11 m respectively, what is the area (in m²) of the four walls of the room?",
+   "o_en": [
+    "418",
+    "414",
+    "412",
+    "416"
+   ],
+   "e_en": "Area of four walls = 2(l + b) × h = 2(10.5 + 8.5) × 11 = 2 × 19 × 11 = 418. So the answer is 418.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-befe2d6d43a6",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "2x² और 12xy का तृतीयानुपाती ज्ञात कीजिए।",
+   "o_hi": [
+    "71y²",
+    "74y²",
+    "72y²",
+    "73y²"
+   ],
+   "a": 2,
+   "e_hi": "a और b का तृतीयानुपाती b² ÷ a = (12xy)² ÷ 2x² = 144x²y² ÷ 2x² = 72y²। अतः उत्तर 72y² है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 12 Jun 2025 · Shift 2",
+   "q_en": "Find the third proportional to 2x² and 12xy.",
+   "o_en": [
+    "71y²",
+    "74y²",
+    "72y²",
+    "73y²"
+   ],
+   "e_en": "Third proportional to a and b is b² ÷ a = (12xy)² ÷ 2x² = 144x²y² ÷ 2x² = 72y². So the answer is 72y².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-c01d39b523fa",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "दो द्विघात समीकरणों x² + x + p = 0 और x² + 2x − 3 = 0 का एक मूल उभयनिष्ठ है। p का संभावित मान क्या है?",
+   "o_hi": [
+    "−3",
+    "−2",
+    "−4",
+    "−1"
+   ],
+   "a": 1,
+   "e_hi": "x² + 2x − 3 = (x + 3)(x − 1) = 0 से x = 1 या −3। x² + x + p = 0 में x = 1 रखने पर: 1 + 1 + p = 0, अतः p = −2 (x = −3 से p = −6 आता है, जो विकल्प में नहीं है)। अतः उत्तर −2 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 24 Mar 2026 · Shift 1",
+   "q_en": "The two quadratic equations x² + x + p = 0 and x² + 2x − 3 = 0 have a common root. What is the possible value of p?",
+   "o_en": [
+    "−3",
+    "−2",
+    "−4",
+    "−1"
+   ],
+   "e_en": "x² + 2x − 3 = (x + 3)(x − 1) = 0 gives x = 1 or −3. Putting x = 1 in x² + x + p = 0: 1 + 1 + p = 0, so p = −2 (x = −3 would give p = −6, which is not an option). So the answer is −2.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-c0dc942980e1",
+   "s": "maths",
+   "t": "trigonometry",
+   "d": 2,
+   "q_hi": "3 + tan² ∅ + cot² ∅ − sec² ∅ cosec² ∅ का मान ज्ञात कीजिए।",
+   "o_hi": [
+    "0",
+    "1",
+    "2",
+    "−1"
+   ],
+   "a": 1,
+   "e_hi": "sec²θ cosec²θ = (1 + tan²θ)(1 + cot²θ) = 1 + cot²θ + tan²θ + 1 = 2 + tan²θ + cot²θ। अतः व्यंजक = 3 + tan²θ + cot²θ − 2 − tan²θ − cot²θ = 1। इसलिए उत्तर 1 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 9 Jun 2025 · Shift 1",
+   "q_en": "Find the value of 3 + tan² ∅ + cot² ∅ − sec² ∅ cosec² ∅.",
+   "o_en": [
+    "0",
+    "1",
+    "2",
+    "−1"
+   ],
+   "e_en": "sec²θ cosec²θ = (1 + tan²θ)(1 + cot²θ) = 1 + cot²θ + tan²θ + 1 = 2 + tan²θ + cot²θ. So the expression = 3 + tan²θ + cot²θ − 2 − tan²θ − cot²θ = 1. So the answer is 1.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-c2421eec574e",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "सरल कीजिए: x(3x − 9) + 3(x² − 2) + 14",
+   "o_hi": [
+    "−6x² − 9x − 8",
+    "−6x² − 9x + 8",
+    "6x² − 9x − 8",
+    "6x² − 9x + 8"
+   ],
+   "a": 3,
+   "e_hi": "x(3x − 9) + 3(x² − 2) + 14 = 3x² − 9x + 3x² − 6 + 14 = 6x² − 9x + 8।",
+   "pyq": "RRB NTPC UG CBT-1 · 3 Sep 2025 · Shift 2",
+   "q_en": "Simplify: x(3x − 9) + 3(x² − 2) + 14",
+   "o_en": [
+    "−6x² − 9x − 8",
+    "−6x² − 9x + 8",
+    "6x² − 9x − 8",
+    "6x² − 9x + 8"
+   ],
+   "e_en": "x(3x − 9) + 3(x² − 2) + 14 = 3x² − 9x + 3x² − 6 + 14 = 6x² − 9x + 8.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-c437d27ce8c3",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "समीकरण x² − 2x + 13 = 0 का विविक्तकर कितना है? साथ ही, यह भी निर्धारित करें कि इस समीकरण के कितने वास्तविक हल हैं।",
+   "o_hi": [
+    "44, दो वास्तविक मूल",
+    "40, दो बराबर मूल",
+    "−48, कोई वास्तविक मूल नहीं",
+    "46, एक वास्तविक मूल"
+   ],
+   "a": 2,
+   "e_hi": "x² − 2x + 13 = 0 के लिए D = b² − 4ac = 4 − 52 = −48। D < 0 होने से कोई वास्तविक मूल नहीं है। अतः उत्तर −48, no real roots है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 5 Jun 2025 · Shift 2",
+   "q_en": "What is the discriminant of the equation x² − 2x + 13 = 0? Also determine how many real solutions this equation has.",
+   "o_en": [
+    "44, two real roots",
+    "40, two equal roots",
+    "−48, no real roots",
+    "46, one real root"
+   ],
+   "e_en": "For x² − 2x + 13 = 0, D = b² − 4ac = 4 − 52 = −48. Since D < 0, there are no real roots. So the answer is −48, no real roots.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-c508b543edd6",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_hi": "पाँच ठोस घन, जिनमें से प्रत्येक का आयतन 3375 cm³ है, उनके सिरों को जोड़कर एक घनाभ बनाया जाता है। घनाभ का पार्श्व पृष्ठीय क्षेत्रफल (cm² में) कितना होगा?",
+   "o_hi": [
+    "2700",
+    "2801",
+    "2694",
+    "2409"
+   ],
+   "a": 0,
+   "e_hi": "घन की भुजा = ∛3375 = 15 cm। घनाभ = 75 × 15 × 15। पार्श्व पृष्ठीय क्षेत्रफल = 2(l + b)h = 2(75 + 15) × 15 = 2700। अतः उत्तर 2700 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 22 Aug 2025 · Shift 1",
+   "q_en": "Five solid cubes, each of volume 3375 cm³, are joined end to end to form a cuboid. What will be the lateral surface area (in cm²) of the cuboid?",
+   "o_en": [
+    "2700",
+    "2801",
+    "2694",
+    "2409"
+   ],
+   "e_en": "Cube side = ∛3375 = 15 cm. Cuboid = 75 × 15 × 15. Lateral surface area = 2(l + b)h = 2(75 + 15) × 15 = 2700. So the answer is 2700.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-c77ea0b91500",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 1,
+   "q_hi": "किसी वर्ग का परिमाप 340 m है। इसका क्षेत्रफल ( m² में) ज्ञात कीजिए।",
+   "o_hi": [
+    "7225",
+    "7207",
+    "7200",
+    "7204"
+   ],
+   "a": 0,
+   "e_hi": "भुजा = 340 ÷ 4 = 85 m। क्षेत्रफल = भुजा² = 85² = 7225। अतः उत्तर 7225 m² है।",
+   "pyq": "RRB NTPC UG CBT-1 · 19 Aug 2025 · Shift 2",
+   "q_en": "The perimeter of a square is 340 m. Find its area (in m²).",
+   "o_en": [
+    "7225",
+    "7207",
+    "7200",
+    "7204"
+   ],
+   "e_en": "Side = 340 ÷ 4 = 85 m. Area = side² = 85² = 7225. So the answer is 7225 m².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-c89bab0b6d9d",
+   "s": "maths",
+   "t": "geometry",
+   "d": 1,
+   "q_hi": "एक बहुभुज के सभी आंतरिक कोणों का योग 4500° है। बहुभुज में कितनी भुजाएं होंगी?",
+   "o_hi": [
+    "26",
+    "24",
+    "25",
+    "27"
+   ],
+   "a": 3,
+   "e_hi": "अंतः कोणों का योग = (n − 2) × 180°। अतः (n − 2) × 180 = 4500, n − 2 = 25 और n = 27।",
+   "pyq": "RRB Group D CBT · 6 Feb 2026 · Shift 2",
+   "q_en": "The sum of all the interior angles of a polygon is 4500°. How many sides will the polygon have?",
+   "o_en": [
+    "26",
+    "24",
+    "25",
+    "27"
+   ],
+   "e_en": "Sum of interior angles = (n − 2) × 180°. So (n − 2) × 180 = 4500, n − 2 = 25 and n = 27.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-cb71122c4d19",
+   "s": "maths",
+   "t": "algebra",
+   "d": 3,
+   "q_hi": "नीचे दिए गए विकल्पों में से कौन-सा विकल्प 216x³ + 27y³ + 324x²y + 162xy² के समतुल्य है?",
+   "o_hi": [
+    "(8x + 3y)³",
+    "(6x + 6y)³",
+    "(6x + 3y)³",
+    "(3x + 6y)³"
+   ],
+   "a": 2,
+   "e_hi": "(6x + 3y)³ = 216x³ + 3(6x)²(3y) + 3(6x)(3y)² + 27y³ = 216x³ + 324x²y + 162xy² + 27y³। अतः उत्तर (6x + 3y)³ है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 11 Jun 2025 · Shift 1",
+   "q_en": "Which of the options given below is equivalent to 216x³ + 27y³ + 324x²y + 162xy²?",
+   "o_en": [
+    "(8x + 3y)³",
+    "(6x + 6y)³",
+    "(6x + 3y)³",
+    "(3x + 6y)³"
+   ],
+   "e_en": "(6x + 3y)³ = 216x³ + 3(6x)²(3y) + 3(6x)(3y)² + 27y³ = 216x³ + 324x²y + 162xy² + 27y³. So the answer is (6x + 3y)³.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-cb8172514340",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 3,
+   "q_hi": "एक आयत की लंबाई 5 m बढ़ा दी जाए और चौड़ाई 7 m घटा दी जाए, तो इसका क्षेत्रफल 8 m² बढ़ जाता है। यदि लंबाई 5 m घटा दी जाए और चौड़ाई 8 m बढ़ा दी जाए, तो इसका क्षेत्रफल 33 m² बढ़ जाता है। मूल आयत का परिमाप (m में) कितना होगा?",
+   "o_hi": [
+    "574",
+    "576",
+    "575",
+    "573"
+   ],
+   "a": 0,
+   "e_hi": "माना लंबाई l, चौड़ाई b। (l+5)(b−7) = lb + 8 → 5b − 7l = 43। (l−5)(b+8) = lb + 33 → 8l − 5b = 73। जोड़ने पर l = 116, फिर b = 171। परिमाप = 2(116 + 171) = 574 m। अतः उत्तर 574 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 6 Jun 2025 · Shift 2",
+   "q_en": "If the length of a rectangle is increased by 5 m and its breadth is decreased by 7 m, its area increases by 8 m². If the length is decreased by 5 m and the breadth is increased by 8 m, its area increases by 33 m². What will be the perimeter (in m) of the original rectangle?",
+   "o_en": [
+    "574",
+    "576",
+    "575",
+    "573"
+   ],
+   "e_en": "Let length l, breadth b. (l+5)(b−7) = lb + 8 → 5b − 7l = 43. (l−5)(b+8) = lb + 33 → 8l − 5b = 73. Adding: l = 116, then b = 171. Perimeter = 2(116 + 171) = 574 m. So the answer is 574.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-cd5855c1595e",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "x(3x - 6) + 4(x² -5) + 15 को सरल कीजिए।",
+   "o_hi": [
+    "7x² - 6x - 5",
+    "7x² - 6x + 5",
+    "-7x² -6x -5",
+    "-7x² -6x + 5"
+   ],
+   "a": 0,
+   "e_hi": "x(3x − 6) + 4(x² − 5) + 15 = 3x² − 6x + 4x² − 20 + 15 = 7x² − 6x − 5।",
+   "pyq": "RRB NTPC UG CBT-1 · 4 Sep 2025 · Shift 2",
+   "q_en": "Simplify x(3x - 6) + 4(x² -5) + 15.",
+   "o_en": [
+    "7x² - 6x - 5",
+    "7x² - 6x + 5",
+    "-7x² -6x -5",
+    "-7x² -6x + 5"
+   ],
+   "e_en": "x(3x − 6) + 4(x² − 5) + 15 = 3x² − 6x + 4x² − 20 + 15 = 7x² − 6x − 5.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-cdcb743143a7",
+   "s": "maths",
+   "t": "algebra",
+   "d": 3,
+   "q_hi": "यदि द्विघात समीकरण 6x² − 7x − 20 = 0 और 6x² + bx −10 = 0 में एक मूल सार्व है, तो b का मान ज्ञात कीजिए।",
+   "o_hi": [
+    "−11",
+    "10",
+    "−10",
+    "11"
+   ],
+   "a": 0,
+   "e_hi": "6x² − 7x − 20 = 0 के मूल 5/2 और −4/3 हैं। x = 5/2 को 6x² + bx − 10 = 0 में रखने पर: 37.5 + 2.5b − 10 = 0, अतः b = −11। (x = −4/3 से b = 0.5 आता है, जो विकल्प में नहीं है।) अतः b = −11।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 18 Jun 2025 · Shift 3",
+   "q_en": "If the quadratic equations 6x² − 7x − 20 = 0 and 6x² + bx −10 = 0 have a common root, find the value of b.",
+   "o_en": [
+    "−11",
+    "10",
+    "−10",
+    "11"
+   ],
+   "e_en": "6x² − 7x − 20 = 0 has roots 5/2 and −4/3. Putting x = 5/2 in 6x² + bx − 10 = 0: 37.5 + 2.5b − 10 = 0, so b = −11. (x = −4/3 gives b = 0.5, not an option.) So b = −11.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-cdd24737f1e3",
+   "s": "science",
+   "t": "everyday_science",
+   "d": 1,
+   "q_en": "What is the first step to take in case of a power failure in a workshop?",
+   "o_en": [
+    "Panic and leave the premises immediately",
+    "Continue working as usual",
+    "Ignore the situation and wait for power to return",
+    "Check if emergency lighting and backup power are functional"
+   ],
+   "a": 3,
+   "e_en": "On a power failure, first check that emergency lighting and backup power are working so people can stay safe and machines can be shut down properly.",
+   "pyq": "RRB ALP CBT-1 · 2 May 2025",
+   "q_hi": "कार्यशाला में बिजली जाने पर पहला कदम क्या उठाया जाना चाहिए?",
+   "o_hi": [
+    "घबरा जाएँ और तुरंत परिसर छोड़ दें",
+    "सामान्य रूप से काम करते रहें",
+    "स्थिति की उपेक्षा करें और बिजली लौटने की प्रतीक्षा करें",
+    "जाँच करें कि आपातकालीन प्रकाश और बैकअप शक्ति कार्यशील हैं या नहीं"
+   ],
+   "e_hi": "बिजली जाने पर सबसे पहले जाँचें कि आपातकालीन प्रकाश और बैकअप बिजली काम कर रहे हैं, ताकि लोग सुरक्षित रहें और मशीनें ठीक से बंद की जा सकें।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-ceb9ca84d972",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 1,
+   "q_hi": "किसी वर्ग का परिमाप 76 m है। इसका क्षेत्रफल (m² में) ज्ञात कीजिए।",
+   "o_hi": [
+    "360",
+    "372",
+    "336",
+    "361"
+   ],
+   "a": 3,
+   "e_hi": "भुजा = परिमाप ÷ 4 = 76 ÷ 4 = 19 मी। क्षेत्रफल = भुजा² = 19² = 361 मी²।",
+   "pyq": "RRB NTPC UG CBT-1 · 12 Aug 2025 · Shift 2",
+   "q_en": "The perimeter of a square is 76 m. Find its area (in m²).",
+   "o_en": [
+    "360",
+    "372",
+    "336",
+    "361"
+   ],
+   "e_en": "Side = perimeter ÷ 4 = 76 ÷ 4 = 19 m. Area = side² = 19² = 361 m².",
+   "tr": "en"
+  },
+  {
    "id": "pyqb-cef7af041ec7",
    "s": "computer",
    "t": "computer_fundamentals",
    "d": 1,
-   "q_hi": "निम्नलिखित में से कौन-सी मेमोरी अस्थि र होती है, अर्थात कंप्यूटर ऑफ होने पर इसका कंटेंट (contents) हट हो जाता है?",
+   "q_hi": "निम्नलिखित में से कौन-सी मेमोरी अस्थिर होती है, अर्थात कंप्यूटर ऑफ होने पर इसका कंटेंट (contents) हट हो जाता है?",
    "o_hi": [
     "हार्ड डिस्क (Hard Disk)",
     "पेन ड्राइव (Pen Drive)",
@@ -471,6 +2940,56 @@
     "RAM"
    ],
    "e_en": "RAM is volatile memory: it holds data only while the computer is on. ROM, hard disks and pen drives keep their contents without power.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-cfa9cffd5c25",
+   "s": "maths",
+   "t": "algebra",
+   "d": 3,
+   "q_en": "If both the roots of the quadratic equation A(8x² + 4) + Bx + 4x² − 8 = 0 and 3A(2x² + 1) + Kx + 3x² − 6 = 0 are common, then what is the value of 9B² − 16K²?",
+   "o_en": [
+    "−1",
+    "1",
+    "2",
+    "0"
+   ],
+   "a": 3,
+   "e_en": "First equation: (8A + 4)x² + Bx + (4A − 8) = 0. Second: (6A + 3)x² + Kx + (3A − 6) = 0. The second's x² and constant coefficients are 3/4 of the first's, so for both roots to be common K = 3B/4, i.e. 4K = 3B. Then 16K² = 9B², so 9B² − 16K² = 0.",
+   "pyq": "RRB NTPC Graduate CBT-1 · 16 Mar 2026 · Shift 1",
+   "q_hi": "यदि द्विघात समीकरणों A(8x² + 4) + Bx + 4x² − 8 = 0 और 3A(2x² + 1) + Kx + 3x² − 6 = 0 के दोनों मूल उभयनिष्ठ हैं, तो 9B² − 16K² का मान क्या है?",
+   "o_hi": [
+    "−1",
+    "1",
+    "2",
+    "0"
+   ],
+   "e_hi": "पहला समीकरण: (8A + 4)x² + Bx + (4A − 8) = 0। दूसरा: (6A + 3)x² + Kx + (3A − 6) = 0। दूसरे के x² और अचर पद के गुणांक पहले के 3/4 हैं, अतः दोनों मूल उभयनिष्ठ होने के लिए K = 3B/4, अर्थात् 4K = 3B। तब 16K² = 9B², अतः 9B² − 16K² = 0।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-cfcd17aa055f",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "निम्नलिखित को सरल कीजिए। x(7x − 4) + 2(x² − 2) + 11",
+   "o_hi": [
+    "−9x² − 4x − 7",
+    "9x² − 4x + 7",
+    "−9x² − 4x + 7",
+    "9x² − 4x − 7"
+   ],
+   "a": 1,
+   "e_hi": "x(7x − 4) + 2(x² − 2) + 11 = 7x² − 4x + 2x² − 4 + 11 = 9x² − 4x + 7। अतः उत्तर 9x² − 4x + 7 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 11 Aug 2025 · Shift 3",
+   "q_en": "Simplify the following. x(7x − 4) + 2(x² − 2) + 11",
+   "o_en": [
+    "−9x² − 4x − 7",
+    "9x² − 4x + 7",
+    "−9x² − 4x + 7",
+    "9x² − 4x − 7"
+   ],
+   "e_en": "x(7x − 4) + 2(x² − 2) + 11 = 7x² − 4x + 2x² − 4 + 11 = 9x² − 4x + 7. So the answer is 9x² − 4x + 7.",
    "tr": "en"
   },
   {
@@ -497,6 +3016,31 @@
    "e_hi": "चारों दीवारों का क्षेत्रफल = 11,000 ÷ 10 = 1,100 m²। चारों दीवारों का क्षेत्रफल = परिमाप × ऊँचाई, इसलिए ऊँचाई = 1,100 ÷ 220 = 5 m।"
   },
   {
+   "id": "pyqb-d1a1e9e7b0ba",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "x(6x − 3) + 5(x² − 4) + 18 को सरल करें।",
+   "o_hi": [
+    "11x² − 3x + 2",
+    "−11x² − 3x + 2",
+    "11x² − 3x − 2",
+    "−11x² − 3x − 2"
+   ],
+   "a": 2,
+   "e_hi": "x(6x − 3) + 5(x² − 4) + 18 = 6x² − 3x + 5x² − 20 + 18 = 11x² − 3x − 2। अतः उत्तर 11x² − 3x − 2 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 11 Aug 2025 · Shift 1",
+   "q_en": "Simplify x(6x − 3) + 5(x² − 4) + 18.",
+   "o_en": [
+    "11x² − 3x + 2",
+    "−11x² − 3x + 2",
+    "11x² − 3x − 2",
+    "−11x² − 3x − 2"
+   ],
+   "e_en": "x(6x − 3) + 5(x² − 4) + 18 = 6x² − 3x + 5x² − 20 + 18 = 11x² − 3x − 2. So the answer is 11x² − 3x − 2.",
+   "tr": "en"
+  },
+  {
    "id": "pyqb-d4048fa21962",
    "s": "maths",
    "t": "algebra",
@@ -518,6 +3062,256 @@
     "96"
    ],
    "e_hi": "x² + y² = (x + y)² − 2xy = 144 − 36 = 108।"
+  },
+  {
+   "id": "pyqb-d4aae9d6d56f",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "दिए गए व्यंजक को सरलीकृत कीजिए। x(7x − 5) + 3(x² − 2) + 14",
+   "o_hi": [
+    "−10x² − 5x + 8",
+    "−10x² − 5x − 8",
+    "10x² − 5x − 8",
+    "10x² − 5x + 8"
+   ],
+   "a": 3,
+   "e_hi": "x(7x − 5) + 3(x² − 2) + 14 = 7x² − 5x + 3x² − 6 + 14 = 10x² − 5x + 8। अतः उत्तर 10x² − 5x + 8 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 28 Aug 2025 · Shift 3",
+   "q_en": "Simplify the given expression. x(7x − 5) + 3(x² − 2) + 14",
+   "o_en": [
+    "−10x² − 5x + 8",
+    "−10x² − 5x − 8",
+    "10x² − 5x − 8",
+    "10x² − 5x + 8"
+   ],
+   "e_en": "x(7x − 5) + 3(x² − 2) + 14 = 7x² − 5x + 3x² − 6 + 14 = 10x² − 5x + 8. So the answer is 10x² − 5x + 8.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-d6cfc8f04833",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_en": "The total surface area of a solid right circular cylinder is 542 cm². Its curved surface area is two-fifth of its total surface area. Find the curved surface area of the cylinder.",
+   "o_en": [
+    "315.4 cm²",
+    "212.5 cm²",
+    "513.2 cm²",
+    "216.8 cm²"
+   ],
+   "a": 3,
+   "e_en": "CSA = 2/5 × TSA = 2/5 × 542 = 216.8 cm². So the answer is 216.8 cm².",
+   "pyq": "RRB Group D CBT · 27 Nov 2025 · Shift 1",
+   "q_hi": "एक ठोस लंब वृत्तीय बेलन का संपूर्ण पृष्ठीय क्षेत्रफल 542 cm² है। इसका वक्र पृष्ठीय क्षेत्रफल इसके संपूर्ण पृष्ठीय क्षेत्रफल का दो-पाँचवाँ भाग है। बेलन का वक्र पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+   "o_hi": [
+    "315.4 cm²",
+    "212.5 cm²",
+    "513.2 cm²",
+    "216.8 cm²"
+   ],
+   "e_hi": "वक्र पृष्ठीय क्षेत्रफल = 2/5 × संपूर्ण पृष्ठीय क्षेत्रफल = 2/5 × 542 = 216.8 cm²।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-d8067f606029",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "यदि द्विघात समीकरण kx² − 4x + 1 = 0 के मूल वास्तविक एवं बराबर हैं, तो k का मान क्या है?",
+   "o_hi": [
+    "2",
+    "4",
+    "1",
+    "8"
+   ],
+   "a": 1,
+   "e_hi": "वास्तविक और समान मूलों के लिए विविक्तकर = 0: (−4)² − 4 × k × 1 = 0, अतः 16 = 4k और k = 4।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 19 Jun 2025 · Shift 1",
+   "q_en": "If the roots of the quadratic equation kx² − 4x + 1 = 0 are real and equal, what is the value of k?",
+   "o_en": [
+    "2",
+    "4",
+    "1",
+    "8"
+   ],
+   "e_en": "Equal real roots need discriminant = 0: (−4)² − 4 × k × 1 = 0, so 16 = 4k and k = 4.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-db181ca633c4",
+   "s": "maths",
+   "t": "algebra",
+   "d": 3,
+   "q_hi": "k के किस मान के लिए द्विघात समीकरण 2x² − 5x + 3 = 0 और 4x² − (k+1)x + 6 = 0 के दोनों मूल सार्व (common) हैं?",
+   "o_hi": [
+    "5",
+    "11",
+    "9",
+    "7"
+   ],
+   "a": 2,
+   "e_hi": "2x² - 5x + 3 = 0 के मूल 1 और 3/2 हैं, योग 5/2। दोनों मूल उभयनिष्ठ हैं, अतः 4x² - (k+1)x + 6 के मूलों का योग (k+1)/4 = 5/2, जिससे k + 1 = 10 और k = 9 (मूलों का गुणनफल 6/4 = 3/2 भी मेल खाता है)। अतः उत्तर 9 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 10 Jun 2025 · Shift 1",
+   "q_en": "For what value of k do the quadratic equations 2x² − 5x + 3 = 0 and 4x² − (k+1)x + 6 = 0 have both roots common?",
+   "o_en": [
+    "5",
+    "11",
+    "9",
+    "7"
+   ],
+   "e_en": "2x² - 5x + 3 = 0 has roots 1 and 3/2, sum 5/2. Both roots common means 4x² - (k+1)x + 6 has the same roots: sum = (k+1)/4 = 5/2, so k + 1 = 10 and k = 9 (product 6/4 = 3/2 also matches). So the answer is 9.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-deb1ac6b124d",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_en": "A rectangular water tank 5 m long and 3 m wide contains water up to a depth of 1.50 m. The area of the wet surface is:",
+   "o_en": [
+    "39 m²",
+    "54 m²",
+    "24 m²",
+    "36 m²"
+   ],
+   "a": 0,
+   "e_en": "Wet surface = base + four walls up to water depth = lb + 2h(l + b) = 5 × 3 + 2 × 1.5 × (5 + 3) = 15 + 24 = 39. So the answer is 39 m².",
+   "pyq": "RRB Group D CBT · 9 Feb 2026 · Shift 3",
+   "q_hi": "5 m लंबाई और 3 m चौड़ाई वाली एक आयताकार पानी की टंकी में 1.50 m की गहराई तक पानी भरा हुआ है। गीले पृष्ठ का क्षेत्रफल है:",
+   "o_hi": [
+    "39 m²",
+    "54 m²",
+    "24 m²",
+    "36 m²"
+   ],
+   "e_hi": "गीला पृष्ठ = तल + पानी की गहराई तक चारों दीवारें = lb + 2h(l + b) = 5 × 3 + 2 × 1.5 × (5 + 3) = 15 + 24 = 39। अतः उत्तर 39 m² है।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-df8b9eb08643",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "x(4x − 4) + 5(x² − 5) + 12 को सरल करें।",
+   "o_hi": [
+    "−9x² − 4x − 13",
+    "9x² − 4x + 13",
+    "9x² − 4x − 13",
+    "−9x² − 4x + 13"
+   ],
+   "a": 2,
+   "e_hi": "x(4x − 4) = 4x² − 4x तथा 5(x² − 5) = 5x² − 25। योग + 12 = 9x² − 4x − 25 + 12। अतः उत्तर 9x² − 4x − 13 है।",
+   "pyq": "RRB NTPC UG CBT-1 · 21 Aug 2025 · Shift 1",
+   "q_en": "Simplify x(4x − 4) + 5(x² − 5) + 12.",
+   "o_en": [
+    "−9x² − 4x − 13",
+    "9x² − 4x + 13",
+    "9x² − 4x − 13",
+    "−9x² − 4x + 13"
+   ],
+   "e_en": "x(4x − 4) = 4x² − 4x and 5(x² − 5) = 5x² − 25. Sum + 12 = 9x² − 4x − 25 + 12. So the answer is 9x² − 4x − 13.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-e15b95c95f72",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "यदि x² + y² − 16x + 38y + 425 = 0, तो x² + y² का मान ज्ञात कीजिए।",
+   "o_hi": [
+    "422",
+    "428",
+    "425",
+    "432"
+   ],
+   "a": 2,
+   "e_hi": "x² − 16x + 64 + y² + 38y + 361 = 64 + 361 − 425 = 0, अतः (x − 8)² + (y + 19)² = 0। इसलिए x = 8, y = −19। x² + y² = 64 + 361 = 425।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 24 Jun 2025 · Shift 1",
+   "q_en": "If x² + y² − 16x + 38y + 425 = 0, then find the value of x² + y².",
+   "o_en": [
+    "422",
+    "428",
+    "425",
+    "432"
+   ],
+   "e_en": "x² − 16x + 64 + y² + 38y + 361 = 64 + 361 − 425 = 0, so (x − 8)² + (y + 19)² = 0. Hence x = 8, y = −19. x² + y² = 64 + 361 = 425.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-e1878c3c6415",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "द्विघात समीकरण 3x² − 4x + 2 = 0 का विविक्तकर ज्ञात कीजिए, तथा इससे इसके मूलों की प्रकृति निर्धारित कीजिए।",
+   "o_hi": [
+    "विविक्तकर = −8, मूल काल्पनिक हैं",
+    "विविक्तकर = 8, मूल वास्तविक और भिन्न-भिन्न हैं",
+    "विविक्तकर = −8, मूल वास्तविक और भिन्न-भिन्न हैं",
+    "विविक्तकर = 8, मूल वास्तविक और समान हैं"
+   ],
+   "a": 0,
+   "e_hi": "3x² − 4x + 2 = 0 के लिए: D = b² − 4ac = 16 − 24 = −8। D < 0, अतः मूल काल्पनिक हैं। अतः उत्तर विविक्तकर = −8, मूल काल्पनिक हैं।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 12 Jun 2025 · Shift 3",
+   "q_en": "Find the discriminant of the quadratic equation 3x² − 4x + 2 = 0 and hence determine the nature of its roots.",
+   "o_en": [
+    "Discriminant = −8, roots are imaginary",
+    "Discriminant = 8, roots are real and distinct",
+    "Discriminant = −8, roots are real and distinct",
+    "Discriminant = 8, roots are real and equal"
+   ],
+   "e_en": "For 3x² − 4x + 2 = 0: D = b² − 4ac = 16 − 24 = −8. D < 0, so the roots are imaginary. So the answer is Discriminant = −8, roots are imaginary.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-e4d70d7a9cd1",
+   "s": "maths",
+   "t": "algebra",
+   "d": 3,
+   "q_hi": "यदि α और β, समीकरण x² − x − 6 = 0 के मूल हैं, तो α⁴ + β⁴ का मान ज्ञात कीजिए।",
+   "o_hi": [
+    "97",
+    "95",
+    "100",
+    "90"
+   ],
+   "a": 0,
+   "e_hi": "α + β = 1 और αβ = −6। α² + β² = 1² − 2(−6) = 13। α⁴ + β⁴ = 13² − 2 × (−6)² = 169 − 72 = 97। अतः उत्तर 97 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 21 Jun 2025 · Shift 2",
+   "q_en": "If α and β are the roots of the equation x² − x − 6 = 0, find the value of α4 + β4.",
+   "o_en": [
+    "97",
+    "95",
+    "100",
+    "90"
+   ],
+   "e_en": "α + β = 1 and αβ = −6. α² + β² = 1² − 2(−6) = 13. α⁴ + β⁴ = 13² − 2 × (−6)² = 169 − 72 = 97. So the answer is 97.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-e54e155c2cf5",
+   "s": "maths",
+   "t": "algebra",
+   "d": 3,
+   "q_hi": "एक द्विघात बहुपद f(x) को (x - 2) से भाग देने पर शेषफल 5 और (x - 4) से भाग देने पर शेषफल -3 प्राप्त होता है। यदि f(x) का रूप ax² + bx + c है और अग्रग गुणांक 1 है, तो निम्नलिखित में से कौन-सा सही द्विघात समीकरण f(x)=0 है?",
+   "o_hi": [
+    "x²−8x+13=0",
+    "x²−9x+20=0",
+    "x²−10x+21=0",
+    "x²−6x+11=0"
+   ],
+   "a": 2,
+   "e_hi": "f(x) = x² + bx + c। f(2) = 4 + 2b + c = 5 और f(4) = 16 + 4b + c = −3। घटाने पर: 12 + 2b = −8, अतः b = −10 और c = 5 − 4 + 20 = 21। अतः f(x) = x² − 10x + 21 = 0।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 24 Mar 2026 · Shift 2",
+   "q_en": "When a quadratic polynomial f(x) is divided by (x - 2), the remainder is 5, and when divided by (x - 4), the remainder is -3. If f(x) is of the form ax² + bx + c and the leading coefficient is 1, which of the following is the correct quadratic equation f(x)=0?",
+   "o_en": [
+    "x²−8x+13=0",
+    "x²−9x+20=0",
+    "x²−10x+21=0",
+    "x²−6x+11=0"
+   ],
+   "e_en": "f(x) = x² + bx + c. f(2) = 4 + 2b + c = 5 and f(4) = 16 + 4b + c = −3. Subtracting: 12 + 2b = −8, so b = −10, and c = 5 − 4 + 20 = 21. So f(x) = x² − 10x + 21 = 0.",
+   "tr": "en"
   },
   {
    "id": "pyqb-e69b62f98f99",
@@ -545,6 +3339,31 @@
    "tr": "en"
   },
   {
+   "id": "pyqb-ea11aeac6dfc",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "समीकरण x⁴ − 13x² + 36 = 0 को द्विघात समीकरण में लघुकृत करें और लघुकृत द्विघात समीकरण के मूल ज्ञात करें।",
+   "o_hi": [
+    "6, 6",
+    "12, 3",
+    "18, 2",
+    "9, 4"
+   ],
+   "a": 3,
+   "e_hi": "माना y = x²। तब y² − 13y + 36 = 0, जिसके गुणनखंड (y − 9)(y − 4) = 0 हैं। समानीत द्विघात समीकरण के मूल 9 और 4 हैं।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 16 Jun 2025 · Shift 3",
+   "q_en": "Reduce the equation x⁴ − 13x² + 36 = 0 to a quadratic equation and find the roots of the reduced quadratic equation.",
+   "o_en": [
+    "6, 6",
+    "12, 3",
+    "18, 2",
+    "9, 4"
+   ],
+   "e_en": "Let y = x². Then y² − 13y + 36 = 0, which factors as (y − 9)(y − 4) = 0. The roots of the reduced quadratic are 9 and 4.",
+   "tr": "en"
+  },
+  {
    "id": "pyqb-ea1838e02a97",
    "s": "maths",
    "t": "decimal_fraction",
@@ -566,6 +3385,230 @@
    "a": 0,
    "e_en": "The mode is the value that occurs most often. 55 occurs three times and no other value occurs more than twice, so the mode is 55.",
    "e_hi": "बहुलक वह मान है जो सबसे अधिक बार आता है। 55 तीन बार आता है और बाकी कोई भी मान दो बार से अधिक नहीं आता, इसलिए बहुलक 55 है।"
+  },
+  {
+   "id": "pyqb-f040e005d117",
+   "s": "maths",
+   "t": "geometry",
+   "d": 3,
+   "q_hi": "एक समकोण त्रिभुज ABC में, जिसका कोण B समकोण है, AB = 8 cm है। एक रेखा AO खींची गई है जो BC से O पर इस प्रकार मिलती है कि AO = OC = 10 cm है। त्रिभुज ABC का क्षेत्रफल ज्ञात कीजिए।",
+   "o_hi": [
+    "36 cm²",
+    "64 cm²",
+    "40 cm²",
+    "50 cm²"
+   ],
+   "q_en": "In a right-angle triangle ABC, right angled at B, AB = 8 cm. A line AO is drawn which meets BC at O such that AO = OC = 10 cm. Find the area of triangle ABC.",
+   "o_en": [
+    "36 cm²",
+    "64 cm²",
+    "40 cm²",
+    "50 cm²"
+   ],
+   "a": 1,
+   "e_en": "In right triangle ABO (right angle at B): BO² = AO² − AB² = 100 − 64 = 36, so BO = 6. BC = BO + OC = 6 + 10 = 16. Area = ½ × 8 × 16 = 64. So the answer is 64 cm².",
+   "e_hi": "समकोण त्रिभुज ABO (B पर समकोण) में: BO² = AO² − AB² = 100 − 64 = 36, अतः BO = 6। BC = BO + OC = 6 + 10 = 16। क्षेत्रफल = ½ × 8 × 16 = 64। अतः उत्तर 64 cm² है।",
+   "pyq": "RRB Group D CBT · 12 Dec 2025 · Shift 2"
+  },
+  {
+   "id": "pyqb-f4738bc4473b",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 1,
+   "q_hi": "यदि किसी आयताकार भूखंड की लंबाई 68 m तथा क्षेत्रफल 1904 m² है, तो उसका परिमाप ज्ञात कीजिए।",
+   "o_hi": [
+    "192 m",
+    "165 m",
+    "186 m",
+    "174 m"
+   ],
+   "a": 0,
+   "e_hi": "चौड़ाई = 1904 ÷ 68 = 28 m। परिमाप = 2 × (68 + 28) = 2 × 96 = 192 m।",
+   "pyq": "RRB NTPC UG CBT-1 · 3 Sep 2025 · Shift 1",
+   "q_en": "If the length of a rectangular plot is 68 m and its area is 1904 m², find its perimeter.",
+   "o_en": [
+    "192 m",
+    "165 m",
+    "186 m",
+    "174 m"
+   ],
+   "e_en": "Breadth = 1904 ÷ 68 = 28 m. Perimeter = 2 × (68 + 28) = 2 × 96 = 192 m.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-fa8ecc8548f6",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "त्रिघात समीकरण x³ − 3x² + 4x − 12 = 0 दिया गया है। एक समय में लिए गए दो मूलों के गुणनफल का योग ज्ञात कीजिए।",
+   "o_hi": [
+    "−3",
+    "12",
+    "4",
+    "3"
+   ],
+   "a": 2,
+   "e_hi": "x³ + bx² + cx + d = 0 (a = 1) में मूलों के दो-दो के गुणनफलों का योग c/a होता है। यहाँ c = 4, अतः योग = 4। इसलिए उत्तर 4 है।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 21 Jun 2025 · Shift 3",
+   "q_en": "Given the cubic equation x³ − 3x² + 4x − 12 = 0, find the sum of the products of the roots taken two at a time.",
+   "o_en": [
+    "−3",
+    "12",
+    "4",
+    "3"
+   ],
+   "e_en": "For x³ + bx² + cx + d = 0 (a = 1), the sum of products of roots two at a time is c/a. Here c = 4, so the sum = 4. So the answer is 4.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-fadb471aa1df",
+   "s": "reasoning",
+   "t": "classification",
+   "d": 2,
+   "q_en": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster pair)",
+   "o_en": [
+    "QL – NT",
+    "BW – YE",
+    "DY – AG",
+    "KF – HM"
+   ],
+   "a": 3,
+   "e_en": "Pattern: first letter −3, second letter +8. Q−3 = N, L+8 = T; B−3 = Y, W+8 = E; D−3 = A, Y+8 = G. In KF – HM, F+7 = M, so KF – HM is the odd one.",
+   "pyq": "RRB ALP CBT-1 · 2 May 2025",
+   "q_hi": "अंग्रेजी वर्णमाला क्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन अक्षर-समूह युग्म एक निश्चित तरीके से समान हैं और इस प्रकार एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह युग्म उस ग्रुप से संबंधित नहीं है?\n(नोट: असंगत अक्षर-समूह युग्म, व्यंजनों/स्वरों की संख्या या अक्षर-समूह युग्म में उनकी स्थिति पर आधारित नहीं है।)",
+   "o_hi": [
+    "QL – NT",
+    "BW – YE",
+    "DY – AG",
+    "KF – HM"
+   ],
+   "e_hi": "नियम: पहला अक्षर −3, दूसरा अक्षर +8। Q−3 = N, L+8 = T; B−3 = Y, W+8 = E; D−3 = A, Y+8 = G। KF – HM में F+7 = M, अतः KF – HM भिन्न है।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-fcf4b2e9c366",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "x² + (2a + 3)x + (a² + 3a) = 0 के मूल ज्ञात करें।",
+   "o_hi": [
+    "x = 2a, a + 3",
+    "x = a, a + 3",
+    "x = −a, a + 3",
+    "x = −a, −a −3"
+   ],
+   "a": 3,
+   "e_hi": "x² + (2a + 3)x + a(a + 3) का गुणनखंड (x + a)(x + a + 3) = 0 है। अतः मूल x = −a और x = −a − 3 हैं।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 24 Jun 2025 · Shift 1",
+   "q_en": "Find the roots of x² + (2a + 3)x + (a² + 3a) = 0.",
+   "o_en": [
+    "x = 2a, a + 3",
+    "x = a, a + 3",
+    "x = −a, a + 3",
+    "x = −a, −a −3"
+   ],
+   "e_en": "x² + (2a + 3)x + a(a + 3) factorises as (x + a)(x + a + 3) = 0. So the roots are x = −a and x = −a − 3.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-fe004dae32a5",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 1,
+   "q_hi": "यदि किसी घनाभ की विमाएँ 18 m × 12 m × 9 m है, तो उसका संपूर्ण पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+   "o_hi": [
+    "972 m²",
+    "1128 m²",
+    "998 m²",
+    "1062 m²"
+   ],
+   "a": 0,
+   "e_hi": "कुल पृष्ठीय क्षेत्रफल = 2(lb + bh + lh) = 2(18×12 + 12×9 + 18×9) = 2(216 + 108 + 162) = 2 × 486 = 972 m²।",
+   "pyq": "RRB NTPC UG CBT-1 · 18 Aug 2025 · Shift 3",
+   "q_en": "If the dimensions of a cuboid are 18 m × 12 m × 9 m, find its total surface area.",
+   "o_en": [
+    "972 m²",
+    "1128 m²",
+    "998 m²",
+    "1062 m²"
+   ],
+   "e_en": "Total surface area = 2(lb + bh + lh) = 2(18×12 + 12×9 + 18×9) = 2(216 + 108 + 162) = 2 × 486 = 972 m².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-fe6744f8e88a",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 1,
+   "q_hi": "एक वर्ग का परिमाप 52 m है। इसका क्षेत्रफल (m² में) ज्ञात कीजिए।",
+   "o_hi": [
+    "172",
+    "169",
+    "180",
+    "168"
+   ],
+   "a": 1,
+   "e_hi": "भुजा = 52 ÷ 4 = 13 m. क्षेत्रफल = 13² = 169 m².",
+   "pyq": "RRB NTPC UG CBT-1 · 8 Sep 2025 · Shift 2",
+   "q_en": "The perimeter of a square is 52 m. Find its area (in m²).",
+   "o_en": [
+    "172",
+    "169",
+    "180",
+    "168"
+   ],
+   "e_en": "Side = 52 ÷ 4 = 13 m. Area = 13² = 169 m².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-ff8dc6ecee46",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 3,
+   "q_hi": "एक आयत का क्षेत्रफल 9 m²कम हो जाता है जब उसकी लंबाई 5 m कम कर दी जाती है और चौड़ाई 3 m बढ़ा दी जाती है। हालाँकि, यदि लंबाई 3 m और चौड़ाई 2 m बढ़ा दी जाए, तो क्षेत्रफल 67 cm² बढ़ जाता है। आयत का मूल क्षेत्रफल ज्ञात कीजिए।",
+   "o_hi": [
+    "156 m²",
+    "153 m²",
+    "151 m²",
+    "152 m²"
+   ],
+   "a": 1,
+   "e_hi": "(l−5)(b+3) = lb − 9 से 3l − 5b = 6 और (l+3)(b+2) = lb + 67 से 2l + 3b = 61। हल करने पर l = 17, b = 9। क्षेत्रफल = 153। अतः उत्तर 153 m² है।",
+   "pyq": "RRB Group D CBT · 15 Dec 2025 · Shift 1",
+   "q_en": "The area of a rectangle decreases by 9 m² when its length is decreased by 5 m and its breadth is increased by 3 m. However, if the length is increased by 3 m and the breadth by 2 m, the area increases by 67 cm². Find the original area of the rectangle.",
+   "o_en": [
+    "156 m²",
+    "153 m²",
+    "151 m²",
+    "152 m²"
+   ],
+   "e_en": "(l−5)(b+3) = lb − 9 gives 3l − 5b = 6, and (l+3)(b+2) = lb + 67 gives 2l + 3b = 61. Solving: l = 17, b = 9. Area = 153. So the answer is 153 m².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-ffd83f41ea9e",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "(7a + 6b + 4c)² का विस्तारित रूप लिखिए।",
+   "o_hi": [
+    "49a² + 36b² + 16c² + 84ab + 48bc + 56ac",
+    "49a² + 36b² + 16c² + 84ab + 48bc + 66ac",
+    "49a² + 36b² + 16c² + 88ab + 48bc + 56ac",
+    "49a² + 36b² + 16c² + 84ab + 43bc + 56ac"
+   ],
+   "a": 0,
+   "e_hi": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca। अतः (7a + 6b + 4c)² = 49a² + 36b² + 16c² + 84ab + 48bc + 56ac।",
+   "pyq": "RRB NTPC Graduate CBT-1 · 10 Jun 2025 · Shift 3",
+   "q_en": "Write the expanded form of (7a + 6b + 4c)².",
+   "o_en": [
+    "49a² + 36b² + 16c² + 84ab + 48bc + 56ac",
+    "49a² + 36b² + 16c² + 84ab + 48bc + 66ac",
+    "49a² + 36b² + 16c² + 88ab + 48bc + 56ac",
+    "49a² + 36b² + 16c² + 84ab + 43bc + 56ac"
+   ],
+   "e_en": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca. So (7a + 6b + 4c)² = 49a² + 36b² + 16c² + 84ab + 48bc + 56ac.",
+   "tr": "en"
   },
   {
    "id": "rp-com-01517",
@@ -1854,6 +4897,29 @@
    "a": 0,
    "e_hi": "CAR = (Tier-1 + Tier-2) / RWA × 100 = (1,20,000 + 30,000) / 1,50,000 × 100 = 100%।",
    "e_en": "CAR = (Tier-1 + Tier-2) / RWA × 100 = (120,000 + 30,000) / 150,000 ×100 = 150,000/150,000 ×100 = 100%. Hence the correct answer is 100% (option A)."
+  },
+  {
+   "id": "rp-cur-00078",
+   "s": "current_affairs",
+   "t": "awards_news",
+   "d": 2,
+   "q_hi": "2024 में निम्नलिखित में से किसे पद्म विभूषण से सम्मानित किया गया?",
+   "q_en": "Who among the following was conferred with the Padma Vibhushan in 2024?",
+   "o_hi": [
+    "कपिल सिब्बल",
+    "एम. वेंकैया नायडू",
+    "सत्य प्रकाश",
+    "अमिताभ बच्चन"
+   ],
+   "o_en": [
+    "Kapil Sibal",
+    "M. Venkaiah Naidu",
+    "Satya Prakash",
+    "Amitabh Bachchan"
+   ],
+   "a": 1,
+   "e_hi": "एम. वेंकैया नायडू (भारत के पूर्व उप-राष्ट्रपति) को 2024 के गणतंत्र दिवस सम्मान में पद्म विभूषण से सम्मानित किया गया।",
+   "e_en": "M. Venkaiah Naidu (former Vice President of India) was honoured with the Padma Vibhushan in the 2024 Republic Day honours list."
   },
   {
    "id": "rp-cur-00111",
@@ -4087,6 +7153,29 @@
    "e_en": "After the provision for 2 nominated Anglo-Indian members ended in 2020, the maximum strength of the Lok Sabha is 550: 530 from states and 20 from union territories. Earlier the limit was 552."
   },
   {
+   "id": "rp-gk-l00263",
+   "s": "gk",
+   "t": "indian_polity",
+   "d": 2,
+   "q_hi": "लोकसभा का स्पीकर अपना इस्तीफा किसे सौंपता है?",
+   "q_en": "To whom does the Speaker of the Lok Sabha submit their resignation?",
+   "o_hi": [
+    "राष्ट्रपति",
+    "उप-स्पीकर",
+    "प्रधानमंत्री",
+    "उपराष्ट्रपति"
+   ],
+   "o_en": [
+    "President",
+    "Deputy Speaker",
+    "Prime Minister",
+    "Vice-President"
+   ],
+   "a": 1,
+   "e_hi": "लोकसभा अध्यक्ष अपना इस्तीफा उप-अध्यक्ष (Deputy Speaker) को सौंपते हैं।",
+   "e_en": "The Speaker of the Lok Sabha submits their resignation to the Deputy Speaker."
+  },
+  {
    "id": "rp-gk-l00305",
    "s": "gk",
    "t": "indian_polity",
@@ -4524,6 +7613,29 @@
    "e_en": "Chilika Lake in Odisha and Keoladeo National Park in Rajasthan became the first Ramsar sites of India in 1981."
   },
   {
+   "id": "rp-gk-l02176",
+   "s": "gk",
+   "t": "environment_ecology",
+   "d": 1,
+   "q_hi": "निम्नलिखित में से कौन सी बायोम (Biome) पृथ्वी पर सबसे अधिक जैव विविधता प्रदर्शित करती है?",
+   "q_en": "Which of the following biomes exhibits the highest biodiversity on Earth?",
+   "o_hi": [
+    "टुंड्रा बायोम",
+    "उष्णकटिबंधीय वर्षावन",
+    "शीतोष्ण घास का मैदान",
+    "टैगा बायोम"
+   ],
+   "o_en": [
+    "Tundra biome",
+    "Tropical rain forest",
+    "Temperate grassland",
+    "Taiga biome"
+   ],
+   "a": 1,
+   "e_hi": "उष्णकटिबंधीय वर्षावन अपनी अनुकूल जलवायु और प्रचुर वर्षा के कारण पृथ्वी पर सबसे अधिक जैव विविधता वाले क्षेत्र हैं।",
+   "e_en": "Tropical rainforests exhibit the highest species diversity on Earth due to their warm temperatures and abundant rainfall throughout the year."
+  },
+  {
    "id": "rp-gk-l02248",
    "s": "gk",
    "t": "environment_ecology",
@@ -4637,6 +7749,29 @@
    "a": 3,
    "e_hi": "एक जैवमंडल आरक्षित क्षेत्र के तीन मुख्य क्षेत्र होते हैं: क्रोड क्षेत्र (Core zone), बफर क्षेत्र (Buffer zone), और संक्रमण क्षेत्र (Transition zone)।",
    "e_en": "A biosphere reserve typically consists of three interconnected zones: the core area, the buffer zone, and the transition zone."
+  },
+  {
+   "id": "rp-gk-l02476",
+   "s": "gk",
+   "t": "indian_culture",
+   "d": 2,
+   "q_hi": "प्राचीन अजंता गुफाओं की कलाकृतियां मुख्य रूप से किस धर्म से संबंधित हैं?",
+   "q_en": "The art and paintings of the ancient Ajanta Caves are primarily related to which religion?",
+   "o_hi": [
+    "बौद्ध धर्म",
+    "हिंदू धर्म",
+    "जैन धर्म",
+    "शैव धर्म"
+   ],
+   "o_en": [
+    "Buddhism",
+    "Hinduism",
+    "Jainism",
+    "Shaivism"
+   ],
+   "a": 0,
+   "e_hi": "अजंता की सभी गुफाएं और उनके भित्तिचित्र (frescoes) बौद्ध धर्म से संबंधित हैं, जबकि पास की एलोरा गुफाओं में तीनों धर्मों (बौद्ध, हिंदू, जैन) का मिश्रण मिलता है।",
+   "e_en": "All the caves and murals in Ajanta are exclusively related to Buddhism, unlike the nearby Ellora caves which feature a mix of Buddhist, Hindu, and Jain monuments."
   },
   {
    "id": "rp-gk-l02560",
@@ -7443,6 +10578,29 @@
    "a": 1,
    "e_hi": "जॉइंट विधि में एक-एक जोड़ का संतुलन लेकर सभी सदस्यों के बल निकाले जाते हैं। कुछ ही सदस्यों के लिए सेक्शन विधि बेहतर है।",
    "e_en": "The method of joints finds the forces in all members by taking the equilibrium of each joint in turn. For only a few members the method of sections is better."
+  },
+  {
+   "id": "rp-je_c-f01134",
+   "s": "je_civil",
+   "t": "structural_analysis",
+   "d": 3,
+   "q_hi": "मैक्सवेल के प्रतिदेय प्रमेय (Reciprocal Theorem) का मुख्य उपयोग किस विधि में होता है?",
+   "q_en": "Maxwell's Reciprocal Theorem is primarily used in which analysis method?",
+   "o_hi": [
+    "यूनिट लोड विधि (Unit Load Method)",
+    "मोमेंट डिस्ट्रीब्यूशन विधि",
+    "स्लोप डिफ्लेक्शन विधि",
+    "कानी की विधि (Kani)"
+   ],
+   "o_en": [
+    "Unit Load Method",
+    "Moment Distribution Method",
+    "Slope Deflection Method",
+    "Kani's Method"
+   ],
+   "a": 0,
+   "e_hi": "मैक्सवेल का प्रमेय इनडेटरमिनेट संरचनाओं के विश्लेषण में यूनिट लोड विधि और फ्लेक्सिबिलिटी मैट्रिक्स विधि का आधार है।",
+   "e_en": "Maxwell's theorem underlies the unit load method and flexibility matrix method used in analyzing indeterminate structures."
   },
   {
    "id": "rp-je_c-f01180",
@@ -19428,6 +22586,29 @@
    "e_en": "The Railway Recruitment Control Board was established to coordinate policies of various RRBs and streamline the recruitment process."
   },
   {
+   "id": "rp-rai-l01589",
+   "s": "railway_gk",
+   "t": "railway_board_recruitment",
+   "d": 1,
+   "q_hi": "भारतीय रेलवे को उसके संचालन और प्रबंधन की सुविधा के लिए कितने मुख्य रेल गेज (Gauge) श्रेणियों में वर्गीकृत किया गया है?",
+   "q_en": "Into how many main railway gauge categories is Indian Railways classified for the convenience of its operation and management?",
+   "o_hi": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "o_en": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 1,
+   "e_hi": "भारतीय रेलवे में मुख्य रूप से तीन प्रकार के गेज उपयोग किए जाते हैं: ब्रॉड गेज (Broad Gauge), मीटर गेज (Metre Gauge) और नैरो गेज (Narrow Gauge)।",
+   "e_en": "Indian Railways primarily uses three types of gauges: Broad Gauge, Metre Gauge, and Narrow Gauge."
+  },
+  {
    "id": "rp-rai-l01678",
    "s": "railway_gk",
    "t": "railway_board_recruitment",
@@ -22533,6 +25714,29 @@
    "e_en": "Opposite letters are used here. A-Z, P-K, L-O, E-V. Therefore, O-L, R-I, A-Z, N-M, G-T, E-V."
   },
   {
+   "id": "rp-rea-j02108",
+   "s": "reasoning",
+   "t": "coding_decoding",
+   "d": 1,
+   "q_hi": "यदि 'BASKET' को 'CBTLFU' लिखा जाता है, तो 'PLAYER' को क्या लिखा जाएगा?",
+   "q_en": "If 'BASKET' is written as 'CBTLFU', how will 'PLAYER' be written?",
+   "o_hi": [
+    "QMBZES",
+    "QMBZFS",
+    "QNBZFS",
+    "QNBZES"
+   ],
+   "o_en": [
+    "QMBZES",
+    "QMBZFS",
+    "QNBZFS",
+    "QNBZES"
+   ],
+   "a": 1,
+   "e_hi": "प्रत्येक अक्षर को वर्णमाला में एक स्थान आगे बढ़ाया गया है। P+1=Q, L+1=M, A+1=B, Y+1=Z, E+1=F, R+1=S।",
+   "e_en": "Each letter is shifted by +1. P+1=Q, L+1=M, A+1=B, Y+1=Z, E+1=F, R+1=S."
+  },
+  {
    "id": "rp-rea-j02110",
    "s": "reasoning",
    "t": "coding_decoding",
@@ -23959,6 +27163,29 @@
    "e_en": "Tendulkar, Kapil Dev and Gavaskar are cricketers, while Dhyan Chand was a hockey player."
   },
   {
+   "id": "rp-rea-o01082",
+   "s": "reasoning",
+   "t": "classification",
+   "d": 1,
+   "q_hi": "निम्नलिखित शब्दों में से कौन-सा शब्द बाकी तीनों से असंगत है?",
+   "q_en": "Which of the following terms is the odd one out?",
+   "o_hi": [
+    "नोट",
+    "टोकन",
+    "सिक्का",
+    "पैसा"
+   ],
+   "o_en": [
+    "Note",
+    "Token",
+    "Coin",
+    "Money"
+   ],
+   "a": 1,
+   "e_hi": "नोट, सिक्का और पैसा मुद्रा के रूप हैं, जबकि टोकन एक प्रतीकात्मक वस्तु है जो मुद्रा के रूप में उपयोग नहीं होती।",
+   "e_en": "Note, Coin, and Money are all forms of currency, whereas Token is a symbolic item not used as currency."
+  },
+  {
    "id": "rp-rea-o01102",
    "s": "reasoning",
    "t": "classification",
@@ -24049,6 +27276,29 @@
    "a": 0,
    "e_hi": "पनीर, दही और घी दूध से बनते हैं, जबकि चावल अनाज है।",
    "e_en": "Paneer, curd and ghee are made from milk, while rice is a grain."
+  },
+  {
+   "id": "rp-rea-o01216",
+   "s": "reasoning",
+   "t": "blood_relations",
+   "d": 1,
+   "q_hi": "एक प्रश्न में कहा गया है कि 'करीशमा, अंजलि की पुत्री है और अंजलि, नीलम की पुत्री है।' नीलम और करीशमा के बीच क्या संबंध है?",
+   "q_en": "In a puzzle, it is stated that 'Kareesha is the daughter of Anjali and Anjali is the daughter of Neelam.' What is the relationship between Neelam and Kareesha?",
+   "o_hi": [
+    "नानी",
+    "मामी",
+    "भतीजी",
+    "मौसी"
+   ],
+   "o_en": [
+    "Grandmother",
+    "Aunt",
+    "Niece",
+    "Maternal Aunt"
+   ],
+   "a": 0,
+   "e_hi": "करीशमा अंजलि की बेटी है और अंजलि नीलम की बेटी है, इसलिए नीलम करीशमा की माँ की माँ, अर्थात नानी हैं।",
+   "e_en": "Kareesha is Anjali's daughter and Anjali is Neelam's daughter, so Kareesha is Neelam's granddaughter and Neelam is Kareesha's grandmother."
   },
   {
    "id": "rp-rea-o01266",
@@ -24693,6 +27943,52 @@
    "a": 2,
    "e_hi": "महिला के भाई का पिता = महिला का पिता। पत्नी का ससुर = उस व्यक्ति का अपना पिता। दोनों के पिता एक ही हैं, इसलिए वह व्यक्ति उस महिला का भाई है।",
    "e_en": "The woman's brother's father is the woman's father. The man's wife's father-in-law is the man's own father. Both have the same father, so the man is the woman's brother."
+  },
+  {
+   "id": "rp-rea-r03266",
+   "s": "reasoning",
+   "t": "blood_relations",
+   "d": 2,
+   "q_hi": "ए (A) और बी (B) भाई हैं। सी (C) और डी (D) बहनें हैं। ए (A) का पुत्र डी (D) का भाई है। बी (B) का सी (C) से क्या संबंध है?",
+   "q_en": "A and B are brothers. C and D are sisters. A's son is the brother of D. How is B related to C?",
+   "o_hi": [
+    "चाचा / ताऊ (Uncle)",
+    "पिता (Father)",
+    "भाई (Brother)",
+    "पुत्र (Son)"
+   ],
+   "o_en": [
+    "Uncle",
+    "Father",
+    "Brother",
+    "Son"
+   ],
+   "a": 0,
+   "e_hi": "A के पुत्र का भाई D है, अतः D, A की संतान है (बेटी)। C और D बहनें हैं, अतः C भी A की बेटी है। B, A का भाई है, अतः B, C का काका/मामा (चाचा) है।",
+   "e_en": "A's son's sibling is D, so D is A's own child (daughter). C and D are sisters, so C is also A's daughter. B is A's brother, so B is C's uncle."
+  },
+  {
+   "id": "rp-rea-r03267",
+   "s": "reasoning",
+   "t": "blood_relations",
+   "d": 2,
+   "q_hi": "एच (H) ने आई (I) से कहा, \"तुम्हारी माँ के पति की बहन मेरी चाची है।\" एच (H) का आई (I) से क्या संबंध है?",
+   "q_en": "H said to I, \"The sister of your mother's husband is my aunt.\" How is H related to I?",
+   "o_hi": [
+    "चचेरा/ममेरा भाई या बहन (Cousin)",
+    "पिता (Father)",
+    "भाई (Brother)",
+    "भतीजा (Nephew)"
+   ],
+   "o_en": [
+    "Cousin",
+    "Father",
+    "Brother",
+    "Nephew"
+   ],
+   "a": 0,
+   "e_hi": "'तुम्हारी मां का पति' = I का पिता। I के पिता की बहन (बुआ) H की भी बुआ है -- इसका अर्थ है H का माता/पिता उस स्त्री का भाई/बहन है, जो I के पिता का भी भाई/बहन है। अतः H का माता/पिता और I का पिता आपस में भाई-बहन हैं, जिससे H और I चचेरे भाई-बहन (cousins) हैं।",
+   "e_en": "'Your mother's husband' is I's father. I's father's sister (I's aunt) is also H's aunt -- meaning H's parent is also a sibling of this same woman, who is I's father's sibling too. So H's parent and I's father are siblings, making H and I cousins."
   },
   {
    "id": "rp-rea-r03269",
@@ -26418,6 +29714,29 @@
    "a": 0,
    "e_hi": "अपवर्तनांक n = c / v, यानी निर्वात में प्रकाश की गति और माध्यम में प्रकाश की गति का अनुपात।",
    "e_en": "Refractive index n = c / v, the speed of light in vacuum divided by its speed in the medium."
+  },
+  {
+   "id": "rp-sci-p02022",
+   "s": "science",
+   "t": "physics_chemistry",
+   "d": 3,
+   "q_hi": "धातु के आयन ज्वाला में अलग रंग क्यों दिखाते हैं?",
+   "q_en": "Why do metal ions produce different colors in a flame?",
+   "o_hi": [
+    "उनकी आयनीकरण ऊर्जा अलग होती है।",
+    "चुंबकीय क्षेत्र के कारण।",
+    "इलेक्ट्रॉन ऊर्जा स्तरों के संक्रमण के कारण।",
+    "ज्वाला का दाब अलग होता है।"
+   ],
+   "o_en": [
+    "They have different ionization energies.",
+    "Because of magnetic fields.",
+    "Due to electron energy level transitions.",
+    "Because flame pressure differs."
+   ],
+   "a": 2,
+   "e_hi": "धातु के आयन के इलेक्ट्रॉन अलग ऊर्जा स्तरों पर होते हैं, और ज्वाला में उन्हें उत्तेजित करने पर वे ऊँचे से नीचे स्तर पर लौटते समय प्रकाश उत्सर्जित करते हैं, जिससे रंग बदलता है।",
+   "e_en": "Metal ions have distinct electron energy levels; when excited in a flame, transitions emit photons of specific wavelengths, producing different colors."
   },
   {
    "id": "rp-sci-p02036",
