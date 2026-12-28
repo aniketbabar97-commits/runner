@@ -1,6 +1,324 @@
 {
- "version": 202612250711,
+ "version": 202612280708,
  "fixes": [
+  {
+   "id": "pyqb-09bd99c425d2",
+   "s": "maths",
+   "t": "algebra",
+   "d": 1,
+   "q_hi": "यदि x³ + y³ = 16 और x + y = 4 है, तो xy का मान ज्ञात कीजिए।",
+   "o_hi": [
+    "0",
+    "2",
+    "4",
+    "3"
+   ],
+   "q_en": "If x³ + y³ = 16 and x + y = 4, what is the value of xy?",
+   "o_en": [
+    "0",
+    "2",
+    "4",
+    "3"
+   ],
+   "a": 2,
+   "e_en": "x³ + y³ = (x + y)³ − 3xy(x + y), so 16 = 64 − 12xy, which gives 12xy = 48 and xy = 4.",
+   "e_hi": "x³ + y³ = (x + y)³ − 3xy(x + y), इसलिए 16 = 64 − 12xy, यानी 12xy = 48 और xy = 4।",
+   "pyq": "RRB ALP CBT-1 · 2 May 2025 · Shift 1"
+  },
+  {
+   "id": "pyqb-35f08eaa6adf",
+   "s": "maths",
+   "t": "si_ci",
+   "d": 2,
+   "q_en": "Find the simple interest (in ₹) on a sum of ₹500 borrowed for 3.5 years at a rate of interest of 20% per annum.",
+   "o_en": [
+    "450",
+    "330",
+    "350",
+    "400"
+   ],
+   "a": 2,
+   "e_en": "Simple interest = 500 × 20 × 3.5 ÷ 100 = ₹350.",
+   "pyq": "RRB Group D CBT · 11 Aug 2026 · Shift 1",
+   "q_hi": "₹500 की राशि पर 3.5 वर्ष के लिए 20% वार्षिक ब्याज दर से उधार लेने पर साधारण ब्याज (₹ में) ज्ञात कीजिए।",
+   "o_hi": [
+    "450",
+    "330",
+    "350",
+    "400"
+   ],
+   "e_hi": "साधारण ब्याज = 500 × 20 × 3.5 ÷ 100 = ₹350।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-37b8e16088e9",
+   "s": "reasoning",
+   "t": "mirror_water_image",
+   "d": 2,
+   "q_en": "Consider a pencil dipped in water in a glass beaker. If the water is replaced by kerosene or turpentine, will the pencil appear displaced to the same extent?",
+   "o_en": [
+    "Yes, the displacement will be the same.",
+    "Yes, it will be more displaced than in water.",
+    "No, the displacement will vary.",
+    "No, the pencil will appear straight."
+   ],
+   "a": 2,
+   "e_en": "The pencil looks displaced because of refraction, and the amount depends on the refractive index of the liquid. Kerosene and turpentine have a different refractive index from water, so the displacement will be different. The published key marks a different option, which does not fit this rule.",
+   "pyq": "RRB JE CBT-1 · 18 Dec 2024 · Shift 2",
+   "q_hi": "काँच के बीकर में जल में डूबी हुई एक पेंसिल पर विचार कीजिए। यदि जल को मिट्टी के तेल (kerosene) या तारपीन के तेल (turpentine) से बदल दिया जाए, तो क्या पेंसिल उतनी ही विस्थापित दिखाई देगी?",
+   "o_hi": [
+    "हाँ, विस्थापन समान होगा।",
+    "हाँ, यह जल की तुलना में अधिक विस्थापित दिखाई देगी।",
+    "नहीं, विस्थापन भिन्न होगा।",
+    "नहीं, पेंसिल सीधी दिखाई देगी।"
+   ],
+   "e_hi": "पेंसिल अपवर्तन के कारण विस्थापित दिखती है, और विस्थापन द्रव के अपवर्तनांक पर निर्भर करता है। मिट्टी के तेल और तारपीन का अपवर्तनांक जल से अलग है, इसलिए विस्थापन भी अलग होगा। प्रकाशित उत्तर कुंजी में दूसरा विकल्प दिया है, जो इस नियम से मेल नहीं खाता।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-5c85dd6e261f",
+   "s": "reasoning",
+   "t": "direction_sense",
+   "d": 2,
+   "q_en": "Vimal starts from Point A and drives 25 km towards the north. He then takes a left turn, drives 15 km, turns left and drives 26 km. He then takes a left turn and drives 19 km. He takes a final left turn, drives 1 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90-degree turns only unless specified.)",
+   "o_en": [
+    "4 km to the west",
+    "4 km to the east",
+    "5 km to the west",
+    "5 km to the east"
+   ],
+   "a": 0,
+   "e_en": "Take A as (0, 0). North 25 km → (0, 25); left, west 15 km → (−15, 25); left, south 26 km → (−15, −1); left, east 19 km → (4, −1); left, north 1 km → P (4, 0). P is 4 km east of A, so to reach A he must go 4 km west. The published key marks a different option, which does not match the working.",
+   "pyq": "RRB Group D CBT · 10 Aug 2026 · Shift 1",
+   "q_hi": "विमल बिंदु A से चलना शुरू करता है और उत्तर की ओर 25 km गाड़ी चलाता है। फिर वह बाएँ मुड़ता है, 15 km गाड़ी चलाता है, बाएँ मुड़ता है और 26 km गाड़ी चलाता है। फिर वह बाएँ मुड़ता है और 19 km गाड़ी चलाता है। अंत में वह बाएँ मुड़ता है, 1 km गाड़ी चलाता है और बिंदु P पर रुक जाता है। बिंदु A पर दोबारा पहुँचने के लिए उसे कितनी दूरी (न्यूनतम दूरी) तक और किस दिशा में गाड़ी चलानी चाहिए? (जब तक निर्दिष्ट न किया जाए, सभी मोड़ केवल 90 डिग्री के हैं।)",
+   "o_hi": [
+    "पश्चिम की ओर 4 km",
+    "पूर्व की ओर 4 km",
+    "पश्चिम की ओर 5 km",
+    "पूर्व की ओर 5 km"
+   ],
+   "e_hi": "A को (0, 0) मानें। 25 km उत्तर → (0, 25); बाएँ यानी पश्चिम 15 km → (−15, 25); बाएँ यानी दक्षिण 26 km → (−15, −1); बाएँ यानी पूर्व 19 km → (4, −1); बाएँ यानी उत्तर 1 km → P (4, 0)। P, A से 4 km पूर्व में है, इसलिए A तक पहुँचने के लिए 4 km पश्चिम जाना होगा। प्रकाशित उत्तर कुंजी में दूसरा विकल्प दिया है, जो गणना से मेल नहीं खाता।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-6b2ebcf06793",
+   "s": "maths",
+   "t": "average",
+   "d": 2,
+   "q_hi": "पाँच वर्ष पहले एक व्यक्ति की आयु उसके पुत्र की आयु की सात गुनी थी और अब उसकी आयु उसके पुत्र की आयु की चार गुनी है। पुत्र की वर्तमान आयु ज्ञात कीजिए।",
+   "o_hi": [
+    "5 वर्ष",
+    "14 वर्ष",
+    "10 वर्ष",
+    "7 वर्ष"
+   ],
+   "a": 2,
+   "e_hi": "माना पुत्र की वर्तमान आयु x वर्ष है, तो व्यक्ति की आयु 4x है। पाँच वर्ष पहले: 4x − 5 = 7(x − 5), यानी 3x = 30, इसलिए x = 10 वर्ष।",
+   "pyq": "RRB NTPC UG CBT-1 · 15 Jun 2026 · Shift 1",
+   "q_en": "Five years ago, a man's age was seven times his son's age, and now his age is four times his son's age. Find the son's present age.",
+   "o_en": [
+    "5 years",
+    "14 years",
+    "10 years",
+    "7 years"
+   ],
+   "e_en": "Let the son's present age be x years, so the man is 4x. Five years ago: 4x − 5 = 7(x − 5), so 3x = 30 and x = 10 years.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-6c8560c7b0de",
+   "s": "reasoning",
+   "t": "direction_sense",
+   "d": 3,
+   "q_hi": "विमल बिंदु A से चलना शुरू करता है और उत्तर दिशा में 25 km चलता है। फिर वह बाएँ मुड़ता है और 15 km चलता है, फिर वह बाएँ मुड़ता है और 26 km चलता है। इसके बाद वह फिर से बाएँ मुड़ता है और 19 km चलता है। अंत में वह फिर से बाएँ मुड़ता है, 1 km चलता है और बिंदु P पर रुक जाता है। बिंदु A पर वापस पहुँचने के लिए उसे कितनी दूरी (न्‍यूनतम दूरी) और किस दिशा में चलना चाहिए? (जब तक निर्दिष्ट न हो, सभी मोड़ केवल 90-डिग्री के हैं।)",
+   "o_hi": [
+    "5 km, पश्चिम दिशा में",
+    "4 km, पूर्व दिशा में",
+    "5 km, पूर्व दिशा में",
+    "4 km, पश्चिम दिशा में"
+   ],
+   "a": 3,
+   "e_hi": "A को (0, 0) मानें। 25 km उत्तर → (0, 25); बाएँ यानी पश्चिम 15 km → (−15, 25); बाएँ यानी दक्षिण 26 km → (−15, −1); बाएँ यानी पूर्व 19 km → (4, −1); बाएँ यानी उत्तर 1 km → P (4, 0)। P, A से 4 km पूर्व में है, इसलिए A तक पहुँचने के लिए 4 km पश्चिम जाना होगा। प्रकाशित उत्तर कुंजी में दूसरा विकल्प दिया है, जो गणना से मेल नहीं खाता।",
+   "pyq": "RRB Group D CBT · 10 Aug 2026 · Shift 1",
+   "q_en": "Vimal starts walking from point A and walks 25 km towards the north. Then he turns left and walks 15 km, then he turns left and walks 26 km. After that he turns left again and walks 19 km. Finally, he turns left again, walks 1 km and stops at point P. How far (shortest distance) and in which direction should he walk to reach point A again? (All turns are 90-degree turns only unless specified.)",
+   "o_en": [
+    "5 km, towards west",
+    "4 km, towards east",
+    "5 km, towards east",
+    "4 km, towards west"
+   ],
+   "e_en": "Take A as (0, 0). North 25 km → (0, 25); left, west 15 km → (−15, 25); left, south 26 km → (−15, −1); left, east 19 km → (4, −1); left, north 1 km → P (4, 0). P is 4 km east of A, so to reach A he must go 4 km west. The published key marks a different option, which does not match the working.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-6f835ad94b2b",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_hi": "3³ × 9² × 13, 3² × 13² × 18 और 9³ × 13² × 18² का लघुत्तम समापवर्त्य (LCM) ज्ञात कीजिए।",
+   "o_hi": [
+    "2² x 3⁹ x 13²",
+    "2² x 3¹¹ x 13²",
+    "2² x 3¹⁰ x 13²",
+    "2³ x 3¹⁰ x 13²"
+   ],
+   "a": 2,
+   "e_hi": "अभाज्य गुणनखंडों में: 3³ × 9² × 13 = 3⁷ × 13; 3² × 13² × 18 = 2 × 3⁴ × 13²; 9³ × 13² × 18² = 2² × 3¹⁰ × 13²। हर अभाज्य की सबसे बड़ी घात लेने पर LCM = 2² × 3¹⁰ × 13²।",
+   "pyq": "RRB NTPC UG CBT-1 · 3 Sep 2025 · Shift 3",
+   "q_en": "Find the least common multiple (LCM) of 3³ × 9² × 13, 3² × 13² × 18 and 9³ × 13² × 18².",
+   "o_en": [
+    "2² × 3⁹ × 13²",
+    "2² × 3¹¹ × 13²",
+    "2² × 3¹⁰ × 13²",
+    "2³ × 3¹⁰ × 13²"
+   ],
+   "e_en": "In prime factors: 3³ × 9² × 13 = 3⁷ × 13; 3² × 13² × 18 = 2 × 3⁴ × 13²; 9³ × 13² × 18² = 2² × 3¹⁰ × 13². Taking the highest power of each prime, LCM = 2² × 3¹⁰ × 13².",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-7fa7a008836f",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_en": "If x³ + y³ = 16 and x + y = 4, then what is the value of xy?",
+   "o_en": [
+    "0",
+    "3",
+    "2",
+    "4"
+   ],
+   "a": 3,
+   "e_en": "x³ + y³ = (x + y)³ − 3xy(x + y), so 16 = 64 − 12xy, which gives 12xy = 48 and xy = 4.",
+   "pyq": "RRB ALP CBT-1 · 2 May 2025 · Shift 1",
+   "q_hi": "यदि x³ + y³ = 16 और x + y = 4, तो xy का मान क्या है?",
+   "o_hi": [
+    "0",
+    "3",
+    "2",
+    "4"
+   ],
+   "e_hi": "x³ + y³ = (x + y)³ − 3xy(x + y), इसलिए 16 = 64 − 12xy, यानी 12xy = 48 और xy = 4।",
+   "tr": "hi"
+  },
+  {
+   "id": "pyqb-8a1e614093b8",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 2,
+   "q_hi": "किसी हॉल का फर्श वृत्ताकार है और उसकी परिधि 220 m है। यदि हॉल की पूरी गोलाकार दीवार को ₹10 प्रति m² की दर से पेंट करने की लागत ₹11,000 है, तो हॉल का आयतन ज्ञात कीजिए। (π = 22/7 लीजिए)",
+   "o_hi": [
+    "19,250 m³",
+    "19,200 m³",
+    "18,250 m³",
+    "19,520 m³"
+   ],
+   "a": 0,
+   "e_hi": "दीवार का क्षेत्रफल = 11,000 ÷ 10 = 1,100 m², इसलिए ऊँचाई = 1,100 ÷ 220 = 5 m। 2πr = 220 से r = 35 m, इसलिए फर्श का क्षेत्रफल = 22/7 × 35 × 35 = 3,850 m²। आयतन = 3,850 × 5 = 19,250 m³। (मूल प्रश्न में हॉल को आयताकार लिखा था, जिससे कोई विकल्प नहीं मिलता; इसलिए प्रश्न सुधारा गया है।)",
+   "pyq": "RRB ALP CBT-1 · 6 May 2025 · Shift 1",
+   "q_en": "The floor of a hall is circular and its circumference is 220 m. If the cost of painting the entire curved wall of the hall at the rate of ₹10 per m² is ₹11,000, then find the volume of the hall. (Take π = 22/7)",
+   "o_en": [
+    "19,250 m³",
+    "19,200 m³",
+    "18,250 m³",
+    "19,520 m³"
+   ],
+   "e_en": "Wall area = 11,000 ÷ 10 = 1,100 m², so height = 1,100 ÷ 220 = 5 m. From 2πr = 220, r = 35 m, so floor area = 22/7 × 35 × 35 = 3,850 m². Volume = 3,850 × 5 = 19,250 m³. (The original question called the hall rectangular, which fits none of the options, so the wording has been corrected.)",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-d179139bdba8",
+   "s": "maths",
+   "t": "mensuration",
+   "d": 3,
+   "q_en": "The floor of a rectangular hall has a perimeter of 220 m. If the cost of painting the four walls at the rate of ₹10 per m² is ₹11,000, then find the height of the hall.",
+   "o_en": [
+    "5 m",
+    "4 m",
+    "6 m",
+    "10 m"
+   ],
+   "a": 0,
+   "e_en": "Area of the four walls = 11,000 ÷ 10 = 1,100 m². Area of the four walls = perimeter × height, so height = 1,100 ÷ 220 = 5 m.",
+   "q_hi": "एक आयताकार हॉल के फर्श का परिमाप 220 m है। यदि हॉल की चारों दीवारों को ₹10 प्रति m² की दर से पेंट करने की लागत ₹11,000 है, तो हॉल की ऊँचाई ज्ञात कीजिए।",
+   "o_hi": [
+    "5 m",
+    "4 m",
+    "6 m",
+    "10 m"
+   ],
+   "e_hi": "चारों दीवारों का क्षेत्रफल = 11,000 ÷ 10 = 1,100 m²। चारों दीवारों का क्षेत्रफल = परिमाप × ऊँचाई, इसलिए ऊँचाई = 1,100 ÷ 220 = 5 m।"
+  },
+  {
+   "id": "pyqb-d4048fa21962",
+   "s": "maths",
+   "t": "algebra",
+   "d": 2,
+   "q_en": "If x + y = 12 and xy = 18, find the value of x² + y².",
+   "o_en": [
+    "108",
+    "137",
+    "124",
+    "96"
+   ],
+   "a": 0,
+   "e_en": "x² + y² = (x + y)² − 2xy = 144 − 36 = 108.",
+   "q_hi": "यदि x + y = 12 और xy = 18 है, तो x² + y² का मान ज्ञात कीजिए।",
+   "o_hi": [
+    "108",
+    "137",
+    "124",
+    "96"
+   ],
+   "e_hi": "x² + y² = (x + y)² − 2xy = 144 − 36 = 108।"
+  },
+  {
+   "id": "pyqb-e69b62f98f99",
+   "s": "maths",
+   "t": "profit_loss",
+   "d": 3,
+   "q_hi": "अरविंद ने एक वस्तु ₹x में खरीदी। उसने इसे बीरू को 16% की हानि पर बेच दिया। बीरू ने इसके परिवहन पर ₹147 खर्च किए और इसे मीनू को 40% के लाभ पर बेच दिया। यदि मीनू ने इसे ₹1,617 में खरीदा, तो x का मान कितना होगा?",
+   "o_hi": [
+    "1,186",
+    "1,227",
+    "1,204",
+    "1,200"
+   ],
+   "a": 3,
+   "e_hi": "बीरू की कुल लागत = 1,617 ÷ 1.40 = ₹1,155। इसमें परिवहन के ₹147 घटाने पर उसका क्रय मूल्य = ₹1,008। यह x का 84% है, इसलिए x = 1,008 ÷ 0.84 = ₹1,200।",
+   "pyq": "RRB Group D CBT · 12 Aug 2026 · Shift 1",
+   "q_en": "Arvind bought an article for ₹x. He sold it to Biru at a loss of 16%. Biru spent ₹147 on its transportation and sold it to Minu at a profit of 40%. If Minu bought it for ₹1,617, what will be the value of x?",
+   "o_en": [
+    "1,186",
+    "1,227",
+    "1,204",
+    "1,200"
+   ],
+   "e_en": "Biru's total cost = 1,617 ÷ 1.40 = ₹1,155. Taking away ₹147 for transport, he paid ₹1,008. This is 84% of x, so x = 1,008 ÷ 0.84 = ₹1,200.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-ea1838e02a97",
+   "s": "maths",
+   "t": "decimal_fraction",
+   "d": 1,
+   "q_hi": "निम्नलिखित आंकड़ों का बहुलक क्या है? 51, 48, 50, 55, 44, 52, 45, 52, 44, 49, 55, 54, 46, 54, 43, 45, 55, 47",
+   "o_hi": [
+    "55",
+    "54",
+    "44",
+    "45"
+   ],
+   "q_en": "What is the mode of the following data? 51, 48, 50, 55, 44, 52, 45, 52, 44, 49, 55, 54, 46, 54, 43, 45, 55, 47",
+   "o_en": [
+    "55",
+    "54",
+    "44",
+    "45"
+   ],
+   "a": 0,
+   "e_en": "The mode is the value that occurs most often. 55 occurs three times and no other value occurs more than twice, so the mode is 55.",
+   "e_hi": "बहुलक वह मान है जो सबसे अधिक बार आता है। 55 तीन बार आता है और बाकी कोई भी मान दो बार से अधिक नहीं आता, इसलिए बहुलक 55 है।"
+  },
   {
    "id": "rp-mat-g204127",
    "s": "maths",
