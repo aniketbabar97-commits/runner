@@ -1,5 +1,5 @@
 {
- "version": 202612290700,
+ "version": 202612301358,
  "fixes": [
   {
    "id": "caauto-00048",
@@ -549,6 +549,30 @@
    ],
    "e_hi": "COLLEAGUE को वर्णमाला क्रम में रखने पर: A C E E G L L O U (9 अक्षर)। दाएँ से पाँचवाँ अक्षर बाएँ से भी 5वाँ (मध्य) अक्षर है, जो G है। अतः उत्तर G है।",
    "tr": "hi"
+  },
+  {
+   "id": "pyqb-199d5a9b208f",
+   "s": "maths",
+   "t": "geometry",
+   "d": 3,
+   "q_hi": "आयत ABCD के अंदर P कोई भी एक बिंदु है। यदि PA = 86 cm, PB = 49 cm और PC = 79 cm है, तो PD की लंबाई (cm में) _____ है।",
+   "o_hi": [
+    "104",
+    "105",
+    "106",
+    "107"
+   ],
+   "q_en": "P is any point inside the rectangle ABCD. If PA = 86 cm, PB = 49 cm and PC = 79 cm, then the length of PD (in cm) is equal to:",
+   "o_en": [
+    "104",
+    "105",
+    "106",
+    "107"
+   ],
+   "a": 2,
+   "e_en": "For a point inside a rectangle, PA² + PC² = PB² + PD². So 86² + 79² = 49² + PD², i.e. 7,396 + 6,241 = 2,401 + PD², giving PD² = 11,236 and PD = 106 cm.",
+   "e_hi": "आयत के भीतर किसी बिंदु के लिए PA² + PC² = PB² + PD²। अतः 86² + 79² = 49² + PD², यानी 7,396 + 6,241 = 2,401 + PD², इससे PD² = 11,236 और PD = 106 cm।",
+   "pyq": "RRB Group D CBT · 10 Dec 2025 · Shift 3"
   },
   {
    "id": "pyqb-1b1b5d52efa9",
@@ -1250,6 +1274,30 @@
    "tr": "en"
   },
   {
+   "id": "pyqb-44dd6b146446",
+   "s": "maths",
+   "t": "geometry",
+   "d": 2,
+   "q_hi": "आयत ABCD के अंदर कोई बिंदु P है। यदि PA = 87 cm, PB = 12 cm और PC = 96 cm, तो PD की लंबाई (cm में) _____ है।",
+   "o_hi": [
+    "124",
+    "126",
+    "129",
+    "130"
+   ],
+   "q_en": "P is any point inside the rectangle ABCD. If PA = 87 cm, PB = 12 cm and PC = 96 cm, then the length of PD (in cm) is equal to:",
+   "o_en": [
+    "124",
+    "126",
+    "129",
+    "130"
+   ],
+   "a": 2,
+   "e_en": "For any point P inside a rectangle, PA² + PC² = PB² + PD². 87² + 96² = 12² + PD², so PD² = 7,569 + 9,216 − 144 = 16,641 and PD = 129. So the answer is 129 cm.",
+   "e_hi": "आयत के भीतर किसी बिंदु P के लिए PA² + PC² = PB² + PD²। 87² + 96² = 12² + PD², अतः PD² = 7,569 + 9,216 − 144 = 16,641 और PD = 129। अतः उत्तर 129 cm है।",
+   "pyq": "RRB Group D CBT · 16 Dec 2025 · Shift 1"
+  },
+  {
    "id": "pyqb-46d41c475fbd",
    "s": "reasoning",
    "t": "puzzle_seating",
@@ -1322,6 +1370,31 @@
     "36 cm, 30 cm"
    ],
    "e_en": "Area = ½ × (a + b) × h: ½ × (a + b) × 24 = 648, so a + b = 54. With a − b = 6, a = 30 cm and b = 24 cm.",
+   "tr": "en"
+  },
+  {
+   "id": "pyqb-4da67ad07d64",
+   "s": "je_electrical",
+   "t": "electrical_machines",
+   "d": 2,
+   "q_hi": "जब आर्मेचर चालक निम्‍न लोड धारा वहन करते हैं, तो आर्मेचर का MMF (चुंबकत्व वाहक बल) _____।",
+   "o_hi": [
+    "अनुप्रस्थ चुंबकन प्रभाव उत्‍पन्‍न करता है",
+    "मुख्य क्षेत्र फ्लक्स पर कोई प्रभाव नहीं डालता है",
+    "मुख्य क्षेत्र फ्लक्स को सुदृढ़ बनाता है",
+    "प्रेरित emf में वृद्धि का कारण बनता है"
+   ],
+   "a": 0,
+   "e_hi": "ब्रशों के ज्यामितीय उदासीन अक्ष पर होने पर आर्मेचर MMF मुख्य क्षेत्र से 90° पर कार्य करता है, अतः इसका प्रभाव अनुप्रस्थ-चुंबकन (cross-magnetising) होता है, जो क्षेत्र को विकृत करता है।",
+   "pyq": "RRB JE CBT-2 Electrical · 22 Apr 2025 · Shift 1",
+   "q_en": "When the armature conductors carry a low load current, the armature MMF (magnetomotive force) _____.",
+   "o_en": [
+    "produces a cross-magnetising effect",
+    "has no effect on the main field flux",
+    "strengthens the main field flux",
+    "causes an increase in the induced emf"
+   ],
+   "e_en": "With brushes on the geometric neutral axis, the armature MMF acts at 90° to the main field, so its effect is cross-magnetising, distorting the field rather than directly weakening it.",
    "tr": "en"
   },
   {
@@ -1521,6 +1594,31 @@
    "e_en": "V/CSA = (πr²h)/(2πrh) = r/2 = 1695.6/565.2 = 3, so r = 6 m. CSA = 2πrh gives h = 565.2/(2×3.14×6) = 15 m. TSA = CSA + 2πr² = 565.2 + 2×3.14×36 = 565.2 + 226.08 = 791.28 m².",
    "e_hi": "V/वक्र पृष्ठ = (πr²h)/(2πrh) = r/2 = 1695.6/565.2 = 3, अतः r = 6 m। TSA = वक्र पृष्ठ + 2πr² = 565.2 + 2×3.14×36 = 565.2 + 226.08 = 791.28 m²।",
    "pyq": "RRB Group D CBT · 11 Dec 2025 · Shift 1"
+  },
+  {
+   "id": "pyqb-59569f74bff2",
+   "s": "science",
+   "t": "everyday_science",
+   "d": 1,
+   "q_hi": "बारिश के बाद आकाश में इंद्रधनुष बनता है, जो _____ के कारण होता है।",
+   "o_hi": [
+    "जल द्वारा प्रकाश का अवशोषण",
+    "वर्षा की बूंदों द्वारा प्रकाश का अपवर्तन और परिक्षेपण",
+    "वायु द्वारा प्रकाश का प्रकीर्णन",
+    "केवल परावर्तन"
+   ],
+   "a": 1,
+   "e_hi": "वर्षा की बूँदें छोटे प्रिज़्म की तरह कार्य करती हैं: सूर्य का प्रकाश बूँदों के भीतर अपवर्तित और सात रंगों में विक्षेपित (आंतरिक परावर्तन सहित) होता है, जिससे इंद्रधनुष बनता है।",
+   "pyq": "RRB Group D CBT · 9 Jan 2026 · Shift 1",
+   "q_en": "After rain, a rainbow forms in the sky, which is caused by _____",
+   "o_en": [
+    "absorption of light by water",
+    "refraction and dispersion of light by raindrops",
+    "scattering of light by air",
+    "reflection only"
+   ],
+   "e_en": "Raindrops act like tiny prisms: sunlight is refracted and dispersed into seven colours (with internal reflection) inside the drops, producing a rainbow opposite the Sun.",
+   "tr": "en"
   },
   {
    "id": "pyqb-5993730d435d",
@@ -2169,6 +2267,31 @@
    "tr": "en"
   },
   {
+   "id": "pyqb-76e0d3a0d03b",
+   "s": "maths",
+   "t": "geometry",
+   "d": 3,
+   "q_hi": "आयत ABCD के अंदर कोई बिंदु P है। यदि PA = 98 cm, PB = 91 cm और PC = 21 cm, तो PD की लंबाई (cm में) _____ है।",
+   "o_hi": [
+    "46",
+    "42",
+    "38",
+    "41"
+   ],
+   "a": 1,
+   "e_hi": "आयत के अंदर बिंदु के लिए PA² + PC² = PB² + PD²। 98² + 21² = 10045; PD² = 10045 − 91² = 10045 − 8281 = 1764, अतः PD = 42 cm।",
+   "pyq": "RRB Group D CBT · 27 Nov 2025 · Shift 1",
+   "q_en": "P is any point inside the rectangle ABCD. If PA = 98 cm, PB = 91 cm and PC = 21 cm, then the length of PD (in cm) is _____",
+   "o_en": [
+    "46",
+    "42",
+    "38",
+    "41"
+   ],
+   "e_en": "For a point inside a rectangle, PA² + PC² = PB² + PD². 98² + 21² = 10045; PD² = 10045 − 91² = 10045 − 8281 = 1764, so PD = 42 cm.",
+   "tr": "en"
+  },
+  {
    "id": "pyqb-7def110f2223",
    "s": "maths",
    "t": "algebra",
@@ -2317,6 +2440,30 @@
    ],
    "e_en": "Wall area = 11,000 ÷ 10 = 1,100 m², so height = 1,100 ÷ 220 = 5 m. From 2πr = 220, r = 35 m, so floor area = 22/7 × 35 × 35 = 3,850 m². Volume = 3,850 × 5 = 19,250 m³. (The original question called the hall rectangular, which fits none of the options, so the wording has been corrected.)",
    "tr": "en"
+  },
+  {
+   "id": "pyqb-8bed149b33c1",
+   "s": "maths",
+   "t": "geometry",
+   "d": 2,
+   "q_hi": "आयत ABCD के अंदर कोई बिंदु P है। यदि PA = 46 cm, PB = 16 cm और PC = 88 cm है, तो PD की लंबाई (cm में) _____ है।",
+   "o_hi": [
+    "100",
+    "94",
+    "96",
+    "98"
+   ],
+   "q_en": "P is any point inside the rectangle ABCD. If PA = 46 cm, PB = 16 cm and PC = 88 cm, then the length of PD (in cm) is equal to:",
+   "o_en": [
+    "100",
+    "94",
+    "96",
+    "98"
+   ],
+   "a": 3,
+   "e_en": "For any point P inside rectangle ABCD, PA² + PC² = PB² + PD². 46² + 88² = 2116 + 7744 = 9860. PD² = 9860 − 16² = 9860 − 256 = 9604, so PD = 98. So the answer is 98.",
+   "e_hi": "आयत ABCD के भीतर किसी बिंदु P के लिए PA² + PC² = PB² + PD²। 46² + 88² = 2116 + 7744 = 9860। PD² = 9860 − 16² = 9860 − 256 = 9604, अतः PD = 98। अतः उत्तर 98 है।",
+   "pyq": "RRB Group D CBT · 3 Dec 2025 · Shift 2"
   },
   {
    "id": "pyqb-8c836e80098a",
@@ -2769,6 +2916,30 @@
    "tr": "en"
   },
   {
+   "id": "pyqb-a6d83d6dbd6a",
+   "s": "maths",
+   "t": "geometry",
+   "d": 3,
+   "q_hi": "आयत ABCD के अंदर कोई एक बिंदु P है। यदि PA = 85 cm, PB = 65 cm और PC = 5 cm है, तो PD की लंबाई (cm में) _____ है।",
+   "o_hi": [
+    "55",
+    "58",
+    "53",
+    "51"
+   ],
+   "q_en": "P is any point inside the rectangle ABCD. If PA = 85 cm, PB = 65 cm and PC = 5 cm, then the length of PD (in cm) is equal to:",
+   "o_en": [
+    "55",
+    "58",
+    "53",
+    "51"
+   ],
+   "a": 0,
+   "e_en": "For any point inside a rectangle, PA² + PC² = PB² + PD². 85² + 5² = 65² + PD² → 7250 = 4225 + PD² → PD² = 3025 → PD = 55. So the answer is 55.",
+   "e_hi": "आयत के अंदर किसी बिंदु के लिए PA² + PC² = PB² + PD²। 85² + 5² = 65² + PD² → 7250 = 4225 + PD² → PD² = 3025 → PD = 55। अतः उत्तर 55 है।",
+   "pyq": "RRB Group D CBT · 28 Nov 2025 · Shift 1"
+  },
+  {
    "id": "pyqb-a8a964663a15",
    "s": "reasoning",
    "t": "puzzle_seating",
@@ -2893,6 +3064,30 @@
    "tr": "en"
   },
   {
+   "id": "pyqb-af35b386db26",
+   "s": "maths",
+   "t": "geometry",
+   "d": 2,
+   "q_hi": "आयत ABCD के अंदर कोई बिंदु P है। यदि PA = 79 cm, PB = 61 cm और PC = 17 cm, तो PD की लंबाई (cm में) _____ है?",
+   "o_hi": [
+    "54",
+    "48",
+    "57",
+    "53"
+   ],
+   "q_en": "P is any point inside the rectangle ABCD. If PA = 79 cm, PB = 61 cm and PC = 17 cm, then the length of PD (in cm) is equal to:",
+   "o_en": [
+    "54",
+    "48",
+    "57",
+    "53"
+   ],
+   "a": 3,
+   "e_en": "For any point P inside a rectangle, PA² + PC² = PB² + PD². 79² + 17² = 6241 + 289 = 6530. PD² = 6530 − 61² = 6530 − 3721 = 2809, so PD = 53. So the answer is 53.",
+   "e_hi": "आयत के अंदर किसी बिंदु P के लिए PA² + PC² = PB² + PD²। 79² + 17² = 6241 + 289 = 6530। PD² = 6530 − 61² = 6530 − 3721 = 2809, अतः PD = 53। अतः उत्तर 53 है।",
+   "pyq": "RRB Group D CBT · 28 Nov 2025 · Shift 2"
+  },
+  {
    "id": "pyqb-b0369340313b",
    "s": "maths",
    "t": "mensuration",
@@ -2916,6 +3111,30 @@
    ],
    "e_hi": "माना लंबाई l, चौड़ाई b। (l−5)(b+3) = lb − 9 से 3l − 5b = 6। (l+3)(b+2) = lb + 67 से 2l + 3b = 61। हल करने पर b = 9, l = 17। क्षेत्रफल = 17 × 9 = 153। अतः उत्तर 153 m² है।",
    "tr": "hi"
+  },
+  {
+   "id": "pyqb-b0b3cc139eca",
+   "s": "maths",
+   "t": "geometry",
+   "d": 3,
+   "q_hi": "आयत ABCD के अंदर कोई भी एक बिंदु P है। यदि PA = 73 cm, PB = 57 cm और PC = 99 cm, तो PD की लंबाई (cm में) _____ है।",
+   "o_hi": [
+    "112",
+    "105",
+    "109",
+    "103"
+   ],
+   "q_en": "P is any point inside the rectangle ABCD. If PA = 73 cm, PB = 57 cm and PC = 99 cm, then the length of PD (in cm) is equal to:",
+   "o_en": [
+    "112",
+    "105",
+    "109",
+    "103"
+   ],
+   "a": 2,
+   "e_en": "For P inside rectangle ABCD, PA² + PC² = PB² + PD². 73² + 99² = 5329 + 9801 = 15130. PD² = 15130 − 57² = 15130 − 3249 = 11881, so PD = 109. So the answer is 109.",
+   "e_hi": "आयत ABCD के अंदर P के लिए PA² + PC² = PB² + PD²। 73² + 99² = 5329 + 9801 = 15130। PD² = 15130 − 57² = 15130 − 3249 = 11881, अतः PD = 109। अतः उत्तर 109 है।",
+   "pyq": "RRB Group D CBT · 28 Nov 2025 · Shift 3"
   },
   {
    "id": "pyqb-b214e365987d",
@@ -2990,6 +3209,31 @@
    ],
    "e_en": "x(6x − 9) + 6(x² − 3) + 19 = 6x² − 9x + 6x² − 18 + 19 = 12x² − 9x + 1.",
    "tr": "en"
+  },
+  {
+   "id": "pyqb-bb93150224c1",
+   "s": "gk",
+   "t": "indian_economy",
+   "d": 3,
+   "q_en": "Reserve Bank of India (RBI) has raised India’s GDP growth forecast for FY26 to _____.",
+   "o_en": [
+    "7.3%",
+    "6.7%",
+    "6.9%",
+    "6.8%"
+   ],
+   "a": 0,
+   "e_en": "In its December 2025 policy review, the RBI raised India's real GDP growth forecast for FY26 from 6.8% to 7.3%.",
+   "pyq": "RRB Technician Grade III · 6 Mar 2026 · Shift 2",
+   "q_hi": "भारतीय रिज़र्व बैंक (RBI) ने वित्त वर्ष 26 के लिए भारत की GDP वृद्धि दर के पूर्वानुमान को बढ़ाकर ______ कर दिया है।",
+   "o_hi": [
+    "7.3%",
+    "6.7%",
+    "6.9%",
+    "6.8%"
+   ],
+   "e_hi": "दिसंबर 2025 की मौद्रिक नीति समीक्षा में RBI ने वित्त वर्ष 2025-26 के लिए भारत की वास्तविक GDP वृद्धि का अनुमान 6.8% से बढ़ाकर 7.3% किया।",
+   "tr": "hi"
   },
   {
    "id": "pyqb-bbf2adee512b",
@@ -30708,6 +30952,19 @@
     "tr": "hi"
    },
    {
+    "id": "pyq-005ffd858163",
+    "d": 2,
+    "q_en": "The area of the circumscribed circle of a right-angled triangle with sides 8 cm, 4√5 cm and 12 cm will be _____.",
+    "o_en": [
+     "27 πcm²",
+     "36 πcm²",
+     "18 πcm²",
+     "9 πcm²"
+    ],
+    "a": 1,
+    "e_en": "Check: 8² + (4√5)² = 64 + 80 = 144 = 12², so the hypotenuse is 12. Circumradius = 6 cm, area = 36π cm². The answer is B (36 πcm²)."
+   },
+   {
     "id": "pyq-006b5ebc49c2",
     "d": 3,
     "q_en": "Seven friends, B, C, D, T, U, V and W, are sitting in a straight line facing north. Only three people sit to the left of T. Only W sits to the right of D. Only three people sit between D and C. B sits at some place to the left of U but at some place to the right of V. How many people sit between V and U?",
@@ -30774,6 +31031,28 @@
     "tr": "en"
    },
    {
+    "id": "pyq-0469300102b8",
+    "d": 1,
+    "q_hi": "यदि _____ है, तो किसी स्थिर बल द्वारा किया गया कार्य शून्य होता है ।",
+    "o_hi": [
+     "विस्थापन कम है",
+     "बल अधिक है",
+     "बल परिवर्तनशील है",
+     "विस्थापन शून्य है या बल के लंबवत है"
+    ],
+    "a": 3,
+    "e_hi": "कार्य W = F × s × cos θ होता है। यह शून्य होता है जब विस्थापन शून्य हो या बल विस्थापन के लंबवत हो (θ = 90°, cos 90° = 0)।",
+    "q_en": "The work done by a constant force is zero if _____",
+    "o_en": [
+     "the displacement is small",
+     "the force is large",
+     "the force is variable",
+     "the displacement is zero or perpendicular to the force"
+    ],
+    "e_en": "Work W = F × s × cos θ. It is zero when the displacement is zero or when the force is perpendicular to the displacement (θ = 90°, cos 90° = 0).",
+    "tr": "en"
+   },
+   {
     "id": "pyq-05e655e3957c",
     "d": 3,
     "q_en": "Seven people, C, D, E, F, J, K and L, are sitting in a row, facing north. Only two people sit to the right of D. Only two people sit between D and E. Only two people sit between J and L. L sits to the immediate left of D. F sits to the immediate right of K. Who sits at the third position from the left end of the row?",
@@ -30815,6 +31094,28 @@
      "U"
     ],
     "e_en": "Going left (clockwise) from U: U, B, _, T. R is next to T and C, so going on: T, R, C. S is not next to T, so the order is U, B, A, T, R, C, S. Second to the right of A (anticlockwise) is U.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-06f1ee442442",
+    "d": 1,
+    "q_hi": "जब वसा और तेल का ऑक्सीकरण होता है, तो उनमें एक गंध और स्वाद विकसित होता है, जो _____ होता है।",
+    "o_hi": [
+     "सुखद",
+     "मसालेदार",
+     "फल जैसा",
+     "विकृत गंधी"
+    ],
+    "a": 3,
+    "e_hi": "वसा और तेलों के ऑक्सीकरण से वे विकृतगंधी (रैंसिड) हो जाते हैं, जिससे अप्रिय गंध और स्वाद आता है। प्रतिऑक्सीकारक या वायुरोधी पैकिंग से इसे रोका जा सकता है।",
+    "q_en": "When fats and oils are oxidised, an odour and taste develop in them, which is _____.",
+    "o_en": [
+     "pleasant",
+     "spicy",
+     "fruity",
+     "rancid"
+    ],
+    "e_en": "Oxidation of fats and oils makes them rancid, giving an unpleasant smell and taste. Antioxidants or airtight packing prevent this.",
     "tr": "en"
    },
    {
@@ -30949,6 +31250,50 @@
     "tr": "en"
    },
    {
+    "id": "pyq-0b27a2e0792b",
+    "d": 1,
+    "q_hi": "आधुनिक आवर्त नियम के अनुसार, तत्वों की विशेषताएं उनके _____ के आवर्ती फलन हैं।",
+    "o_hi": [
+     "परमाणु द्रव्‍यमान",
+     "परमाणु संख्‍या",
+     "समस्थानिक द्रव्यमान",
+     "परमाणु भार"
+    ],
+    "a": 1,
+    "e_hi": "मोसले के आधुनिक आवर्त नियम के अनुसार तत्वों के गुण उनके परमाणु क्रमांक के आवर्ती फलन होते हैं। मेंडलीफ का पुराना नियम परमाणु द्रव्यमान पर आधारित था।",
+    "q_en": "According to the Modern Periodic Law, the properties of elements are periodic functions of their _____.",
+    "o_en": [
+     "atomic mass",
+     "atomic number",
+     "isotopic mass",
+     "atomic weight"
+    ],
+    "e_en": "Moseley's Modern Periodic Law: the properties of elements are periodic functions of their atomic numbers. Mendeleev's older law used atomic mass.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-0b749a3d9268",
+    "d": 2,
+    "q_hi": "एक विशिष्ट विशेषता जो साबुन से संबंधित नहीं है, वह _____ है।",
+    "o_hi": [
+     "माइसेल्स (micelles) का निर्माण",
+     "हाइड्रोफोबिक पुच्‍छ",
+     "हाइड्रोफिलिक हेड",
+     "कठोर जल के साथ पूरी तरह से काम करता है"
+    ],
+    "a": 3,
+    "e_hi": "साबुन में जलरागी सिर और जलविरोधी पूँछ होती है तथा यह मिसेल बनाता है। परंतु कठोर जल में कैल्शियम और मैग्नीशियम आयन साबुन से अभिक्रिया करके स्कम बनाते हैं, इसलिए साबुन कठोर जल में पूरी तरह कार्य नहीं करता।",
+    "q_en": "A characteristic that does not belong to soap is _____",
+    "o_en": [
+     "formation of micelles",
+     "hydrophobic tail",
+     "hydrophilic head",
+     "works perfectly with hard water"
+    ],
+    "e_en": "Soap has a hydrophilic head and hydrophobic tail and forms micelles. But in hard water, calcium and magnesium ions react with soap to form scum, so soap does not work perfectly with hard water.",
+    "tr": "en"
+   },
+   {
     "id": "pyq-0c4db02c6080",
     "d": 3,
     "q_hi": "सात मित्र Q, R, S, T, U, V और W, उत्तर की ओर अभिमुख होकर एक सीधी पंक्ति में बैठे हैं। V, T के बाईं ओर तीसरे स्थान पर बैठा है। U, S के दाईं ओर तीसरे स्थान पर बैठा है। T के दाईं ओर केवल एक व्यक्ति बैठा है। R, किसी भी छोर पर नहीं बैठा है। Q, S के ठीक बाईं ओर पड़ोस में बैठा है। दिए गए विन्यास के आधार पर निम्नलिखित चार में से तीन किसी निश्चित तरीके से एकसमान हैं और इस प्रकार वे एक ग्रुप बनाते हैं। कौन-सा विकल्प, उस ग्रुप से संबंधित नहीं है?",
@@ -30968,6 +31313,28 @@
      "R and U"
     ],
     "e_en": "Positions 1-7 left to right: T is 6th (only one person to its right), V is 3rd. Q-S adjacent with U three places right of S gives Q1, S2, U5; R is not at an end so R4, W7. Order: Q S V R U T W. S-V, Q-S and R-U are adjacent pairs; U and W are not. So U and W is the odd one.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-0d14a0932b46",
+    "d": 1,
+    "q_hi": "निम्नलिखित में से कौन-सा वन संरक्षण में प्रत्यक्ष रूप से योगदान देता है?",
+    "o_hi": [
+     "सामाजिक वानिकी",
+     "शहरीकरण",
+     "उत्काष्ठन",
+     "खनन"
+    ],
+    "a": 0,
+    "e_hi": "सामाजिक वानिकी में जन भागीदारी से सामुदायिक और बंजर भूमि पर वृक्ष लगाए जाते हैं, जिससे प्राकृतिक वनों पर दबाव घटता है और संरक्षण होता है। शहरीकरण, वनोन्मूलन और खनन वनों को हानि पहुँचाते हैं।",
+    "q_en": "Which of the following contributes directly to forest conservation?",
+    "o_en": [
+     "Social forestry",
+     "Urbanisation",
+     "Deforestation",
+     "Mining"
+    ],
+    "e_en": "Social forestry involves planting trees on common, community and waste lands with people's participation, which reduces pressure on natural forests and aids conservation. Urbanisation, deforestation and mining harm forests.",
     "tr": "en"
    },
    {
@@ -31081,6 +31448,84 @@
     "tr": "hi"
    },
    {
+    "id": "pyq-116cbc9813b2",
+    "d": 2,
+    "q_hi": "प्रेक्षणों 31, 36, 83, 84, 93, 47, 17, 45 और 50 का समांतर माध्य _____ है।",
+    "o_hi": [
+     "54",
+     "48",
+     "47",
+     "61"
+    ],
+    "q_en": "The arithmetic mean of the observations 31, 36, 83, 84, 93, 47, 17, 45 and 50 is:",
+    "o_en": [
+     "54",
+     "48",
+     "47",
+     "61"
+    ],
+    "a": 0,
+    "e_en": "Mean = sum ÷ number of observations. Sum = 31 + 36 + 83 + 84 + 93 + 47 + 17 + 45 + 50 = 486. Mean = 486 ÷ 9 = 54.",
+    "e_hi": "माध्य = योग ÷ प्रेक्षणों की संख्या। योग = 31 + 36 + 83 + 84 + 93 + 47 + 17 + 45 + 50 = 486। माध्य = 486 ÷ 9 = 54।"
+   },
+   {
+    "id": "pyq-1181366a69dd",
+    "d": 1,
+    "q_hi": "चीन ने 1 अक्टूबर 2025 से प्रभावी एक नए K वीज़ा के शुभारंभ की घोषणा की, जो _____ श्रेणी के पेशेवरों को आकर्षित करने के लिए डिज़ाइन किया गया है।",
+    "o_hi": [
+     "सांस्कृतिक कलाकार",
+     "चिकित्सा शोधकर्ता",
+     "पर्यटन निवेशक",
+     "STEM स्नातक"
+    ],
+    "a": 3,
+    "e_hi": "1 अक्टूबर 2025 से लागू चीन का K वीज़ा युवा विदेशी विज्ञान-प्रौद्योगिकी (STEM) स्नातकों और पेशेवरों के लिए है, जिसमें नियोक्ता प्रायोजन ज़रूरी नहीं है।",
+    "q_en": "China announced the launch of a new K visa, effective 1 October 2025, designed to attract professionals in the _____ category.",
+    "o_en": [
+     "cultural artists",
+     "medical researchers",
+     "tourism investors",
+     "STEM graduates"
+    ],
+    "e_en": "China's K visa, effective 1 October 2025, targets young foreign science and technology (STEM) graduates and professionals, without needing an employer sponsor.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-11ac62bfae79",
+    "d": 1,
+    "q_hi": "यदि किसी सतह पर लगने वाला प्रणोद स्थिर है लेकिन संपर्क क्षेत्र घटता है, तो दाब _____।",
+    "o_hi": [
+     "घटता है",
+     "वही रहता है",
+     "बढ़ता है",
+     "शून्य हो जाता है"
+    ],
+    "a": 2,
+    "e_hi": "दाब = प्रणोद ÷ क्षेत्रफल। प्रणोद स्थिर रहने पर क्षेत्रफल घटने से दाब बढ़ता है, इसीलिए चाकू की धार तेज़ की जाती है।",
+    "q_en": "If the thrust acting on a surface is constant but the contact area decreases, the pressure _____",
+    "o_en": [
+     "decreases",
+     "remains the same",
+     "increases",
+     "becomes zero"
+    ],
+    "e_en": "Pressure = thrust ÷ area. With constant thrust, a smaller area gives a larger pressure, which is why knives are sharpened.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-11e8fbcf398f",
+    "d": 2,
+    "q_en": "The expression (tan A)/(1 - cot A) + (cot A)/(1 - tan A) can be written as:",
+    "o_en": [
+     "1 + sec A cosec A",
+     "1 + sin A cos A",
+     "tan A + cot A",
+     "sec A + cosec A"
+    ],
+    "a": 0,
+    "e_en": "tan A/(1 − cot A) + cot A/(1 − tan A) = (sin³A − cos³A)/(sin A cos A (sin A − cos A)) = (1 + sin A cos A)/(sin A cos A) = 1 + sec A cosec A. The answer is 1 + sec A cosec A."
+   },
+   {
     "id": "pyq-1369682eaa40",
     "d": 2,
     "q_en": "If all the letters in the word COLLEAGUE are arranged in the English alphabetical order, then which letter will be fifth from the right end in the new letter-cluster thus formed?",
@@ -31160,6 +31605,50 @@
     "tr": "hi"
    },
    {
+    "id": "pyq-1570d1d9cd9a",
+    "d": 2,
+    "q_hi": "पार्श्‍व प्रचालन में समान ध्रुवता अवस्‍था (polarity condition) आवश्‍यक है क्‍योंकि _____।",
+    "o_hi": [
+     "यह वोल्टता नियंत्रण में सहायता करता है",
+     "यह ट्रांसफार्मर दक्षता को बढ़ाता है",
+     "यह सुनिश्चित करता है कि प्रतीप धारा के कारण ट्रांसफार्मर क्षतिग्रस्त न हों",
+     "यह ट्रांसफार्मर हानियों को कम करता है"
+    ],
+    "a": 2,
+    "e_hi": "ध्रुवता गलत होने पर दोनों द्वितीयक EMF स्थानीय लूप में जुड़ जाते हैं, जिससे लघु परिपथ जैसी स्थिति और भारी परिसंचारी धारा बनती है जो ट्रांसफ़ॉर्मरों को क्षतिग्रस्त कर देगी।",
+    "q_en": "The polarity condition is essential in parallel operation because _____",
+    "o_en": [
+     "it helps in voltage control",
+     "it increases transformer efficiency",
+     "it ensures that the transformers are not damaged by circulating current",
+     "it reduces transformer losses"
+    ],
+    "e_en": "If polarities are wrong, the two secondary EMFs add in the local loop, causing a dead short and huge circulating current that would damage the transformers.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-15a9321ce08d",
+    "d": 2,
+    "q_hi": "2025 में, शुभांशु शुक्ला ने _____ का अध्‍ययन करने के लिए मूंग और मेथी के बीजों के साथ अंतर्राष्ट्रीय अंतरिक्ष स्टेशन (ISS) पर प्रयोग किया।",
+    "o_hi": [
+     "अंतरिक्ष की परिस्थितियों में मृदा पोषक चक्रण",
+     "सूक्ष्मगुरुत्व स्थितियों में बीज अंकुरण",
+     "पृथ्वी पर उच्च उपज वाले तिलहन उत्पादन",
+     "सामान्य कीटनाशकों के प्रति फलियों का प्रतिरोध"
+    ],
+    "a": 1,
+    "e_hi": "Axiom-4 मिशन (2025) के दौरान शुभांशु शुक्ला ने ISS पर मूंग और मेथी के बीज अंकुरित कर सूक्ष्म-गुरुत्व (microgravity) में बीज अंकुरण का अध्ययन किया।",
+    "q_en": "In 2025, Shubhanshu Shukla conducted an experiment on the International Space Station (ISS) with moong and methi seeds to study _____",
+    "o_en": [
+     "soil nutrient cycling under space conditions",
+     "seed germination under microgravity conditions",
+     "high-yield oilseed production on Earth",
+     "resistance of legumes to common pesticides"
+    ],
+    "e_en": "During the Axiom-4 mission (2025), Shubhanshu Shukla sprouted moong and methi seeds on the ISS to study seed germination and early growth under microgravity.",
+    "tr": "en"
+   },
+   {
     "id": "pyq-16079eadda8f",
     "d": 3,
     "q_en": "Six friends, C, D, E, O, P and Q, are sitting around a circular table, facing the center of the table. Only three people sit between E and Q when counted from the right of E. E sits second to the left of O. P sits third to the left of O. C is an immediate neighbor of both Q and O. How many people sit between D and C when counted from the right of D?",
@@ -31217,6 +31706,28 @@
     "e_en": "Darshan walks East 10 km, South 6 km, West 5 m, then (turning right) North 4 km, then (turning left) West 2 km, then (turning left) South 5 km, and finally (turning right) West 2 km. He is now facing West."
    },
    {
+    "id": "pyq-178c92399b7c",
+    "d": 1,
+    "q_hi": "ट्रांसफार्मर के शून्य लोड परीक्षण के दौरान, द्वितीयक कुंडलन _____ होता है।",
+    "o_hi": [
+     "लोड से संयोजित",
+     "लघु परिपथित",
+     "विवृत-परिपथित",
+     "प्राथमिक कुंडलन के साथ समानांतर क्रम में संयोजित"
+    ],
+    "a": 2,
+    "e_hi": "नो-लोड (खुला परिपथ) परीक्षण में एक वाइंडिंग पर निर्धारित वोल्टता दी जाती है और द्वितीयक को खुला रखा जाता है, ताकि कोर हानि मापी जा सके।",
+    "q_en": "During the no-load test of a transformer, the secondary winding is _____",
+    "o_en": [
+     "connected to the load",
+     "short-circuited",
+     "open-circuited",
+     "connected in parallel with the primary winding"
+    ],
+    "e_en": "In the no-load (open-circuit) test, rated voltage is applied to one winding while the other (secondary) is kept open-circuited, to measure core loss.",
+    "tr": "en"
+   },
+   {
     "id": "pyq-1849adab5779",
     "d": 3,
     "q_en": "Study the given information carefully and answer the question that follows. In a film school, eight directors, Avan, Paul, Cameron, Dalton, Kovi, Rajamouli, Prabhu and Hund are sitting around a circular table facing the centre. Dalton is third to the left of Hund. Hund is fourth to the right of Kovi. Paul is third to left of Dalton. Avan is third to the left of Paul. Rajamouli is second to the left of Cameron. How many persons sit between Avan and Prabhu, when counted from the left of Avan?",
@@ -31228,6 +31739,40 @@
     ],
     "a": 3,
     "e_en": "Number the seats clockwise from Hund = 0 (left = clockwise). Dalton is third to Hund's left = 3. Kovi is four seats to Hund's left (Hund is fourth to Kovi's right) = 4. Paul is third to Dalton's left = 6. Avan is third to Paul's left = 9 ≡ 1. The free seats are 2, 5 and 7. Rajamouli is second to Cameron's left, so Cameron = 5 and Rajamouli = 7, which leaves Prabhu = 2. Avan (1) and Prabhu (2) are neighbours, so nobody sits between them. The answer is D (None)."
+   },
+   {
+    "id": "pyq-18bbdecee80a",
+    "d": 3,
+    "q_en": "If (√7 + √2)/(√7 - √2) = x + y √14, find the value of y.",
+    "o_en": [
+     "4/5",
+     "6/5",
+     "3/5",
+     "2/5"
+    ],
+    "a": 3,
+    "e_en": "(√7 + √2)²/(7 - 2) = (9 + 2√14)/5, so x = 9/5 and y = 2/5. The answer is D (2/5)."
+   },
+   {
+    "id": "pyq-199d5a9b208f",
+    "d": 3,
+    "q_hi": "आयत ABCD के अंदर P कोई भी एक बिंदु है। यदि PA = 86 cm, PB = 49 cm और PC = 79 cm है, तो PD की लंबाई (cm में) _____ है।",
+    "o_hi": [
+     "104",
+     "105",
+     "106",
+     "107"
+    ],
+    "q_en": "P is any point inside the rectangle ABCD. If PA = 86 cm, PB = 49 cm and PC = 79 cm, then the length of PD (in cm) is equal to:",
+    "o_en": [
+     "104",
+     "105",
+     "106",
+     "107"
+    ],
+    "a": 2,
+    "e_en": "For a point inside a rectangle, PA² + PC² = PB² + PD². So 86² + 79² = 49² + PD², i.e. 7,396 + 6,241 = 2,401 + PD², giving PD² = 11,236 and PD = 106 cm.",
+    "e_hi": "आयत के भीतर किसी बिंदु के लिए PA² + PC² = PB² + PD²। अतः 86² + 79² = 49² + PD², यानी 7,396 + 6,241 = 2,401 + PD², इससे PD² = 11,236 और PD = 106 cm।"
    },
    {
     "id": "pyq-1a0ac8afcc7e",
@@ -31322,6 +31867,27 @@
     "tr": "en"
    },
    {
+    "id": "pyq-1e656aad1319",
+    "d": 1,
+    "q_hi": "प्रेक्षणों 21, 23, 38, 99, 64, 35, 48, 52 और 16 का समांतर माध्य _____ है।",
+    "o_hi": [
+     "53",
+     "44",
+     "47",
+     "43"
+    ],
+    "q_en": "The arithmetic mean of the observations 21, 23, 38, 99, 64, 35, 48, 52 and 16 is:",
+    "o_en": [
+     "53",
+     "44",
+     "47",
+     "43"
+    ],
+    "a": 1,
+    "e_en": "Sum = 21 + 23 + 38 + 99 + 64 + 35 + 48 + 52 + 16 = 396. Number of observations = 9. Mean = 396 ÷ 9 = 44. So the answer is 44.",
+    "e_hi": "योग = 21 + 23 + 38 + 99 + 64 + 35 + 48 + 52 + 16 = 396। प्रेक्षणों की संख्या = 9। माध्य = 396 ÷ 9 = 44। अतः उत्तर 44 है।"
+   },
+   {
     "id": "pyq-1f24b549ec7f",
     "d": 3,
     "q_hi": "निम्नलिखित संख्या शृंखला का संदर्भ लीजिए तथा दिए गए प्रश्न का उत्तर दीजिए (सभी संख्याएं केवल एकल-अंकीय संख्याएं हैं)। (बाएं) 6 1 5 6 8 5 5 7 7 9 9 5 7 4 9 7 6 1 9 2 6 7 6 3 7 4 9 (दाएं) ऐसी कितनी विषम संख्याएं हैं (बाएं से दाएं) जिनमें से प्रत्येक के ठीक पहले एक सम संख्या है तथा ठीक बाद में भी एक सम संख्या है?",
@@ -31341,6 +31907,49 @@
     "a": 3,
     "e_en": "Check each odd number for even neighbours on both sides. Only the 7 in '6 7 6' qualifies. So the answer is 1.",
     "e_hi": "प्रत्येक विषम संख्या के दोनों ओर सम संख्या जाँचें। केवल '6 7 6' वाला 7 ही शर्त पूरी करता है। अतः उत्तर 1 है।"
+   },
+   {
+    "id": "pyq-215710df0796",
+    "d": 1,
+    "q_hi": "न्यूटन के तीसरे नियम के अनुसार, क्रिया और प्रतिक्रिया बल _____।",
+    "o_hi": [
+     "एक ही समय में दो अलग-अलग वस्तुओं पर कार्य करते हैं",
+     "एक ही वस्तु पर अलग-अलग समय पर कार्य करते हैं",
+     "एक दूसरे को रद्द कर देते हैं क्योंकि वे बराबर होते हैं",
+     "एक ही समय में एक ही वस्तु पर कार्य करते हैं"
+    ],
+    "a": 0,
+    "e_hi": "क्रिया और प्रतिक्रिया बल समान और विपरीत होते हैं तथा एक ही समय में दो भिन्न वस्तुओं पर लगते हैं, इसलिए वे एक-दूसरे को निरस्त नहीं करते।",
+    "q_en": "According to Newton's third law, the action and reaction forces _____",
+    "o_en": [
+     "act on two different objects at the same time",
+     "act on the same object at different times",
+     "cancel each other out because they are equal",
+     "act on the same object at the same time"
+    ],
+    "e_en": "Action and reaction forces are equal and opposite and act on two different objects at the same time, so they do not cancel each other.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-21c2221476a5",
+    "d": 1,
+    "q_hi": "एक विद्युत बल्ब की रेटेड शक्ति 110 वाट - 220 वोल्ट है। बल्ब द्वारा ली गई धारा _____ है।",
+    "o_hi": [
+     "2 A",
+     "24,200 A",
+     "20 A",
+     "0.5 A"
+    ],
+    "q_en": "An electric bulb is rated 110 Watt – 220 Volt. The current drawn by the bulb is:",
+    "o_en": [
+     "2 A",
+     "24,200 A",
+     "20 A",
+     "0.5 A"
+    ],
+    "a": 3,
+    "e_en": "P = V × I, so I = P/V = 110/220 = 0.5 A.",
+    "e_hi": "P = V × I, अतः I = P/V = 110/220 = 0.5 A।"
    },
    {
     "id": "pyq-223b6e871e9e",
@@ -31364,6 +31973,75 @@
     "e_hi": "जिन सम संख्याओं से पहले विषम और बाद में सम संख्या है: 9 4 2, 5 8 8, 9 8 8 (19वाँ स्थान) और 5 2 8। अन्य सम संख्याएँ शर्त पूरी नहीं करतीं (जैसे 5 4 3, 7 4 9, 3 2 1)। अतः ऐसी 4 संख्याएँ हैं।"
    },
    {
+    "id": "pyq-26b81b10701f",
+    "d": 2,
+    "q_en": "If √50 + √128 = √N then find the value of N.",
+    "o_en": [
+     "26",
+     "390",
+     "338",
+     "182"
+    ],
+    "a": 2,
+    "e_en": "√50 + √128 = 5√2 + 8√2 = 13√2 = √338. The answer is C (338)."
+   },
+   {
+    "id": "pyq-289eb88a67ca",
+    "d": 3,
+    "q_hi": "रमन की आय ₹68,500 है। वह अपनी आय का 22.5% बचाता है। यदि उसकी आय में 14% और व्यय में 40% की वृद्धि होती है, तो उसकी बचत में _____ होगी।",
+    "o_hi": [
+     "₹11,645 की कमी",
+     "₹11,647 की वृद्धि",
+     "₹11,647 की कमी",
+     "₹11,642 की वृद्धि"
+    ],
+    "a": 0,
+    "e_hi": "बचत = 68,500 का 22.5% = 15,412.5; व्यय = 53,087.5। नई आय = 68,500 × 1.14 = 78,090; नया व्यय = 53,087.5 × 1.4 = 74,322.5। नई बचत = 3,767.5। परिवर्तन = 3,767.5 − 15,412.5 = −11,645, अतः बचत ₹11,645 घटेगी।",
+    "q_en": "Raman's income is ₹68,500. He saves 22.5% of his income. If his income increases by 14% and expenditure increases by 40%, then his savings will _____.",
+    "o_en": [
+     "decrease by ₹11,645",
+     "increase by ₹11,647",
+     "decrease by ₹11,647",
+     "increase by ₹11,642"
+    ],
+    "e_en": "Savings = 22.5% of 68,500 = 15,412.5; expenditure = 53,087.5. New income = 68,500 × 1.14 = 78,090; new expenditure = 53,087.5 × 1.4 = 74,322.5. New savings = 3,767.5. Change = 3,767.5 − 15,412.5 = −11,645, so savings decrease by ₹11,645.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-29e67b349eba",
+    "d": 1,
+    "q_hi": "धातु कार्बोनेट की हाइड्रोक्लोरिक अम्ल के साथ अभिक्रिया से निकलने वाली गैस चूने के पानी को दूधिया रंग में बदल देती है। निकलने वाली गैस _____ है।",
+    "o_hi": [
+     "कार्बन मोनोऑक्साइड (Carbon monoxide)",
+     "कार्बन डाइऑक्साइड (Carbon dioxide)",
+     "क्लोरीन (Chlorine)",
+     "हाइड्रोजन (Hydrogen)"
+    ],
+    "q_en": "The gas released on the reaction of metal carbonate with hydrochloric acid turns lime water milky. The released gas is:",
+    "o_en": [
+     "Carbon monoxide",
+     "Carbon dioxide",
+     "Chlorine",
+     "Hydrogen"
+    ],
+    "a": 1,
+    "e_en": "Metal carbonate + HCl → salt + water + CO₂. Carbon dioxide turns lime water milky by forming insoluble calcium carbonate.",
+    "e_hi": "धातु कार्बोनेट + HCl → लवण + जल + CO₂। कार्बन डाइऑक्साइड अघुलनशील कैल्शियम कार्बोनेट बनाकर चूने के पानी को दूधिया करती है।"
+   },
+   {
+    "id": "pyq-2a925c590506",
+    "d": 3,
+    "q_en": "Solve the following. (0.8 × 0.8 × 0.8 - 0.7 × 0.7 × 0.7)/(0.8 × 0.8 + 0.56 + 0.7 × 0.7) =?",
+    "o_en": [
+     "1.49",
+     "0.1",
+     "1.0",
+     "1.56"
+    ],
+    "a": 1,
+    "e_en": "With a = 0.8 and b = 0.7, the numerator is a³ − b³ and the denominator is a² + ab + b² (ab = 0.56). So the value = a − b = 0.1. The answer is 0.1."
+   },
+   {
     "id": "pyq-2ba548743e4d",
     "d": 2,
     "q_hi": "C, D, E, G, H, I और J एक गोल मेज के परितः केंद्र की ओर अभिमुख होकर बैठे हैं। G के बाएं से गिनने पर E और G के बीच केवल दो व्यक्ति बैठे हैं। C, J के बाएं तीसरे स्थान पर बैठा है। D, J के ठीक दाएं पड़ोस में बैठा है। D, E के बाएं दूसरे स्थान पर बैठा है। I, C का निकटतम पड़ोसी नहीं है। H के दाएं तीसरे स्थान पर कौन बैठा है?",
@@ -31384,6 +32062,19 @@
     ],
     "e_en": "Facing the centre, left is clockwise. Put J at 0: D (immediate right) at 6, C (third left) at 3. D second to the left of E gives E at 4; two between E and G from G's left gives G at 1. I is not next to C, so I = 5, H = 2. Third to the right of H is position 6, i.e. D.",
     "tr": "en"
+   },
+   {
+    "id": "pyq-2d901ad0f96d",
+    "d": 1,
+    "q_en": "If √1296 = (?)², then what will be the value of (?)?",
+    "o_en": [
+     "6",
+     "18",
+     "8",
+     "12"
+    ],
+    "a": 0,
+    "e_en": "√1296 = 36 = 6², so ? = 6. The answer is A (6)."
    },
    {
     "id": "pyq-2fd0741441f2",
@@ -31508,6 +32199,28 @@
     "tr": "en"
    },
    {
+    "id": "pyq-3522a59a6f78",
+    "d": 2,
+    "q_hi": "यदि दर्पण के पीछे प्रतिबिम्ब उतनी ही दूरी पर बनता है जितनी दूरी पर सामने वाली वस्तु रखी है, तो दर्पण _____ होगा।",
+    "o_hi": [
+     "परवलयिक",
+     "उत्तल",
+     "अवतल",
+     "समतल"
+    ],
+    "a": 3,
+    "e_hi": "समतल दर्पण वस्तु के सामने जितनी दूरी पर होती है, उतनी ही दूरी पर दर्पण के पीछे आभासी प्रतिबिंब बनाता है।",
+    "q_en": "If the image formed behind the mirror is at the same distance as the object placed in front of it, the mirror will be _____",
+    "o_en": [
+     "Parabolic",
+     "Convex",
+     "Concave",
+     "Plane"
+    ],
+    "e_en": "A plane mirror forms a virtual image at the same distance behind the mirror as the object is in front of it.",
+    "tr": "en"
+   },
+   {
     "id": "pyq-356cc3685156",
     "d": 3,
     "q_hi": "आठ मित्र वर्षा, अनिल, नीतू, पवन, राजेश, महिमा, सुनील और ओम एक गोल मेज के परति: केंद्र की ओर अभिमुख होकर बैठे हैं। नीतू, ओम के दाईं ओर तीसरे स्थान पर बैठी है। वर्षा, नीतू के ठीक बाईं ओर पड़ोस में बैठी है। राजेश, वर्षा के दाईं ओर दूसरे स्थान पर बैठा है। राजेश और अनिल का निकटतम पड़ोसी सुनील है। पवन, वर्षा का निकटतम पड़ोसी नहीं है। पवन के बाईं ओर से गिनने पर पवन और वर्षा के बीच कितने व्यक्ति बैठे हैं?",
@@ -31528,6 +32241,27 @@
     ],
     "e_en": "Place Om at 0, positions going clockwise. Neetu is third to the right of Om: 5. Varsha is immediate left of Neetu: 6. Rajesh is second to the right of Varsha: 4. Sunil is next to Rajesh: 3, and Anil next to Sunil: 2. Pawan is not next to Varsha, so Pawan = 1, Mahima = 7. Counting from Pawan's left (clockwise): positions 2, 3, 4, 5 lie between Pawan and Varsha, i.e. 4 persons.",
     "tr": "en"
+   },
+   {
+    "id": "pyq-35bf53970cc3",
+    "d": 1,
+    "q_hi": "X में से 1% घटाना, X को _____ से गुणा करने के समान है।",
+    "o_hi": [
+     "0.99",
+     "0.01",
+     "0.001",
+     "0.5"
+    ],
+    "q_en": "Subtracting 1% of X from X is the same as multiplying X by:",
+    "o_en": [
+     "0.99",
+     "0.01",
+     "0.001",
+     "0.5"
+    ],
+    "a": 0,
+    "e_en": "X − 1% of X = X − 0.01X = 0.99X, which is multiplying X by 0.99.",
+    "e_hi": "X − X का 1% = X − 0.01X = 0.99X, अर्थात X को 0.99 से गुणा करना।"
    },
    {
     "id": "pyq-36504683cedf",
@@ -31676,6 +32410,28 @@
     "a": 1,
     "e_en": "First letter of the second word from the right (JAW) is J; second letter of the first word from the left (ICE) is C. Letters between C and J: D, E, F, G, H, I = 6.",
     "e_hi": "दाएँ से दूसरे शब्द (JAW) का पहला अक्षर J है; बाएँ से पहले शब्द (ICE) का दूसरा अक्षर C है। C और J के बीच D, E, F, G, H, I अर्थात् 6 अक्षर हैं।"
+   },
+   {
+    "id": "pyq-3b0c9818df7b",
+    "d": 1,
+    "q_hi": "ओम के नियम के अनुसार, किसी चालक में विभवान्तर _____ होता है।",
+    "o_hi": [
+     "धारा से स्वतंत्र",
+     "धारा के व्युत्क्रमानुपाती",
+     "प्रतिरोध के बराबर",
+     "धारा के अनुक्रमानुपाती"
+    ],
+    "a": 3,
+    "e_hi": "ओम का नियम: स्थिर तापमान पर किसी चालक के सिरों के बीच विभवांतर उसमें प्रवाहित धारा के समानुपाती होता है (V = IR)।",
+    "q_en": "According to Ohm's law, the potential difference across a conductor is ____________.",
+    "o_en": [
+     "independent of the current",
+     "inversely proportional to the current",
+     "equal to the resistance",
+     "directly proportional to the current"
+    ],
+    "e_en": "Ohm's law: at constant temperature, the potential difference across a conductor is directly proportional to the current through it (V = IR).",
+    "tr": "en"
    },
    {
     "id": "pyq-3b5c8a27efbb",
@@ -31836,6 +32592,27 @@
     "tr": "en"
    },
    {
+    "id": "pyq-44dd6b146446",
+    "d": 2,
+    "q_hi": "आयत ABCD के अंदर कोई बिंदु P है। यदि PA = 87 cm, PB = 12 cm और PC = 96 cm, तो PD की लंबाई (cm में) _____ है।",
+    "o_hi": [
+     "124",
+     "126",
+     "129",
+     "130"
+    ],
+    "q_en": "P is any point inside the rectangle ABCD. If PA = 87 cm, PB = 12 cm and PC = 96 cm, then the length of PD (in cm) is equal to:",
+    "o_en": [
+     "124",
+     "126",
+     "129",
+     "130"
+    ],
+    "a": 2,
+    "e_en": "For any point P inside a rectangle, PA² + PC² = PB² + PD². 87² + 96² = 12² + PD², so PD² = 7,569 + 9,216 − 144 = 16,641 and PD = 129. So the answer is 129 cm.",
+    "e_hi": "आयत के भीतर किसी बिंदु P के लिए PA² + PC² = PB² + PD²। 87² + 96² = 12² + PD², अतः PD² = 7,569 + 9,216 − 144 = 16,641 और PD = 129। अतः उत्तर 129 cm है।"
+   },
+   {
     "id": "pyq-4500efffdcf0",
     "d": 3,
     "q_en": "Seven students, Q, R, S, T, W, X and Y, are sitting in a straight line facing north. No one sits to the left of R. X sits to the immediate left of S. Only four people sit between R and T. Only three people sit to the right of Y. W is not an immediate neighbour of Y. How many people sit between W and Y?",
@@ -31856,6 +32633,19 @@
     ],
     "e_hi": "R सबसे बाएँ (स्थान 1) है, T स्थान 6 पर है, और Y के दाएँ तीन लोग हैं इसलिए Y स्थान 4 पर है। X, S के ठीक बाएँ है, अतः X = 2 और S = 3। W, Y का पड़ोसी नहीं है, इसलिए W = 7 और Q = 5। W (7) और Y (4) के बीच स्थान 5 और 6 के लोग हैं, यानी दो।",
     "tr": "hi"
+   },
+   {
+    "id": "pyq-469cb3fa27af",
+    "d": 1,
+    "q_en": "The value of the product sin 90°. sin 89°. sin 88°. sin 87° ...sin 0° is:",
+    "o_en": [
+     "0",
+     "pi/2",
+     "1",
+     "π"
+    ],
+    "a": 0,
+    "e_en": "The product includes sin 0 degrees, which is 0, so the whole product is 0."
    },
    {
     "id": "pyq-46d41c475fbd",
@@ -31899,6 +32689,28 @@
      "Preeti"
     ],
     "e_en": "Preeti at 0, left as +: Jyoti = 1, Deepti = 5 (second right), Reeti = 6, Swati = 2, Neeti = 3, Kirti = 4. Second to the left of Neeti (3 + 2 = 5) is Deepti.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-485ad8067db8",
+    "d": 1,
+    "q_hi": "वितरण ट्रांसफार्मर में, विस्फोट मुख (explosion vent) को _____ के लिए डिज़ाइन किया गया है।",
+    "o_hi": [
+     "तैल दाब नियंत्रित करने",
+     "अत्यधिक वर्धन की स्थिति में दाब विमोचित करने",
+     "शीतलन तंत्र में सुधार करने",
+     "ट्रांसफार्मर तेल की गुणवत्ता की निगरानी करने"
+    ],
+    "a": 1,
+    "e_hi": "विस्फोट वेंट में पतला डायाफ्राम होता है जो गंभीर आंतरिक दोष से अत्यधिक दाब बनने पर फट जाता है और दाब बाहर निकालकर टैंक को फटने से बचाता है।",
+    "q_en": "In a distribution transformer, the explosion vent is designed to _____",
+    "o_en": [
+     "control the oil pressure",
+     "release the pressure in case of excessive build-up",
+     "improve the cooling system",
+     "monitor the quality of the transformer oil"
+    ],
+    "e_en": "The explosion vent has a thin diaphragm that bursts when a severe internal fault builds up excessive pressure, releasing it and protecting the tank from rupture.",
     "tr": "en"
    },
    {
@@ -31990,6 +32802,28 @@
     "tr": "en"
    },
    {
+    "id": "pyq-4da67ad07d64",
+    "d": 2,
+    "q_hi": "जब आर्मेचर चालक निम्‍न लोड धारा वहन करते हैं, तो आर्मेचर का MMF (चुंबकत्व वाहक बल) _____।",
+    "o_hi": [
+     "अनुप्रस्थ चुंबकन प्रभाव उत्‍पन्‍न करता है",
+     "मुख्य क्षेत्र फ्लक्स पर कोई प्रभाव नहीं डालता है",
+     "मुख्य क्षेत्र फ्लक्स को सुदृढ़ बनाता है",
+     "प्रेरित emf में वृद्धि का कारण बनता है"
+    ],
+    "a": 0,
+    "e_hi": "ब्रशों के ज्यामितीय उदासीन अक्ष पर होने पर आर्मेचर MMF मुख्य क्षेत्र से 90° पर कार्य करता है, अतः इसका प्रभाव अनुप्रस्थ-चुंबकन (cross-magnetising) होता है, जो क्षेत्र को विकृत करता है।",
+    "q_en": "When the armature conductors carry a low load current, the armature MMF (magnetomotive force) _____.",
+    "o_en": [
+     "produces a cross-magnetising effect",
+     "has no effect on the main field flux",
+     "strengthens the main field flux",
+     "causes an increase in the induced emf"
+    ],
+    "e_en": "With brushes on the geometric neutral axis, the armature MMF acts at 90° to the main field, so its effect is cross-magnetising, distorting the field rather than directly weakening it.",
+    "tr": "en"
+   },
+   {
     "id": "pyq-4eb4de2990f8",
     "d": 3,
     "q_en": "In the following triads, each group of letters is related to the subsequent one following a certain logic. Select from the given options, the one which follows the same logic. COIN - OICN - NIOC SINK - INSK - KNIS",
@@ -32068,6 +32902,63 @@
     "e_hi": "SHIP → HISP: पहले तीन अक्षर बाईं ओर घुमाए गए (SHI → HIS)। SHIP → SHPI: अंतिम दो अक्षरों की अदला-बदली। ROAD → OARD → RODA में भी यही नियम है। PARK → ARPK (PAR → ARP) → PAKR (अंतिम दो अक्षर बदले)। अतः उत्तर PARK - ARPK - PAKR है।"
    },
    {
+    "id": "pyq-51e1a21a2f02",
+    "d": 2,
+    "q_hi": "समान प्रकार की मृदा के लिए, IS हल्‍के संघनन परीक्षण (light compaction test) की तुलना में IS भारी संघनन परीक्षण (heavy compaction test) की स्थिति में, इष्टतम आर्द्रतांश मान _____ होगा।",
+    "o_hi": [
+     "IS हल्‍के संघनन परीक्षण की तुलना में, IS भारी संघनन परीक्षण के लिए अधिक होगा",
+     "प्रश्न में डेटा अपर्याप्त है",
+     "IS भारी संघनन परीक्षण और IS हल्‍के संघनन परीक्षण के लिए समान होगा",
+     "IS हल्‍के संघनन परीक्षण की तुलना में, IS भारी संघनन परीक्षण के लिए कम होगा"
+    ],
+    "a": 3,
+    "e_hi": "भारी संघनन में अधिक ऊर्जा लगती है, इसलिए हल्के संघनन की तुलना में मिट्टी कम इष्टतम नमी पर अधिक अधिकतम शुष्क घनत्व प्राप्त करती है।",
+    "q_en": "For the same type of soil, in the case of the IS heavy compaction test compared to the IS light compaction test, the optimum moisture content value will be _____",
+    "o_en": [
+     "higher for the IS heavy compaction test compared to the IS light compaction test",
+     "the data in the question is insufficient",
+     "the same for the IS heavy compaction test and the IS light compaction test",
+     "lower for the IS heavy compaction test compared to the IS light compaction test"
+    ],
+    "e_en": "Heavy compaction uses more energy, so the soil reaches a higher maximum dry density at a lower optimum moisture content than in light compaction.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-5333e28b21cf",
+    "d": 3,
+    "q_hi": "फरवरी 2025 में प्रकाशित एक बहु-पीढ़ीगत समलैंगिक उपन्यास 'डेविएंट्स' के लेखक _____ हैं।",
+    "o_hi": [
+     "सांतनु भट्टाचार्य",
+     "आरिया अबर",
+     "अमिताव घोष",
+     "अखिल पी धर्मजन"
+    ],
+    "a": 0,
+    "e_hi": "फरवरी 2025 में प्रकाशित बहु-पीढ़ी समलैंगिक (क्वीयर) उपन्यास 'डेवियंट्स' के लेखक संतनु भट्टाचार्य हैं।",
+    "q_en": "The author of ‘Deviants’, a multi-generational queer novel published in February 2025, is _____",
+    "o_en": [
+     "Santanu Bhattacharya",
+     "Aria Aber",
+     "Amitav Ghosh",
+     "Akhil P Dharmajan"
+    ],
+    "e_en": "'Deviants', a multi-generational queer novel published in February 2025, was written by Santanu Bhattacharya.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-540179c51147",
+    "d": 2,
+    "q_en": "(√5 + √7)² is a:",
+    "o_en": [
+     "natural number",
+     "whole number",
+     "irrational number",
+     "rational number"
+    ],
+    "a": 2,
+    "e_en": "(√5 + √7)² = 12 + 2√35, which is irrational. The answer is C (irrational number)."
+   },
+   {
     "id": "pyq-5414d7560515",
     "d": 2,
     "q_en": "A, B, C, D and E are sitting around a circular table, facing the centre. B is sitting third to the right of C. A is sitting third to the left of C. D and A are immediate neighbours. Who is to the immediate left of C?",
@@ -32112,6 +33003,27 @@
     "tr": "hi"
    },
    {
+    "id": "pyq-5488c3ca24d3",
+    "d": 1,
+    "q_hi": "एक समजातीय श्रेणी के दो क्रमिक सदस्यों के बीच आणविक द्रव्यमान में _____ होता है।",
+    "o_hi": [
+     "14u",
+     "18u",
+     "12u",
+     "16u"
+    ],
+    "q_en": "What is the difference in molecular mass between two successive members of a homologous series?",
+    "o_en": [
+     "14u",
+     "18u",
+     "12u",
+     "16u"
+    ],
+    "a": 0,
+    "e_en": "Successive members of a homologous series differ by a CH2 unit, whose mass is 12 + 2 = 14 u.",
+    "e_hi": "समजातीय श्रेणी के क्रमागत सदस्यों में CH2 इकाई का अंतर होता है, जिसका द्रव्यमान 12 + 2 = 14 u है।"
+   },
+   {
     "id": "pyq-54c5f595b5d1",
     "d": 2,
     "q_hi": "निम्नलिखित शृंखला का संदर्भ लीजिए तथा दिए गए का प्रश्न का उत्तर दीजिए (सभी संख्याएं केवल एकल- अंकीय संख्याएं हैं)। (बाएं) 8 3 2 6 7 5 4 3 9 1 8 2 5 (दाएं) ऐसी कितनी विषम संख्याएं हैं (बाएं से दाएं), जिनके ठीक बाद एक विषम संख्या आती है?",
@@ -32131,6 +33043,62 @@
      "Two"
     ],
     "e_en": "Odd numbers followed by an odd number: 7 (then 5), 3 (then 9) and 9 (then 1). Others are followed by even digits or end the series. So the answer is Three.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-550e23b14363",
+    "d": 1,
+    "q_hi": "प्रेक्षणों 35, 26, 56, 41, 56, 46, 34, 16 और 68 का समांतर माध्य _____ है।",
+    "o_hi": [
+     "43",
+     "39",
+     "42",
+     "50"
+    ],
+    "q_en": "The arithmetic mean of the observations 35, 26, 56, 41, 56, 46, 34, 16 and 68 is:",
+    "o_en": [
+     "43",
+     "39",
+     "42",
+     "50"
+    ],
+    "a": 2,
+    "e_en": "Sum = 35 + 26 + 56 + 41 + 56 + 46 + 34 + 16 + 68 = 378. Number of observations = 9. Mean = 378 ÷ 9 = 42. So the answer is 42.",
+    "e_hi": "योग = 35 + 26 + 56 + 41 + 56 + 46 + 34 + 16 + 68 = 378। प्रेक्षणों की संख्या = 9। माध्य = 378 ÷ 9 = 42। अतः उत्तर 42 है।"
+   },
+   {
+    "id": "pyq-55a14e21586f",
+    "d": 3,
+    "q_en": "If θ is an acute angle, and cos θ=12/13, then the value of (13 sin θ+12 sec θ)/(12 tan θ+5 cosec θ) is:",
+    "o_en": [
+     "1/2",
+     "3/2",
+     "2",
+     "1"
+    ],
+    "a": 3,
+    "e_en": "cosθ = 12/13, so sinθ = 5/13, secθ = 13/12, tanθ = 5/12 and cosecθ = 13/5. Numerator: 13 × 5/13 + 12 × 13/12 = 5 + 13 = 18. Denominator: 12 × 5/12 + 5 × 13/5 = 5 + 13 = 18. The value is 1."
+   },
+   {
+    "id": "pyq-55b7f4ad709f",
+    "d": 1,
+    "q_hi": "यदि दो बिंदुओं के बीच 5C आवेश स्थानांतरित करने के लिए 100 J कार्य की आवश्यकता है, तो बिंदुओं के बीच विभवांतर _____ है।",
+    "o_hi": [
+     "50 V",
+     "20 V",
+     "25 V",
+     "10 V"
+    ],
+    "a": 1,
+    "e_hi": "विभवांतर V = W ÷ q = 100 ÷ 5 = 20 V। अतः उत्तर 20 V है।",
+    "q_en": "If 100 J of work is required to transfer a charge of 5 C between two points, the potential difference between the points is _____.",
+    "o_en": [
+     "50 V",
+     "20 V",
+     "25 V",
+     "10 V"
+    ],
+    "e_en": "Potential difference V = W ÷ q = 100 ÷ 5 = 20 V. So the answer is 20 V.",
     "tr": "en"
    },
    {
@@ -32191,6 +33159,50 @@
     "e_en": "J is 4th from the left. L is next to both K and J, so L is 3rd and K is 2nd. N is to the left of K, so N is 1st, and M is 5th. N is at the far left, so N is 5th from the right. The answer is C (5th from the right)."
    },
    {
+    "id": "pyq-57046321cf61",
+    "d": 1,
+    "q_hi": "एक तैराक पानी को पीछे की ओर धकेलता है। तैराक को आगे की ओर धकेलने वाला प्रतिक्रिया बल _____।",
+    "o_hi": [
+     "हवा तैराक को आगे की ओर धकेलती है",
+     "पानी तैराक को आगे की ओर धकेलता है",
+     "गुरुत्वाकर्षण तैराक को आगे की ओर धकेलता है",
+     "पानी तैराक को पीछे की ओर धकेलता है"
+    ],
+    "a": 1,
+    "e_hi": "न्यूटन के तीसरे नियम के अनुसार जब तैराक पानी को पीछे धकेलता है, तो पानी उसे समान और विपरीत प्रतिक्रिया बल से आगे की ओर धकेलता है।",
+    "q_en": "A swimmer pushes the water backwards. The reaction force that pushes the swimmer forward is _____",
+    "o_en": [
+     "air pushes the swimmer forward",
+     "water pushes the swimmer forward",
+     "gravity pushes the swimmer forward",
+     "water pushes the swimmer backward"
+    ],
+    "e_en": "By Newton's third law, when the swimmer pushes the water backwards, the water pushes the swimmer forward with an equal and opposite reaction force.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-5725d2cb8d3a",
+    "d": 1,
+    "q_hi": "किसी पदार्थ को तब अपचयित कहा जाता है जब _____।",
+    "o_hi": [
+     "यह केवल ऑक्सीजन खोता है",
+     "यह ऑक्सीजन खोता है या हाइड्रोजन प्राप्त करता है",
+     "यह हाइड्रोजन खोता है या ऑक्सीजन प्राप्त करता है",
+     "यह केवल हाइड्रोजन प्राप्त करता है"
+    ],
+    "a": 1,
+    "e_hi": "अपचयन का अर्थ है ऑक्सीजन का ह्रास या हाइड्रोजन की प्राप्ति (जैसे CuO + H₂ → Cu + H₂O, जिसमें CuO अपचयित होता है)। ऑक्सीजन की प्राप्ति या हाइड्रोजन का ह्रास ऑक्सीकरण है।",
+    "q_en": "A substance is said to be reduced when _____",
+    "o_en": [
+     "it only loses oxygen",
+     "it loses oxygen or gains hydrogen",
+     "it loses hydrogen or gains oxygen",
+     "it only gains hydrogen"
+    ],
+    "e_en": "Reduction is the loss of oxygen or the gain of hydrogen (e.g. CuO + H₂ → Cu + H₂O, where CuO is reduced). Gaining oxygen or losing hydrogen is oxidation.",
+    "tr": "en"
+   },
+   {
     "id": "pyq-58fdf99cd7c8",
     "d": 2,
     "q_hi": "निम्नलिखित शृंखला का संदर्भ लीजिए तथा दिए गए प्रश्न का उत्तर दीजिए (सभी संख्याएं केवल एकल- अंकीय संख्याएं हैं)। (बाएं) 2 8 1 5 7 9 4 2 3 8 6 1 (दाएं) ऐसी कितनी विषम संख्याएं हैं (बाएं से दाएं), जिनके ठीक बाद एक सम संख्या आती है?",
@@ -32210,6 +33222,28 @@
      "More than three"
     ],
     "e_en": "Check each odd number and the next number: 1-5, 5-7, 7-9 (odd), 9-4 (even), 3-8 (even), and the last 1 has nothing after it. So the answer is Two.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-59569f74bff2",
+    "d": 1,
+    "q_hi": "बारिश के बाद आकाश में इंद्रधनुष बनता है, जो _____ के कारण होता है।",
+    "o_hi": [
+     "जल द्वारा प्रकाश का अवशोषण",
+     "वर्षा की बूंदों द्वारा प्रकाश का अपवर्तन और परिक्षेपण",
+     "वायु द्वारा प्रकाश का प्रकीर्णन",
+     "केवल परावर्तन"
+    ],
+    "a": 1,
+    "e_hi": "वर्षा की बूँदें छोटे प्रिज़्म की तरह कार्य करती हैं: सूर्य का प्रकाश बूँदों के भीतर अपवर्तित और सात रंगों में विक्षेपित (आंतरिक परावर्तन सहित) होता है, जिससे इंद्रधनुष बनता है।",
+    "q_en": "After rain, a rainbow forms in the sky, which is caused by _____",
+    "o_en": [
+     "absorption of light by water",
+     "refraction and dispersion of light by raindrops",
+     "scattering of light by air",
+     "reflection only"
+    ],
+    "e_en": "Raindrops act like tiny prisms: sunlight is refracted and dispersed into seven colours (with internal reflection) inside the drops, producing a rainbow opposite the Sun.",
     "tr": "en"
    },
    {
@@ -32326,6 +33360,28 @@
     "e_en": "Facing the centre, left is clockwise. Put Preeti at seat 0. The Dean (Isha) is on Preeti's immediate left, so Isha = 1. Raju = 2 and Madhur = 6. Three people between the Dean and Ganesh puts Ganesh at 5. The General Manager is on Raju's left, at 3. One person between the Engineer and Ganesh puts the Engineer at 7. The Publisher is on the Engineer's right, at 6 (Madhur). Rohit and Janak are neighbours and neither is the Engineer, so they take seats 3 and 4, and Chandan is the Engineer at 7. Chandan is two seats to the Dean's right (seat 1 → 0 → 7). The answer is A (Second to the right)."
    },
    {
+    "id": "pyq-5fa27296c105",
+    "d": 2,
+    "q_hi": "एक वस्तु को अवतल दर्पण के वक्रता केंद्र (C) से परे रखा जाता है। अब बनने वाला प्रतिबिंब _____ होगा।",
+    "o_hi": [
+     "वास्तविक, उल्टा, और समान आकार",
+     "वास्तविक, उलटा और छोटा",
+     "वास्तविक, उल्टा और आवर्धित",
+     "आभासी, सीधा और आवर्धित"
+    ],
+    "a": 1,
+    "e_hi": "वस्तु C से परे होने पर अवतल दर्पण F और C के बीच प्रतिबिंब बनाता है, जो वास्तविक, उल्टा और छोटा होता है.",
+    "q_en": "An object is placed beyond the centre of curvature (C) of a concave mirror. The image formed will now be _____",
+    "o_en": [
+     "real, inverted, and of the same size",
+     "real, inverted, and diminished",
+     "real, inverted, and magnified",
+     "virtual, erect, and magnified"
+    ],
+    "e_en": "For an object beyond C, a concave mirror forms the image between F and C, which is real, inverted and diminished.",
+    "tr": "en"
+   },
+   {
     "id": "pyq-6156392e7328",
     "d": 2,
     "q_hi": "कबीर, जसबीर, उर्मिला, ऋचा, प्रेम, दीप और सोनिका एक गोल मेज के परितः केंद्र की ओर अभिमुख होकर बैठे हैं। सोनिका, प्रेम के दाएं तीसरे स्थान पर बैठी है। कबीर, दीप के दाएं ठीक पड़ोस में बैठा है। जसबीर, सोनिका के बाएं दूसरे स्थान पर बैठा है। उर्मिला, जसबीर के दाएं तीसरे स्थान पर बैठी है। उर्मिला के बाएं दूसरे स्थान पर कौन बैठा है?",
@@ -32368,6 +33424,50 @@
     ],
     "e_hi": "स्थान 0-6 घड़ी की दिशा में लें (बायाँ = घड़ी की दिशा): P=0, D=4 (P के दाएँ से दो के बाद), S=2, Q=3, C=6, R, C का पड़ोसी नहीं हो सकता इसलिए R=1 और E=5। E के दाएँ (घड़ी की विपरीत दिशा) से S से पहले D और Q आते हैं, यानी E और S के बीच दो लोग हैं।",
     "tr": "hi"
+   },
+   {
+    "id": "pyq-61d6b60f7c83",
+    "d": 2,
+    "q_hi": "गैसों को द्रवीभूत करने की स्थितियाँ _____ होंगी।",
+    "o_hi": [
+     "घटता दाब और घटता तापमान",
+     "बढ़ता दाब और घटता तापमान",
+     "बढ़ता दाब और बढ़ता तापमान",
+     "घटता दाब और बढ़ता तापमान"
+    ],
+    "a": 1,
+    "e_hi": "दाब बढ़ाने और ताप घटाने पर गैसें द्रवित हो जाती हैं, क्योंकि कण पास आ जाते हैं।",
+    "q_en": "The conditions for liquefaction of gases will be _____",
+    "o_en": [
+     "Decreasing pressure and decreasing temperature",
+     "Increasing pressure and decreasing temperature",
+     "Increasing pressure and increasing temperature",
+     "Decreasing pressure and increasing temperature"
+    ],
+    "e_en": "Gases liquefy when pressure is increased and temperature is decreased, bringing the particles close together.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-632c42e0eaca",
+    "d": 2,
+    "q_hi": "लेंसों के लिए चिह्न परंपरा के अनुसार, आपतित प्रकाश की दिशा में मापी गई सभी दूरियाँ _____ ली जाती हैं।",
+    "o_hi": [
+     "लेंस के प्रकार पर निर्भर करता है",
+     "शून्य",
+     "धनात्‍मक",
+     "ऋणात्मक"
+    ],
+    "a": 2,
+    "e_hi": "चिह्न परिपाटी में आपतित प्रकाश की दिशा में मापी गई दूरियाँ धनात्मक और उसके विपरीत दिशा में मापी गई दूरियाँ ऋणात्मक मानी जाती हैं।",
+    "q_en": "According to the sign convention for lenses, all distances measured in the direction of the incident light are taken as _____",
+    "o_en": [
+     "dependent on the type of lens",
+     "zero",
+     "positive",
+     "negative"
+    ],
+    "e_en": "In the sign convention, distances measured in the direction of the incident light are taken as positive, and those measured against it are negative.",
+    "tr": "en"
    },
    {
     "id": "pyq-66b923b8a408",
@@ -32449,6 +33549,27 @@
     "tr": "hi"
    },
    {
+    "id": "pyq-697e3e60e201",
+    "d": 2,
+    "q_hi": "प्रेक्षणों 42, 97, 57, 62, 52, 13, 44, 23 और 69 का समांतर माध्य _____ है।",
+    "o_hi": [
+     "51",
+     "44",
+     "48",
+     "45"
+    ],
+    "q_en": "The arithmetic mean of the observations 42, 97, 57, 62, 52, 13, 44, 23 and 69 is:",
+    "o_en": [
+     "51",
+     "44",
+     "48",
+     "45"
+    ],
+    "a": 0,
+    "e_en": "Sum = 42 + 97 + 57 + 62 + 52 + 13 + 44 + 23 + 69 = 459. Mean = 459 ÷ 9 = 51. So the answer is 51.",
+    "e_hi": "योग = 42 + 97 + 57 + 62 + 52 + 13 + 44 + 23 + 69 = 459। माध्य = 459 ÷ 9 = 51। अतः उत्तर 51 है।"
+   },
+   {
     "id": "pyq-6a795b47a9c4",
     "d": 3,
     "q_en": "6 7 4 8 8 4 8 3 2 5 8 6 7 8 3 8 If the 1st term of the above sequence is interchanged with the 2ⁿd term, the 3rd with the 4th and so on. Then how many 8s is there that are divisible by the number on their left as well as their right?",
@@ -32482,6 +33603,28 @@
     ],
     "e_hi": "F को स्थान 1 पर रखें और बाईं ओर (घड़ी की दिशा में) गिनें: C, F के बाएँ दूसरा है, इसलिए C = 3। A, F के पास है और G, A और E के बीच है, इसलिए A = 7, G = 6, E = 5 (A = 2 होने पर G, C की सीट पर आता)। B, E के ठीक दाएँ है, इसलिए B = 4 और D = 2। F के दाएँ से (विपरीत दिशा में) A, G, E और फिर B आता है। इसलिए दोनों के बीच तीन लोग हैं।",
     "tr": "hi"
+   },
+   {
+    "id": "pyq-6d0de6670e3e",
+    "d": 2,
+    "q_hi": "सभी द्विविस्थापन अभिक्रियाओं में एक उभयनिष्‍ठ विशेषता यह है कि _____।",
+    "o_hi": [
+     "अभिक्रिया आरंभ करने के लिए ऊष्मा की आवश्यकता होती है",
+     "दो धातु लवणों के बीच धातु आयनों का आदान-प्रदान होता है",
+     "अभिक्रिया मिश्रण हमेशा रंगहीन होता है",
+     "केवल एक उत्पाद बनता है"
+    ],
+    "a": 1,
+    "e_hi": "द्विविस्थापन अभिक्रिया में दो यौगिक आयनों का आदान-प्रदान करते हैं, जैसे Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl। इनमें दो उत्पाद बनते हैं और गर्म करना आवश्यक नहीं होता।",
+    "q_en": "A common characteristic of all double displacement reactions is that _____",
+    "o_en": [
+     "the reaction requires heat to initiate",
+     "there is an exchange of metal ions between two metal salts",
+     "the reaction mixture is always colourless",
+     "only one product is formed"
+    ],
+    "e_en": "In a double displacement reaction two compounds exchange ions, e.g. Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl. Such reactions give two products and need not be heated.",
+    "tr": "en"
    },
    {
     "id": "pyq-6ed86656464f",
@@ -32629,6 +33772,41 @@
     "tr": "en"
    },
    {
+    "id": "pyq-7452c9d6393a",
+    "d": 1,
+    "q_hi": "ब्लीचिंग पाउडर रासायनिक रूप से _____ द्वारा बनता है।",
+    "o_hi": [
+     "NaOH की HCl अम्ल के साथ अभिक्रिया",
+     "Ca(OH)₂ की Cl₂ गैस के साथ अभिक्रिया",
+     "CaCO₃ की CO₂ गैस के साथ अभिक्रिया",
+     "CaCl₂ की O₂ गैस के साथ अभिक्रिया"
+    ],
+    "a": 1,
+    "e_hi": "विरंजक चूर्ण (CaOCl₂) शुष्क बुझे चूने पर क्लोरीन गैस प्रवाहित करके बनाया जाता है: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O।",
+    "q_en": "Bleaching powder is chemically formed by _____",
+    "o_en": [
+     "the reaction of NaOH with HCl acid",
+     "the reaction of Ca(OH)₂ with Cl₂ gas",
+     "the reaction of CaCO₃ with CO₂ gas",
+     "the reaction of CaCl₂ with O₂ gas"
+    ],
+    "e_en": "Bleaching powder (CaOCl₂) is made by passing chlorine gas over dry slaked lime: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-746818fd3ea0",
+    "d": 2,
+    "q_en": "The minimum value of LCM of given numbers is _____ the product of all the given numbers.",
+    "o_en": [
+     "Always greater than",
+     "always less than",
+     "always equal to",
+     "None of the above"
+    ],
+    "a": 3,
+    "e_en": "As per the official answer key, the correct answer is None of the above."
+   },
+   {
     "id": "pyq-753d831357e8",
     "d": 2,
     "q_en": "A, B, C, D, E and F are sitting around a circular table, facing the centre. D sits third to the right of F. B sits second to the left of D. E sits second to the right of A. C sits to the immediate right of E. How many people sit between D and C, when counted from the left of C?",
@@ -32649,6 +33827,50 @@
     ],
     "e_hi": "स्थान घड़ी की दिशा में 0 से 5 लें। F = 0। D, F के दाएँ से तीसरा है: D = 3। B, D के बाएँ से दूसरा है: B = 5। E, A के दाएँ से दूसरा है और C, E के ठीक दाएँ है, जिससे A = 4, E = 2, C = 1 बनता है। C के बाएँ से गिनने पर (घड़ी की दिशा में): C(1), E(2), D(3)। C और D के बीच केवल E है, अतः 1 व्यक्ति।",
     "tr": "hi"
+   },
+   {
+    "id": "pyq-764c73d952c5",
+    "d": 3,
+    "q_hi": "रमन की आय ₹12,000 है। वह अपनी आय का 27% बचाता है। यदि उसकी आय में 20% और व्यय में 15% की वृद्धि होती है, तो उसकी बचत में _____ होगी।",
+    "o_hi": [
+     "₹1,086 की वृद्धि",
+     "₹1,088 की वृद्धि",
+     "₹1,085 की कमी",
+     "₹1,089 की कमी"
+    ],
+    "a": 0,
+    "e_hi": "बचत = 12000 का 27% = 3240, व्यय = 8760। नई आय = 14400, नया व्यय = 8760 × 1.15 = 10074। नई बचत = 14400 − 10074 = 4326। परिवर्तन = 4326 − 3240 = ₹1,086 की वृद्धि। अतः उत्तर ₹1,086 की वृद्धि है।",
+    "q_en": "Raman's income is ₹12,000. He saves 27% of his income. If his income increases by 20% and his expenditure increases by 15%, then his savings will _____.",
+    "o_en": [
+     "increase by ₹1,086",
+     "increase by ₹1,088",
+     "decrease by ₹1,085",
+     "decrease by ₹1,089"
+    ],
+    "e_en": "Savings = 27% of 12000 = 3240, expenditure = 8760. New income = 14400, new expenditure = 8760 × 1.15 = 10074. New savings = 14400 − 10074 = 4326. Change = 4326 − 3240 = ₹1,086 increase. So the answer is increase by ₹1,086.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-77aad694d4dd",
+    "d": 3,
+    "q_hi": "केंद्र सरकार ने श्रम कानूनों में बड़े पैमाने पर बदलाव करते हुए 29 मौजूदा नियमों को चार नई संहिताओं (codes) में समेकित किया है, जो _____ से प्रभावी होंगी?",
+    "o_hi": [
+     "1 जनवरी 2026",
+     "1 दिसंबर 2025",
+     "15 फरवरी 2026",
+     "21 नवंबर 2025"
+    ],
+    "a": 3,
+    "e_hi": "29 केंद्रीय श्रम कानूनों की जगह लेने वाली चार श्रम संहिताएँ 21 नवंबर 2025 से लागू हुईं।",
+    "q_en": "The Central Government has made sweeping changes in labour laws by consolidating 29 existing laws into four new codes, which will come into effect from _____?",
+    "o_en": [
+     "1 January 2026",
+     "1 December 2025",
+     "15 February 2026",
+     "21 November 2025"
+    ],
+    "e_en": "The four Labour Codes, replacing 29 central labour laws, came into force on 21 November 2025.",
+    "tr": "en"
    },
    {
     "id": "pyq-7929be1fe9fb",
@@ -32721,6 +33943,28 @@
     "e_en": "Positions 1 to 7 from left (lightest) to right. P is 4th. R is 2nd from the right (6th) and V is 2nd from the left (2nd). U is just after R (7th). T is between R and P (5th). S is 3rd from the left (3rd). Q takes the remaining 1st place, so Q has the minimum weight. The answer is Q."
    },
    {
+    "id": "pyq-7caa18b6ad43",
+    "d": 2,
+    "q_en": "Brass is an example of:",
+    "o_en": [
+     "a compound",
+     "a homogeneous mixture",
+     "a heterogeneous mixture",
+     "an element"
+    ],
+    "a": 1,
+    "e_en": "Brass is an alloy of copper and zinc with a uniform composition throughout, so it is a homogeneous mixture.",
+    "q_hi": "पीतल _____ का उदाहरण है।",
+    "o_hi": [
+     "एक यौगिक",
+     "एक समांगी मिश्रण",
+     "एक विषमांगी मिश्रण",
+     "एक तत्व"
+    ],
+    "e_hi": "पीतल ताँबे और जस्ते की मिश्रधातु है जिसका संघटन पूरे में एक समान होता है, इसलिए यह समांगी मिश्रण है।",
+    "tr": "hi"
+   },
+   {
     "id": "pyq-7d46ec348a36",
     "d": 3,
     "q_hi": "D, E, F, G, H, I और P एक गोल मेज के परितः उसके केंद्र की ओर अभिमुख होकर बैठे हैं। D के दाएं से गिनने पर D और P के बीच केवल चार व्यक्ति बैठे हैं। D, H के बाएं तीसरे स्थान पर बैठा है। G, E के बाएं तीसरे स्थान पर बैठा है। P और H दोनों का निकटतम पड़ोसी I है। F के दाएं से गिनने पर F और I के बीच कितने व्यक्ति बैठे हैं?",
@@ -32754,6 +33998,27 @@
     ],
     "a": 1,
     "e_en": "Facing the centre, left is clockwise. Put O at seat 0. M is second to O's right, so M = 3. N is third to O's right, so N = 2. P is second to N's left, so P = 4. R takes seat 1. Counting from O's left (clockwise): R (seat 1), then N (seat 2). The person between O and N is R. The answer is B (Only R)."
+   },
+   {
+    "id": "pyq-7ee5385a4c07",
+    "d": 1,
+    "q_hi": "एथेनॉल सोडियम के साथ अभिक्रिया करता है जिसके परिणामस्वरूप सोडियम एथॉक्साइड बनता है और _____ निर्मित होती है।",
+    "o_hi": [
+     "नाइट्रोजन गैस (nitrogen gas)",
+     "ब्रोमीन गैस (bromine gas)",
+     "हाइड्रोजन गैस (hydrogen gas)",
+     "क्लोरीन गैस (chlorine gas)"
+    ],
+    "q_en": "Ethanol reacts with sodium leading to the formation of sodium ethoxide with the evolution of:",
+    "o_en": [
+     "nitrogen gas",
+     "bromine gas",
+     "hydrogen gas",
+     "chlorine gas"
+    ],
+    "a": 2,
+    "e_en": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂. Ethanol reacts with sodium to give sodium ethoxide and hydrogen gas.",
+    "e_hi": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂। एथेनॉल सोडियम से अभिक्रिया करके सोडियम एथॉक्साइड और हाइड्रोजन गैस बनाता है।"
    },
    {
     "id": "pyq-7f8e7cd003b0",
@@ -32800,6 +34065,50 @@
     "tr": "en"
    },
    {
+    "id": "pyq-8076c82c97fd",
+    "d": 3,
+    "q_hi": "रमन की आय ₹83,000 है। वह अपनी आय का 16% बचाता है। यदि उसकी आय में 22% और व्यय में 25% की वृद्धि होती है, तो उसकी बचत में _____ होगी।",
+    "o_hi": [
+     "₹ 827 की वृद्धि",
+     "₹833 की कमी",
+     "₹830 की वृद्धि",
+     "₹828 की कमी"
+    ],
+    "a": 2,
+    "e_hi": "बचत = 83,000 का 16% = 13,280, अतः व्यय = 69,720। नई आय = 83,000 × 1.22 = 1,01,260; नया व्यय = 69,720 × 1.25 = 87,150। नई बचत = 14,110। परिवर्तन = 14,110 − 13,280 = 830 की वृद्धि। अतः उत्तर ₹830 की वृद्धि है।",
+    "q_en": "Raman's income is ₹83,000. He saves 16% of his income. If his income increases by 22% and expenditure increases by 25%, then his savings will _____.",
+    "o_en": [
+     "increase by ₹827",
+     "decrease by ₹833",
+     "increase by ₹830",
+     "decrease by ₹828"
+    ],
+    "e_en": "Savings = 16% of 83,000 = 13,280, so expenditure = 69,720. New income = 83,000 × 1.22 = 1,01,260; new expenditure = 69,720 × 1.25 = 87,150. New savings = 14,110. Change = 14,110 − 13,280 = 830 increase. So the answer is an increase by ₹830.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-80ef81e6875a",
+    "d": 1,
+    "q_hi": "विद्युत अपघटनी शोधन में शुद्ध धातु का उपयोग _____ के रूप में किया जाता है।",
+    "o_hi": [
+     "एक इलेक्ट्रोलाइट",
+     "सल्फर",
+     "एक एनोड",
+     "एक कैथोड"
+    ],
+    "a": 3,
+    "e_hi": "विद्युत अपघटनी शोधन में अशुद्ध धातु एनोड तथा शुद्ध धातु कैथोड होती है, जिस पर विद्युत अपघट्य से शुद्ध धातु जमा होती है।",
+    "q_en": "In electrolytic refining, the pure metal is used as _____.",
+    "o_en": [
+     "an electrolyte",
+     "sulphur",
+     "an anode",
+     "a cathode"
+    ],
+    "e_en": "In electrolytic refining the impure metal is the anode and the pure metal is the cathode, on which pure metal is deposited from the electrolyte.",
+    "tr": "en"
+   },
+   {
     "id": "pyq-810e7018bf9d",
     "d": 3,
     "q_hi": "छह व्यक्ति , A, B, C, D, E और F, एक पंक्ति में उत्तर दिशा की ओर अभिमुख होकर बैठे हैं। A, E के ठीक दाईं ओर पड़ोस में बैठा है। B, E के बाईं ओर चौथे स्थान पर बैठा है। B और F के बीच केवल एक व्यक्ति बैठा है। C, F के ठीक बाईं ओर पड़ोस में बैठा है। D, A के बाईं ओर दूसरे स्थान पर बैठा है। निम्नलिखित चार में से तीन दी गई व्यवस्था के आधार पर एक निश्चित रूप से समान हैं और इस प्रकार एक समूह बनाते हैं। कौन-सा उस समूह से संबंधित नहीं है?",
@@ -32819,6 +34128,28 @@
     "a": 0,
     "e_en": "The row (left to right) is B, C, F, D, E, A. In DE, FD and CF the second person sits immediately right of the first. In BA, B and A sit at the two ends. So BA is the odd one.",
     "e_hi": "पंक्ति (बाएँ से दाएँ) B, C, F, D, E, A है। DE, FD और CF में दूसरा व्यक्ति पहले के ठीक दाएँ बैठा है। BA में B और A दोनों सिरों पर हैं। अतः BA भिन्न है।"
+   },
+   {
+    "id": "pyq-81703352afea",
+    "d": 1,
+    "q_hi": "अवतल दर्पण वास्तविक और उल्टा प्रतिबिंब बना सकता है जब वस्तु को _____ पर रखा जाता है।",
+    "o_hi": [
+     "फोकस पर",
+     "फोकस और ध्रुव के बीच",
+     "वक्रता केंद्र से परे",
+     "दर्पण के बहुत निकट"
+    ],
+    "a": 2,
+    "e_hi": "अवतल दर्पण वक्रता केंद्र से दूर रखी वस्तु का वास्तविक और उलटा प्रतिबिंब बनाता है (प्रतिबिंब फोकस और वक्रता केंद्र के बीच बनता है)। फोकस पर प्रतिबिंब अनंत पर बनता है और फोकस के भीतर आभासी बनता है।",
+    "q_en": "A concave mirror can form a real and inverted image when the object is placed _____.",
+    "o_en": [
+     "at the focus",
+     "between the focus and the pole",
+     "beyond the centre of curvature",
+     "very close to the mirror"
+    ],
+    "e_en": "A concave mirror forms a real, inverted image when the object is beyond the centre of curvature (the image lies between the focus and the centre of curvature). At the focus the image is at infinity; closer than the focus it is virtual.",
+    "tr": "en"
    },
    {
     "id": "pyq-81ff6a37bab6",
@@ -32941,6 +34272,28 @@
      "T"
     ],
     "e_hi": "T से दक्षिणावर्त क्रम: T, S (S, T के बाएं), M, A (S और A के बीच केवल M), E, R (R, T के दाएं)। E के बाएं (दक्षिणावर्त) दो स्थान R और फिर T हैं, अतः E के बाएं दूसरे स्थान पर T बैठा है।",
+    "tr": "hi"
+   },
+   {
+    "id": "pyq-84d46ed7e8a4",
+    "d": 1,
+    "q_en": "Electric current is expressed as:",
+    "o_en": [
+     "energy consumed per unit time",
+     "amount of charge per unit length",
+     "amount of charge per unit area",
+     "rate of flow of electric charge"
+    ],
+    "a": 3,
+    "e_en": "Electric current is the rate of flow of electric charge: I = Q ÷ t, measured in amperes.",
+    "q_hi": "विद्युत धारा को _____ के रूप में व्यक्त किया जाता है:",
+    "o_hi": [
+     "प्रति इकाई समय में खपत ऊर्जा",
+     "प्रति इकाई लंबाई आवेश की मात्रा",
+     "प्रति इकाई क्षेत्रफल आवेश की मात्रा",
+     "विद्युत आवेश के प्रवाह की दर"
+    ],
+    "e_hi": "विद्युत धारा विद्युत आवेश के प्रवाह की दर है: I = Q ÷ t, जिसे ऐम्पियर में मापा जाता है।",
     "tr": "hi"
    },
    {
@@ -33088,6 +34441,48 @@
     "tr": "hi"
    },
    {
+    "id": "pyq-8bed149b33c1",
+    "d": 2,
+    "q_hi": "आयत ABCD के अंदर कोई बिंदु P है। यदि PA = 46 cm, PB = 16 cm और PC = 88 cm है, तो PD की लंबाई (cm में) _____ है।",
+    "o_hi": [
+     "100",
+     "94",
+     "96",
+     "98"
+    ],
+    "q_en": "P is any point inside the rectangle ABCD. If PA = 46 cm, PB = 16 cm and PC = 88 cm, then the length of PD (in cm) is equal to:",
+    "o_en": [
+     "100",
+     "94",
+     "96",
+     "98"
+    ],
+    "a": 3,
+    "e_en": "For any point P inside rectangle ABCD, PA² + PC² = PB² + PD². 46² + 88² = 2116 + 7744 = 9860. PD² = 9860 − 16² = 9860 − 256 = 9604, so PD = 98. So the answer is 98.",
+    "e_hi": "आयत ABCD के भीतर किसी बिंदु P के लिए PA² + PC² = PB² + PD²। 46² + 88² = 2116 + 7744 = 9860। PD² = 9860 − 16² = 9860 − 256 = 9604, अतः PD = 98। अतः उत्तर 98 है।"
+   },
+   {
+    "id": "pyq-8cfd9ee48dd4",
+    "d": 1,
+    "q_hi": "प्रेक्षणों 27, 36, 12, 24, 48, 59, 60, 80 और 14 का समांतर माध्य _____ है।",
+    "o_hi": [
+     "31",
+     "38",
+     "40",
+     "36"
+    ],
+    "q_en": "The arithmetic mean of the observations 27, 36, 12, 24, 48, 59, 60, 80 and 14 is:",
+    "o_en": [
+     "31",
+     "38",
+     "40",
+     "36"
+    ],
+    "a": 2,
+    "e_en": "Sum = 27 + 36 + 12 + 24 + 48 + 59 + 60 + 80 + 14 = 360. Mean = 360 ÷ 9 = 40. So the answer is 40.",
+    "e_hi": "योग = 27 + 36 + 12 + 24 + 48 + 59 + 60 + 80 + 14 = 360। माध्य = 360 ÷ 9 = 40। अतः उत्तर 40 है।"
+   },
+   {
     "id": "pyq-8d5062ddfe56",
     "d": 3,
     "q_hi": "यह प्रश्न नीचे दी गई तीन अंकों वाली पाँच संख्याओं पर आधारित है। (बाएं) 210 878 407 692 140 (दाएं) (उदाहरण: 697 – पहला अंक = 6, दूसरा अंक = 9 और तीसरा अंक = 7) (नोट: सभी संक्रियाएँ बाएं से दाएं की जानी हैं) यदि सबसे बड़ी संख्या के तीसरे अंक को सबसे छोटी संख्या के पहले अंक से घटाया जाए, तो परिणाम क्या होगा?",
@@ -33129,6 +34524,28 @@
      "C"
     ],
     "e_en": "F is 3rd from the right, so F is position 4 (left to right). E is 2nd to the left of F, so E is position 2. Only B is between F and D, so B is 5 and D is 6. A is left of E, so A is 1, and C is 3. Second to the right of A (position 3) is C. So the answer is C.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-8ec6eeba9da3",
+    "d": 2,
+    "q_hi": "A, B और C का औसत वजन 45 kg है। यदि A और B का औसत वजन 40 kg है तथा B और C का औसत वजन 42 kg है, तो B का वजन (kg में) _____ है।",
+    "o_hi": [
+     "19",
+     "29",
+     "39",
+     "44"
+    ],
+    "a": 1,
+    "e_hi": "A + B + C = 3 × 45 = 135; A + B = 80; B + C = 84। अंतिम दोनों जोड़ने पर A + 2B + C = 164। कुल योग घटाने पर B = 164 − 135 = 29। अतः उत्तर 29 kg है।",
+    "q_en": "The average weight of A, B and C is 45 kg. If the average weight of A and B is 40 kg and that of B and C is 42 kg, then the weight of B (in kg) is _____",
+    "o_en": [
+     "19",
+     "29",
+     "39",
+     "44"
+    ],
+    "e_en": "A + B + C = 3 × 45 = 135; A + B = 80; B + C = 84. Adding the last two: A + 2B + C = 164. Subtract the total: B = 164 − 135 = 29. So the answer is 29 kg.",
     "tr": "en"
    },
    {
@@ -33198,6 +34615,28 @@
     "tr": "en"
    },
    {
+    "id": "pyq-96422a7cf755",
+    "d": 2,
+    "q_hi": "अनंत पर स्थित किसी वस्तु का अवतल लेंस द्वारा बनाया गया प्रतिबिम्ब _____ होता है।",
+    "o_hi": [
+     "आभासी, सीधा और बिंदु-आकार का",
+     "वास्तविक, सीधा और आवर्धित",
+     "आभासी, उल्टा और छोटा",
+     "वास्तविक, उल्टा और बड़ा"
+    ],
+    "a": 0,
+    "e_hi": "अवतल लेंस सदैव आभासी और सीधा प्रतिबिंब बनाता है। अनंत पर स्थित वस्तु का प्रतिबिंब फोकस पर बनता है और अत्यंत छोटा, अर्थात बिंदु-आकार का होता है।",
+    "q_en": "The image of an object located at infinity formed by a concave lens is _____.",
+    "o_en": [
+     "virtual, erect and point-sized",
+     "real, erect and magnified",
+     "virtual, inverted and diminished",
+     "real, inverted and enlarged"
+    ],
+    "e_en": "A concave lens always forms a virtual, erect image. For an object at infinity the image forms at the focus and is highly diminished, i.e. point-sized.",
+    "tr": "en"
+   },
+   {
     "id": "pyq-974871279497",
     "d": 3,
     "q_en": "Eight executives A, B, C, D, E, F, G and H of a company XYZ are sitting around a circular table facing towards the center (not necessarily in the same order). A is not the neighbour of B. Only one executive sits between F and G. Only two executives sit between E and H. D is third to the right of B and is the immediate neighbour of H. A sits second to the right of C. F is the neighbour of A. What is the position of F with respect to H?",
@@ -33259,6 +34698,27 @@
     "e_en": "Place the girls clockwise (left = clockwise) with Keerthi at 0. Pragathi is on Keerthi's immediate left, so Pragathi = 1. Kavya is next to Pragathi and not Keerthi, so Kavya = 2 and Vaishali = 3. Meghana is next to Keerthi, so Meghana = 5 and Vasantha = 4. The girl on Vaishali's immediate left (next clockwise) is seat 4, Vasantha. The answer is B (Vasantha)."
    },
    {
+    "id": "pyq-9d2d80ce03c8",
+    "d": 1,
+    "q_hi": "2 kg द्रव्यमान के एक पिंड पर 10 N का बल कार्य करता है। उत्पन्न त्वरण _____ है।",
+    "o_hi": [
+     "20 m/s²",
+     "10 m/s²",
+     "2 m/s²",
+     "5 m/s²"
+    ],
+    "q_en": "A force of 10 N acts on a body of mass 2 kg. The acceleration produced is:",
+    "o_en": [
+     "20 m/s²",
+     "10 m/s²",
+     "2 m/s²",
+     "5 m/s²"
+    ],
+    "a": 3,
+    "e_en": "a = F ÷ m = 10 ÷ 2 = 5 m/s².",
+    "e_hi": "a = F ÷ m = 10 ÷ 2 = 5 m/s²।"
+   },
+   {
     "id": "pyq-9de6d7b66e2b",
     "d": 3,
     "q_hi": "O, P, Q, R, W, X और Y एक सीधी पंक्ति में उत्तर दिशा की ओर अभिमुख होकर बैठे हैं। P के बाएं कोई नहीं बैठा है। P और Q के बीच केवल चार व्यक्ति बैठे हैं। Y के दाएं केवल तीन व्यक्ति बैठे हैं। X, R के ठीक बाएं पड़ोस में बैठा है। W, Y का निकटतम पड़ोसी नहीं है। W के बाएं तीसरे स्थान पर कौन बैठा है?",
@@ -33281,6 +34741,19 @@
     "tr": "en"
    },
    {
+    "id": "pyq-a09339ecd47b",
+    "d": 1,
+    "q_en": "√(?/3136) = 1/2. Find the value of the question mark.",
+    "o_en": [
+     "56",
+     "784",
+     "1568",
+     "28"
+    ],
+    "a": 1,
+    "e_en": "Since √3136 = 56, the equation is √? / 56 = 1/2, so √? = 28 and ? = 784. The answer is B (784)."
+   },
+   {
     "id": "pyq-a0d8e4a4a60c",
     "d": 2,
     "q_en": "Six persons (L, M, N, O, P and Q) are sitting around a circular table facing the centre. Q is sitting second to the right of N. P is sitting second to the left of M. Q is an immediate neighbour of L and P. L is sitting second to the right of M. Who is sitting third to the left of O?",
@@ -33292,6 +34765,49 @@
     ],
     "a": 0,
     "e_en": "Going clockwise (left) with M at 0: L is second to M's right, at 4, and P is second to M's left, at 2. Q is a neighbour of L and P, so Q is at 3. N is at 5 (Q is second to N's right) and O is at 1. Third to the left of O is seat 4, which is L."
+   },
+   {
+    "id": "pyq-a1903b7b394f",
+    "d": 2,
+    "q_hi": "यदि किसी संख्या का 20%, 102 में जोड़ा जाए, तो परिणाम वही संख्या होगी। उसी संख्या का 60%, _____ है।",
+    "o_hi": [
+     "106.5.",
+     "96.5",
+     "86.5",
+     "76.5"
+    ],
+    "q_en": "If 20% of a number is added to 102, then the result is the same number. 60% of the same number is:",
+    "o_en": [
+     "106.5",
+     "96.5",
+     "86.5",
+     "76.5"
+    ],
+    "a": 3,
+    "e_en": "Let the number be x. x = 0.2x + 102, so 0.8x = 102 and x = 127.5. 60% of 127.5 = 76.5. So the answer is 76.5.",
+    "e_hi": "माना संख्या x है। x = 0.2x + 102, अतः 0.8x = 102 और x = 127.5। 127.5 का 60% = 76.5। अतः उत्तर 76.5 है।"
+   },
+   {
+    "id": "pyq-a1f5772332dc",
+    "d": 1,
+    "q_hi": "लेंस सूत्र _____ के रूप में दिया गया है।",
+    "o_hi": [
+     "f = v + u",
+     "1/f = 1/v – 1/u",
+     "f = uv",
+     "1/f = u/v"
+    ],
+    "a": 1,
+    "e_hi": "लेंस सूत्र फोकस दूरी f, प्रतिबिंब दूरी v और वस्तु दूरी u को जोड़ता है: 1/f = 1/v − 1/u (दर्पण सूत्र में इसके स्थान पर धन चिह्न होता है)।",
+    "q_en": "The lens formula is given as _____.",
+    "o_en": [
+     "f = v + u",
+     "1/f = 1/v – 1/u",
+     "f = uv",
+     "1/f = u/v"
+    ],
+    "e_en": "The lens formula relates focal length f, image distance v and object distance u: 1/f = 1/v − 1/u (the mirror formula has a plus sign instead).",
+    "tr": "en"
    },
    {
     "id": "pyq-a2fb509dceef",
@@ -33335,6 +34851,40 @@
     ],
     "e_hi": "V से बाईं ओर (दक्षिणावर्त): V, _, _, J, U, _, H (U, V के बाएँ चौथा; J बाएँ तीसरा; H, J के दाएँ चौथा)। K, H या V का पड़ोसी नहीं, अतः K, V के बाएँ दूसरा है। I, K का पड़ोसी नहीं, अतः I, U और H के बीच और W, V के बगल में है। W के दाएँ तीसरा I है।",
     "tr": "hi"
+   },
+   {
+    "id": "pyq-a3fdaf3d37bd",
+    "d": 2,
+    "q_en": "The value of ((0.27)²-(0.13)²)/(0.27 + 0.13) is:",
+    "o_en": [
+     "0.40",
+     "0.03",
+     "0.14",
+     "1.40"
+    ],
+    "a": 2,
+    "e_en": "(a² − b²)/(a + b) = a − b = 0.27 − 0.13 = 0.14. The answer is C (0.14)."
+   },
+   {
+    "id": "pyq-a48ce6094903",
+    "d": 1,
+    "q_hi": "CaO और H2O के बीच अभिक्रिया अत्यधिक ऊष्माक्षेपी होती है और Ca(OH)2 बनाती है। इसका एक उदाहरण _____ है।",
+    "o_hi": [
+     "पुनर्व्यवस्था अभिक्रिया (Rearrangement reaction)",
+     "दोहरा विस्थापन अभिक्रिया (Double displacement reaction)",
+     "संयोजन अभिक्रिया (Combination reaction)",
+     "विस्थापन अभिक्रिया (Displacement reaction)"
+    ],
+    "q_en": "The reaction between CaO and H2O is highly exothermic and produces Ca(OH)2. This is an example of:",
+    "o_en": [
+     "Rearrangement reaction",
+     "Double displacement reaction",
+     "Combination reaction",
+     "Displacement reaction"
+    ],
+    "a": 2,
+    "e_en": "CaO + H2O → Ca(OH)2: two reactants combine to form a single product, so it is a combination reaction (and it releases heat).",
+    "e_hi": "CaO + H2O → Ca(OH)2: दो अभिकारक मिलकर एक उत्पाद बनाते हैं, अतः यह संयोजन अभिक्रिया है (और इसमें ऊष्मा निकलती है)।"
    },
    {
     "id": "pyq-a49c0e8e3908",
@@ -33418,6 +34968,49 @@
     ],
     "e_en": "Take Y = (0, 0). N 11 → (0, 11); E 25 → (25, 11); S 27 → (25, −16); W 11 → (14, −16); N 41 → (14, 25); left (W) 14 → Z = (0, 25). Z is 25 km due north of Y, so he must drive 25 km towards the south.",
     "tr": "en"
+   },
+   {
+    "id": "pyq-a6d83d6dbd6a",
+    "d": 3,
+    "q_hi": "आयत ABCD के अंदर कोई एक बिंदु P है। यदि PA = 85 cm, PB = 65 cm और PC = 5 cm है, तो PD की लंबाई (cm में) _____ है।",
+    "o_hi": [
+     "55",
+     "58",
+     "53",
+     "51"
+    ],
+    "q_en": "P is any point inside the rectangle ABCD. If PA = 85 cm, PB = 65 cm and PC = 5 cm, then the length of PD (in cm) is equal to:",
+    "o_en": [
+     "55",
+     "58",
+     "53",
+     "51"
+    ],
+    "a": 0,
+    "e_en": "For any point inside a rectangle, PA² + PC² = PB² + PD². 85² + 5² = 65² + PD² → 7250 = 4225 + PD² → PD² = 3025 → PD = 55. So the answer is 55.",
+    "e_hi": "आयत के अंदर किसी बिंदु के लिए PA² + PC² = PB² + PD²। 85² + 5² = 65² + PD² → 7250 = 4225 + PD² → PD² = 3025 → PD = 55। अतः उत्तर 55 है।"
+   },
+   {
+    "id": "pyq-a7522bdf0dd2",
+    "d": 1,
+    "q_en": "Galvanisation is a method of protecting steel and iron from rusting by coating them with a thin layer of:",
+    "o_en": [
+     "magnesium",
+     "zinc",
+     "copper",
+     "aluminium"
+    ],
+    "a": 1,
+    "e_en": "Galvanisation coats iron or steel with a thin layer of zinc to protect it from rusting.",
+    "q_hi": "गैल्वनीकरण स्टील और लोहे को जंग लगने से बचाने की एक विधि है, जिसमें उन पर _____ की एक पतली परत चढ़ाई जाती है।",
+    "o_hi": [
+     "मैग्नीशियम",
+     "जस्ता",
+     "तांबा",
+     "एल्युमीनियम"
+    ],
+    "e_hi": "यशदलेपन (गैल्वनीकरण) में लोहे या इस्पात पर जिंक की पतली परत चढ़ाई जाती है ताकि उसमें जंग न लगे।",
+    "tr": "hi"
    },
    {
     "id": "pyq-a8c05db36d00",
@@ -33595,6 +35188,27 @@
     "tr": "en"
    },
    {
+    "id": "pyq-af35b386db26",
+    "d": 2,
+    "q_hi": "आयत ABCD के अंदर कोई बिंदु P है। यदि PA = 79 cm, PB = 61 cm और PC = 17 cm, तो PD की लंबाई (cm में) _____ है?",
+    "o_hi": [
+     "54",
+     "48",
+     "57",
+     "53"
+    ],
+    "q_en": "P is any point inside the rectangle ABCD. If PA = 79 cm, PB = 61 cm and PC = 17 cm, then the length of PD (in cm) is equal to:",
+    "o_en": [
+     "54",
+     "48",
+     "57",
+     "53"
+    ],
+    "a": 3,
+    "e_en": "For any point P inside a rectangle, PA² + PC² = PB² + PD². 79² + 17² = 6241 + 289 = 6530. PD² = 6530 − 61² = 6530 − 3721 = 2809, so PD = 53. So the answer is 53.",
+    "e_hi": "आयत के अंदर किसी बिंदु P के लिए PA² + PC² = PB² + PD²। 79² + 17² = 6241 + 289 = 6530। PD² = 6530 − 61² = 6530 − 3721 = 2809, अतः PD = 53। अतः उत्तर 53 है।"
+   },
+   {
     "id": "pyq-af5e071457b7",
     "d": 3,
     "q_en": "3 R # 2 A $ K 5 % T 7 & N Y + X B / L Q @ 1 If the second half of the above series is reversed then using the new series find the missing term +%2 : /$3 ∷ @y$ :",
@@ -33652,6 +35266,27 @@
     "tr": "en"
    },
    {
+    "id": "pyq-b0b3cc139eca",
+    "d": 3,
+    "q_hi": "आयत ABCD के अंदर कोई भी एक बिंदु P है। यदि PA = 73 cm, PB = 57 cm और PC = 99 cm, तो PD की लंबाई (cm में) _____ है।",
+    "o_hi": [
+     "112",
+     "105",
+     "109",
+     "103"
+    ],
+    "q_en": "P is any point inside the rectangle ABCD. If PA = 73 cm, PB = 57 cm and PC = 99 cm, then the length of PD (in cm) is equal to:",
+    "o_en": [
+     "112",
+     "105",
+     "109",
+     "103"
+    ],
+    "a": 2,
+    "e_en": "For P inside rectangle ABCD, PA² + PC² = PB² + PD². 73² + 99² = 5329 + 9801 = 15130. PD² = 15130 − 57² = 15130 − 3249 = 11881, so PD = 109. So the answer is 109.",
+    "e_hi": "आयत ABCD के अंदर P के लिए PA² + PC² = PB² + PD²। 73² + 99² = 5329 + 9801 = 15130। PD² = 15130 − 57² = 15130 − 3249 = 11881, अतः PD = 109। अतः उत्तर 109 है।"
+   },
+   {
     "id": "pyq-b0f91377c880",
     "d": 3,
     "q_en": "Eight girls - Ponti, Bobby, Anshu, Renu, Mohini, Sujata, Rani and Mohita are sitting around a square table facing the centre of the table (but not necessarily in the same order). Some of them are sitting at the corners while some are sitting exactly in the middle of the sides. Ponti is sitting sixth to the left of Bobby, who is sitting third to the right of Sujata. Mohini is sitting second to the left of Sujata. Rani is sitting right next to Ponti and Bobby. Anshu is sitting immediate left of Sujata, who is sitting immediate left of Renu. Who is sitting immediate right of Rani?",
@@ -33663,6 +35298,40 @@
     ],
     "a": 1,
     "e_en": "Place Sujata at 0 and go clockwise (left). Anshu is just to her left (1). Renu is just to her right (7). Mohini is second to her left (2). Bobby is third to her right (5). Ponti is sixth to Bobby's left (3). Rani is between Ponti and Bobby (4). The person to the immediate right of Rani is Ponti."
+   },
+   {
+    "id": "pyq-b17d02ad3c56",
+    "d": 1,
+    "q_hi": "4 के प्रथम 9 गुणजों का औसत _____ है।",
+    "o_hi": [
+     "20",
+     "4",
+     "9",
+     "18"
+    ],
+    "q_en": "The average of first 9 multiples of 4 is:",
+    "o_en": [
+     "20",
+     "4",
+     "9",
+     "18"
+    ],
+    "a": 0,
+    "e_en": "Multiples: 4, 8, ..., 36. Average = 4 × (1 + 2 + ... + 9) ÷ 9 = 4 × 45 ÷ 9 = 20. So the answer is 20.",
+    "e_hi": "गुणज: 4, 8, ..., 36। औसत = 4 × (1 + 2 + ... + 9) ÷ 9 = 4 × 45 ÷ 9 = 20। अतः उत्तर 20 है।"
+   },
+   {
+    "id": "pyq-b2d6d4cf019d",
+    "d": 1,
+    "q_en": "Article 15 of the Indian Constitution deals with _____",
+    "o_en": [
+     "Right to equality",
+     "Right to education",
+     "Right against exploitation",
+     "Right to freedom"
+    ],
+    "a": 0,
+    "e_en": "Article 15 prohibits discrimination and falls under the Right to Equality. The answer is A (Right to equality)."
    },
    {
     "id": "pyq-b3e44f1f36d8",
@@ -33685,6 +35354,28 @@
     ],
     "e_hi": "A = (0, 0) मानें। उत्तर 9 → (0, 9); बाएँ (पश्चिम) 13 → (−13, 9); बाएँ (दक्षिण) 19 → (−13, −10); बाएँ (पूर्व) 44 → (31, −10); बाएँ (उत्तर) 10 → (31, 0). A, 31 km पश्चिम में है।",
     "tr": "hi"
+   },
+   {
+    "id": "pyq-b4979b00775b",
+    "d": 2,
+    "q_hi": "यदि कोई वस्तु बिंदु A से बिंदु B (50 m पूर्व) तक जाती है और 10 सेकंड में बिंदु A पर वापस आती है, तो इसका औसत वेग _____ है।",
+    "o_hi": [
+     "5 m/s",
+     "–10 m/s",
+     "10 m/s",
+     "0 m/s"
+    ],
+    "a": 3,
+    "e_hi": "वस्तु प्रारंभिक बिंदु पर लौट आती है, अतः विस्थापन शून्य है। औसत वेग = विस्थापन/समय = 0/10 = 0 m/s।",
+    "q_en": "If an object moves from point A to point B (50 m east) and returns to point A in 10 seconds, its average velocity is _____.",
+    "o_en": [
+     "5 m/s",
+     "–10 m/s",
+     "10 m/s",
+     "0 m/s"
+    ],
+    "e_en": "The object returns to its starting point, so displacement is zero. Average velocity = displacement/time = 0/10 = 0 m/s.",
+    "tr": "en"
    },
    {
     "id": "pyq-b64f847ea262",
@@ -33766,6 +35457,49 @@
     "tr": "en"
    },
    {
+    "id": "pyq-b8f013cf8f9e",
+    "d": 1,
+    "q_hi": "अवतल दर्पण का वक्रता केन्द्र _____।",
+    "o_hi": [
+     "वह गोलाकार सतह का ज्यामितीय केंद्र होता है जिसका दर्पण भाग होता है",
+     "वह बिंदु होता जहाँ प्रकाश की समानांतर किरणें परावर्तन के बाद मिलती हैं",
+     "मुख्य अक्ष पर वह बिंदु होता है जहाँ किसी वस्तु का अनंत पर प्रतिबिम्ब बनता है",
+     "दर्पण के द्वारक का मध्यबिंदु होता है"
+    ],
+    "a": 0,
+    "e_hi": "अवतल दर्पण का वक्रता केंद्र उस खोखले गोले का केंद्र होता है जिसका दर्पण एक भाग है। समानांतर किरणें फोकस पर मिलती हैं।",
+    "q_en": "The centre of curvature of a concave mirror is _____",
+    "o_en": [
+     "the geometric centre of the spherical surface of which the mirror is a part",
+     "the point where parallel rays of light meet after reflection",
+     "the point on the principal axis where the image of an object at infinity is formed",
+     "the midpoint of the aperture of the mirror"
+    ],
+    "e_en": "The centre of curvature of a concave mirror is the centre of the hollow sphere of which the mirror forms a part. The focus is where parallel rays meet.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-ba47cd2335e3",
+    "d": 1,
+    "q_hi": "प्रेक्षणों 58, 13, 74, 38, 98, 36, 43, 39 और 42 का समांतर माध्य _____ है।",
+    "o_hi": [
+     "53",
+     "49",
+     "51",
+     "43"
+    ],
+    "q_en": "The arithmetic mean of the observations 58, 13, 74, 38, 98, 36, 43, 39 and 42 is:",
+    "o_en": [
+     "53",
+     "49",
+     "51",
+     "43"
+    ],
+    "a": 1,
+    "e_en": "Sum = 58 + 13 + 74 + 38 + 98 + 36 + 43 + 39 + 42 = 441. Mean = 441 ÷ 9 = 49. So the answer is 49.",
+    "e_hi": "योग = 58 + 13 + 74 + 38 + 98 + 36 + 43 + 39 + 42 = 441। माध्य = 441 ÷ 9 = 49। अतः उत्तर 49 है।"
+   },
+   {
     "id": "pyq-ba94f722210c",
     "d": 1,
     "q_hi": "पाँच व्यक्ति , A, B, C, D और E, एक पंक्ति में उत्तर दिशा की ओर अभिमुख होकर बैठे हैं। A और D के बीच केवल दो व्यक्ति बैठे हैं। B पंक्ति के बाएं छोर से तीसरे स्थान पर बैठा है। B, A के ठीक दाएं पड़ोस में बैठा है। B, E के ठीक बाएं पड़ोस में बैठा है। E और A के बीच कुल कितने व्यक्ति बैठे हैं?",
@@ -33799,6 +35533,19 @@
     ],
     "a": 0,
     "e_en": "Facing the centre, left is clockwise. Number the seats clockwise with G = 0. F is second to G's right, so F = 6. Three people between G and E counted from G's left gives E = 4. H is third to E's left, so H = 7. Three between H and B from H's left gives B = 3. C is second to B's right, so C = 1. A and D take seats 2 and 5. D is not next to E (4), so D = 2 and A = 5. Counting from D's left (clockwise) to E: seat 3 (B) lies between them, so one person. The answer is A (One)."
+   },
+   {
+    "id": "pyq-bf0c5c955af8",
+    "d": 3,
+    "q_en": "A line segment of 0.5 cm was cut from each corner of a square of side 3 cm, the cut has a vertex. What are the perimeter and the area (respectively) of the octagon so formed?",
+    "o_en": [
+     "10√2 cm and 8 cm²",
+     "8 cm and 8 cm²",
+     "8√2 cm and 8 cm²",
+     "(8 + 2√2) cm and 8.5 cm²"
+    ],
+    "a": 3,
+    "e_en": "Each side of the square is reduced by 2 × 0.5 = 1 cm, leaving 2 cm. The four straight sides total 8 cm. The four cut edges are each 0.5√2 cm, totalling 2√2 cm. So the perimeter is (8 + 2√2) cm. Area = 9 − 4 × (½ × 0.5 × 0.5) = 9 − 0.5 = 8.5 cm². The answer is D ((8 + 2√2) cm and 8.5 cm²)."
    },
    {
     "id": "pyq-bfbb240c995b",
@@ -33867,6 +35614,49 @@
     "tr": "hi"
    },
    {
+    "id": "pyq-c11b380f9d21",
+    "d": 1,
+    "q_hi": "प्रेक्षणों 39, 91, 32, 73, 84, 18, 83, 83 और 28 का समांतर माध्य _____ है।",
+    "o_hi": [
+     "51",
+     "50",
+     "59",
+     "62"
+    ],
+    "q_en": "The arithmetic mean of the observations 39, 91, 32, 73, 84, 18, 83, 83 and 28 is:",
+    "o_en": [
+     "51",
+     "50",
+     "59",
+     "62"
+    ],
+    "a": 2,
+    "e_en": "Sum = 39 + 91 + 32 + 73 + 84 + 18 + 83 + 83 + 28 = 531. Mean = 531 ÷ 9 = 59. So the answer is 59.",
+    "e_hi": "योग = 39 + 91 + 32 + 73 + 84 + 18 + 83 + 83 + 28 = 531. माध्य = 531 ÷ 9 = 59. अतः उत्तर 59 है।"
+   },
+   {
+    "id": "pyq-c3966fed3ab6",
+    "d": 1,
+    "q_hi": "पौधों के लिए बीज प्रसार महत्वपूर्ण है क्योंकि यह _____।",
+    "o_hi": [
+     "बीजों का आकार बढ़ाता है",
+     "अतिसंकुलता और प्रतिस्पर्धा को रोकता है",
+     "निषेचन के बाद बीज का निष्क्रिय होना सुनिश्चित करता है",
+     "परागण को रोकता है"
+    ],
+    "a": 1,
+    "e_hi": "प्रकीर्णन से बीज जनक पौधे से दूर पहुँचते हैं, जिससे भीड़ और प्रकाश, जल व खनिजों के लिए प्रतिस्पर्धा रुकती है तथा पौधे नए क्षेत्रों में फैलते हैं।",
+    "q_en": "Seed dispersal is important for plants because it _____",
+    "o_en": [
+     "increases the size of seeds",
+     "prevents overcrowding and competition",
+     "ensures seed dormancy after fertilisation",
+     "prevents pollination"
+    ],
+    "e_en": "Dispersal carries seeds away from the parent plant, which prevents overcrowding and competition for light, water and minerals, and helps the plant colonise new areas.",
+    "tr": "en"
+   },
+   {
     "id": "pyq-c42de3270d0a",
     "d": 2,
     "q_en": "Five colleagues, Chand, Chandini, Nidhi, Vikram and Ajay, are sitting in a row facing north. Nidhi and Chandini occupy the extreme ends of the row. Vikram is sitting exactly in the centre. No two people with the name starting with the same letter are immediate neighbours of each other. Ajay is sitting to the immediate left of Vikram. Who sits in the right extreme?",
@@ -33878,6 +35668,49 @@
     ],
     "a": 2,
     "e_en": "Number the seats 1–5 from left to right. Nidhi and Chandini take the ends, and Vikram is in the centre (3). Ajay is on Vikram's immediate left (2), so Chand takes seat 4. Chand cannot be next to Chandini (both start with C), so seat 5 is Nidhi and Chandini is at seat 1. The right extreme is Nidhi. The answer is C (Nidhi)."
+   },
+   {
+    "id": "pyq-c47b5eb7a0ae",
+    "d": 3,
+    "q_hi": "नवंबर 2025 में, नरेंद्र मोदी ने भारत के एक क्रांतिकारी स्वदेशी नवाचार को देश की स्वदेशी क्वांटम सुरक्षा चिप के रूप में प्रस्तुत किया, जिसका नाम _____ है।",
+    "o_hi": [
+     "क्वांटम साइबर डिफेंस चिप (QCDC)",
+     "नेक्‍स्‍ट-जेन क्वांटम शील्ड चिप (NQSC)",
+     "इंडियन क्वांटम एन्क्रिप्शन मॉड्यूल (IQEM)",
+     "क्वांटम सिक्‍योरिटी इंटेग्रेटेड प्रोसेसर (QSIP)"
+    ],
+    "a": 3,
+    "e_hi": "सही उत्तर: क्वांटम सिक्‍योरिटी इंटेग्रेटेड प्रोसेसर (QSIP) (आधिकारिक उत्तर कुंजी)।",
+    "q_en": "In November 2025, Narendra Modi presented a revolutionary indigenous innovation of India as the country's indigenous quantum security chip, named _____.",
+    "o_en": [
+     "Quantum Cyber Defence Chip (QCDC)",
+     "Next-Gen Quantum Shield Chip (NQSC)",
+     "Indian Quantum Encryption Module (IQEM)",
+     "Quantum Security Integrated Processor (QSIP)"
+    ],
+    "e_en": "Correct answer: Quantum Security Integrated Processor (QSIP) (official answer key).",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-c51fc647ea05",
+    "d": 1,
+    "q_hi": "एक ध्वनि तरंग की आवृत्ति 250 Hz है। एक पूर्ण कंपन में लगने वाला समय _____ है।",
+    "o_hi": [
+     "4.0 s",
+     "0.25 s",
+     "0.004 s.",
+     "0.40 s"
+    ],
+    "q_en": "A sound wave has a frequency of 250 Hz. The time taken for one complete vibration is:",
+    "o_en": [
+     "4.0 s",
+     "0.25 s",
+     "0.004 s",
+     "0.40 s"
+    ],
+    "a": 2,
+    "e_en": "Time period T = 1/f = 1/250 = 0.004 s.",
+    "e_hi": "आवर्तकाल T = 1/f = 1/250 = 0.004 s।"
    },
    {
     "id": "pyq-c909528cf37e",
@@ -33937,6 +35770,62 @@
     "tr": "hi"
    },
    {
+    "id": "pyq-cd85768de46e",
+    "d": 1,
+    "q_hi": "प्रेक्षणों 29, 48, 65, 32, 72, 63, 64, 18 और 14 का समांतर माध्य _____ है।",
+    "o_hi": [
+     "38",
+     "45",
+     "40",
+     "43"
+    ],
+    "q_en": "The arithmetic mean of the observations 29, 48, 65, 32, 72, 63, 64, 18 and 14 is:",
+    "o_en": [
+     "38",
+     "45",
+     "40",
+     "43"
+    ],
+    "a": 1,
+    "e_en": "Sum = 29 + 48 + 65 + 32 + 72 + 63 + 64 + 18 + 14 = 405. Mean = 405 ÷ 9 = 45. So the answer is 45.",
+    "e_hi": "योग = 29 + 48 + 65 + 32 + 72 + 63 + 64 + 18 + 14 = 405। माध्य = 405 ÷ 9 = 45। अतः उत्तर 45 है।"
+   },
+   {
+    "id": "pyq-ce6db3628890",
+    "d": 3,
+    "q_en": "If 2x = secA and is (2/x) = tanA, then find the value of 2(x² - (1)/(x²)) = _____.",
+    "o_en": [
+     "1",
+     "1/2",
+     "1/4",
+     "1/3"
+    ],
+    "a": 1,
+    "e_en": "As per the official answer key, the correct answer is 1/2."
+   },
+   {
+    "id": "pyq-ce8caef801e0",
+    "d": 1,
+    "q_hi": "पृथ्वी की सतह पर गुरुत्‍वीय कारण त्वरण _____ द्वारा दिया जाता है।",
+    "o_hi": [
+     "g = R2/GM",
+     "g = GM/R",
+     "g = GM",
+     "g = GM/R2"
+    ],
+    "a": 3,
+    "e_hi": "न्यूटन के गुरुत्वाकर्षण नियम से g = GM/R², जहाँ M और R पृथ्वी का द्रव्यमान और त्रिज्या हैं।",
+    "q_en": "The acceleration due to gravity on the surface of the Earth is given by _____",
+    "o_en": [
+     "g = R2/GM",
+     "g = GM/R",
+     "g = GM",
+     "g = GM/R2"
+    ],
+    "e_en": "From Newton's law of gravitation, g = GM/R², where M and R are the mass and radius of the Earth.",
+    "tr": "en"
+   },
+   {
     "id": "pyq-ce9cb881eef4",
     "d": 3,
     "q_en": "Eight friends, Aman, Babu, Chotu, Deepu, Ehsan, Farookh, Guna, and Hari, are sitting around a circular table facing the centre. Deepu is second to the left of Farookh. Deepu is third to the right of Hari. Aman is second to the right of Farookh. Chotu is second to the right of Babu. Farookh is third to the right of Babu. Guna is not an immediate neighbour of Farookh. Who is second to the right of Aman?",
@@ -33957,6 +35846,49 @@
     ],
     "e_hi": "फ़ारूख को स्थान 0 पर रखें और बाईं ओर (दक्षिणावर्त) गिनें। दीपू = 2, अमन = 6, हरि = 5, बाबू = 3, छोटू = 1। गुना फ़ारूख का पड़ोसी नहीं है, अतः गुना = 4 और एहसान = 7। अमन (6) के दूसरे दाएँ स्थान 4 पर गुना है।",
     "tr": "hi"
+   },
+   {
+    "id": "pyq-cf43a2f028bf",
+    "d": 1,
+    "q_en": "The symbol of a battery is:",
+    "o_en": [
+     "a rectangle with arrows",
+     "several cells joined together",
+     "a circle with a dot",
+     "one long and one short line"
+    ],
+    "a": 1,
+    "e_en": "A battery is a combination of two or more cells, so its circuit symbol is several cells joined together. A single cell is shown by one long and one short line.",
+    "q_hi": "बैटरी का प्रतीक _____ है।",
+    "o_hi": [
+     "तीरों वाला एक आयत",
+     "एक साथ जुड़े हुए कई सेल",
+     "बिंदु वाला एक वृत्त",
+     "एक लंबी और एक छोटी रेखा"
+    ],
+    "e_hi": "बैटरी दो या अधिक सेलों का संयोजन होती है, इसलिए इसका परिपथ चिह्न कई सेलों को जोड़कर बनाया जाता है। एकल सेल को एक लंबी और एक छोटी रेखा से दर्शाया जाता है।",
+    "tr": "hi"
+   },
+   {
+    "id": "pyq-cf74124decaf",
+    "d": 2,
+    "q_hi": "यदि किसी संख्या का 20%, 96 में जोड़ा जाए, तो परिणाम वही संख्या होगी। उसी संख्या का 80%, _____ है।",
+    "o_hi": [
+     "96",
+     "116",
+     "126",
+     "106"
+    ],
+    "q_en": "If 20% of a number is added to 96, then the result is the same number. 80% of the same number is:",
+    "o_en": [
+     "96",
+     "116",
+     "126",
+     "106"
+    ],
+    "a": 0,
+    "e_en": "Let the number be N. 0.2N + 96 = N, so 0.8N = 96. Hence 80% of the number = 96. So the answer is 96.",
+    "e_hi": "माना संख्या N है। 0.2N + 96 = N, अतः 0.8N = 96। इसलिए संख्या का 80% = 96। अतः उत्तर 96 है।"
    },
    {
     "id": "pyq-cf77698d71af",
@@ -34081,6 +36013,27 @@
     "tr": "en"
    },
    {
+    "id": "pyq-d99811b58fb7",
+    "d": 2,
+    "q_hi": "2 Ω, 3 Ω और 6 Ω के तीन प्रतिरोधक समांतर क्रम में जुड़े हुए हैं। संयोजन का तुल्य प्रतिरोध _____ है।",
+    "o_hi": [
+     "3 Ω",
+     "1 Ω",
+     "11 Ω",
+     "6 Ω"
+    ],
+    "q_en": "Three resistors of 2 Ω, 3 Ω, and 6 Ω are connected in parallel. The equivalent resistance of the combination is:",
+    "o_en": [
+     "3 Ω",
+     "1 Ω",
+     "11 Ω",
+     "6 Ω"
+    ],
+    "a": 1,
+    "e_en": "1/R = 1/2 + 1/3 + 1/6 = (3 + 2 + 1)/6 = 1. So R = 1 Ω.",
+    "e_hi": "1/R = 1/2 + 1/3 + 1/6 = (3 + 2 + 1)/6 = 1। अतः R = 1 Ω।"
+   },
+   {
     "id": "pyq-d99a82fbd065",
     "d": 2,
     "q_en": "A certain number of people are sitting in a row, facing the north. A sits fourth to the left of C and seventh to the left of B. B sits fifth to the left of D. There is only one person sitting between D and E. No person sits to the right of E. If no other person is sitting in the row, what is the total number of persons seated?",
@@ -34172,6 +36125,27 @@
     "e_hi": "विषम-सम-सम क्रम खोजें: 1-8-6, 1-8-4, 7-2-6 और 9-8-4. अन्य शर्त पूरी नहीं करते (जैसे 1-6-9, 9-6-5). अतः उत्तर 4 है."
    },
    {
+    "id": "pyq-de011433ab8f",
+    "d": 2,
+    "q_hi": "एक विद्यार्थी दूर रखी वस्तुओं को स्पष्ट रूप से नहीं देख सकता, लेकिन आराम से किताब पढ़ सकता है। आँख में _____ दोष है।",
+    "o_hi": [
+     "निकटदृष्टिता (myopia)",
+     "दृष्टिवैषम्य (astigmatism)",
+     "दूरदृष्टिता (hypermetropia)",
+     "जरा दूरदर्शिता (presbyopia)"
+    ],
+    "q_en": "A student cannot clearly see objects placed at a distance but can read a book comfortably. The defect in the eye is:",
+    "o_en": [
+     "myopia",
+     "astigmatism",
+     "hypermetropia",
+     "presbyopia"
+    ],
+    "a": 0,
+    "e_en": "Seeing near objects clearly but not distant ones is myopia (short-sightedness). It is corrected with a concave lens. Hypermetropia is the opposite defect.",
+    "e_hi": "पास की वस्तुएँ साफ़ दिखना पर दूर की न दिखना निकट दृष्टि दोष (मायोपिया) है। इसे अवतल लेंस से ठीक किया जाता है। दीर्घ दृष्टि दोष इसका उल्टा है।"
+   },
+   {
     "id": "pyq-de2329e845da",
     "d": 3,
     "q_en": "In a row of people all facing north, Rikshit is 31st from the right end and Palak is 32nd from the right end. The number of people between Palak and Rikshit is same as the number of people between Palak and Huma. If Huma is 10th from the left end of the row, how many people are there in the row?",
@@ -34192,6 +36166,19 @@
     ],
     "e_hi": "रिक्शित (31वाँ) और पलक (दाएँ से 32वीं) साथ-साथ हैं, अतः बीच में शून्य व्यक्ति। इसलिए हुमा भी पलक के ठीक बगल में, अर्थात दाएँ से 33वीं है। हुमा बाएँ से 10वीं है, अतः कुल = 33 + 10 − 1 = 42।",
     "tr": "hi"
+   },
+   {
+    "id": "pyq-de6dca8d67c1",
+    "d": 3,
+    "q_en": "_____ and UNICEF India signed a Statement of Intent (SOL) based on the Sustainable Development Goals (SDGs) focused on children in April 2022.",
+    "o_en": [
+     "National Commission for Women",
+     "NITI Aayog",
+     "Central Vigilance Commission",
+     "Ministry of Home Affairs"
+    ],
+    "a": 1,
+    "e_en": "NITI Aayog and UNICEF India signed a Statement of Intent on SDGs for children in April 2022. The answer is B (NITI Aayog)."
    },
    {
     "id": "pyq-e00e8433cea4",
@@ -34229,6 +36216,19 @@
     "e_en": "The series has 21 terms. The 15th from the right end is the 21 − 15 + 1 = 7th term from the left (3). The 6th term to its right is the 13th term from the left, which is N."
    },
    {
+    "id": "pyq-e0b7b6b64628",
+    "d": 2,
+    "q_en": "Find the missing term (?) in the alphabetical series : AC, DG, HL, ? , SY, ...",
+    "o_en": [
+     "NQ",
+     "NR",
+     "MQ",
+     "MR"
+    ],
+    "a": 3,
+    "e_en": "The first letters are A, D, H, M, S (the gaps are 3, 4, 5, 6) and the second letters are C, G, L, R, Y (the gaps are 4, 5, 6, 7). So ? = MR. The answer is D (MR)."
+   },
+   {
     "id": "pyq-e154fdd35f60",
     "d": 2,
     "q_hi": "सात व्यक्ति B, C, D, O, P, Q और R एक गोल मेज के परित: मेज के केंद्र की ओर अभिमुख होकर बैठे हैं। Q के बाईं ओर से तीसरे स्थान पर P बैठा है। Q के दाईं ओर से गणना करने पर, Q और B के बीच केवल एक व्यक्ति बैठा है। O के बाईं ओर से गणना करने पर, O और C के बीच केवल दो व्यक्ति बैठे हैं। D, O का निकटतम पड़ोसी है। R के दाईं ओर तीसरे स्थान पर कौन बैठा है?",
@@ -34249,6 +36249,40 @@
     ],
     "e_en": "Place Q at 0, going left as +: P is 3rd to the left (3), B is 2nd to the right (−2 = 5). C is 3rd to the left of O. Only O = 1 works, giving C = 4, D (neighbour of O) = 2, R = 6. Order clockwise-left: Q, O, D, P, C, B, R. Third to the right of R is P.",
     "tr": "en"
+   },
+   {
+    "id": "pyq-e5225127fe22",
+    "d": 2,
+    "q_hi": "यदि किसी संख्या का 20 प्रतिशत 60 में जोड़ा जाता है, तो परिणाम वही संख्या होती है। उसी संख्या का 70 प्रतिशत _____ है।",
+    "o_hi": [
+     "72.5",
+     "82.5",
+     "62.5",
+     "52.5"
+    ],
+    "q_en": "If 20% of a number is added to 60, then the result is the same number. 70% of the same number is:",
+    "o_en": [
+     "72.5",
+     "82.5",
+     "62.5",
+     "52.5"
+    ],
+    "a": 3,
+    "e_en": "x = 0.2x + 60, so 0.8x = 60 and x = 75. 70% of 75 = 52.5.",
+    "e_hi": "x = 0.2x + 60, अतः 0.8x = 60 और x = 75. 75 का 70% = 52.5."
+   },
+   {
+    "id": "pyq-e6436f1d146f",
+    "d": 2,
+    "q_en": "Find the value of √(30 - √(30 - √(30 - √(30 - ...)))) = ?",
+    "o_en": [
+     "5",
+     "√30",
+     "5.4",
+     "6"
+    ],
+    "a": 0,
+    "e_en": "Let x = √(30 - x). Then x² + x - 30 = 0, so x = 5 (positive root). The answer is A (5)."
    },
    {
     "id": "pyq-e65439444168",
@@ -34321,6 +36355,19 @@
     "tr": "hi"
    },
    {
+    "id": "pyq-e94518be82fe",
+    "d": 2,
+    "q_en": "If the length of a rectangular solar panel having an area of 110 m² is 10% more than its breadth, then what will be the breadth?",
+    "o_en": [
+     "110 m",
+     "10 m",
+     "20√3 m",
+     "10√3 m"
+    ],
+    "a": 1,
+    "e_en": "Let breadth = b, then length = 1.1b. Area: 1.1b² = 110, so b² = 100 and b = 10 m. The answer is B (10 m)."
+   },
+   {
     "id": "pyq-e9dab2f7e5a3",
     "d": 3,
     "q_hi": "यह प्रश्न नीचे दी गई तीन अंकों वाली पाँच संख्याओं पर आधारित है। (बाएं) 993 281 995 257 599 (दाएं) (उदाहरण: 697 – पहला अंक = 6, दूसरा अंक = 9 और तीसरा अंक = 7) (नोट: सभी संक्रियाएँ बाएं से दाएं की जानी हैं) यदि सबसे बड़ी संख्या के तीसरे अंक को सबसे छोटी संख्या के पहले अंक में जोड़ा जाए, तो परिणाम क्या होगा?",
@@ -34341,6 +36388,19 @@
     ],
     "e_en": "Largest number is 995; its 3rd digit is 5. Smallest number is 257; its 1st digit is 2. Sum = 5 + 2 = 7. So the answer is 7.",
     "tr": "en"
+   },
+   {
+    "id": "pyq-ecf360ed42fb",
+    "d": 1,
+    "q_en": "A convex mirror is made from a part of the surface of a sphere of radius 10.0 cm. Its principal focus will be at a distance of _____ from its pole.",
+    "o_en": [
+     "5.0 cm",
+     "40.0 cm",
+     "10.0 cm",
+     "20.0 cm"
+    ],
+    "a": 0,
+    "e_en": "For a spherical mirror the focal length is half the radius of curvature: f = R/2 = 10/2 = 5.0 cm."
    },
    {
     "id": "pyq-ed95b2e8a7eb",
@@ -34585,6 +36645,27 @@
     "e_hi": "जिन सम अंकों के दोनों ओर विषम अंक हैं: 2 (1 2 7), 8 (1 8 9), 6 (9 6 7) और 6 (9 6 3)। कुल = 4।"
    },
    {
+    "id": "pyq-f3bea05174a2",
+    "d": 1,
+    "q_hi": "कंचन अपनी आय का 60% खर्च करती है। यदि वह ₹90,000 बचाती है, तो उसकी आय (₹ में) _____ है।",
+    "o_hi": [
+     "2,24,000",
+     "2,25,000",
+     "54,000",
+     "2,26,000"
+    ],
+    "q_en": "Kanchan spends 60% of her income. If she saves ₹90,000, then her income (in ₹) is:",
+    "o_en": [
+     "2,24,000",
+     "2,25,000",
+     "54,000",
+     "2,26,000"
+    ],
+    "a": 1,
+    "e_en": "Savings = 100% − 60% = 40% of income = 90,000. Income = 90,000 ÷ 0.4 = 2,25,000. So the answer is ₹2,25,000.",
+    "e_hi": "बचत = आय का 100% − 60% = 40% = 90,000। आय = 90,000 ÷ 0.4 = 2,25,000। अतः उत्तर ₹2,25,000 है।"
+   },
+   {
     "id": "pyq-f3f769dbdb10",
     "d": 3,
     "q_en": "Some students are sitting in a row facing North. Their location is subject to the following conditions: 1. B sits immediate next to both G and D. 2. H sits third to the left of B. H sits second to the right of A. 3. C sits immediate next to both H and G. 4. A and F are sitting at the extreme ends of the row, and F sits second to the right of B. How many students are there in the row ?",
@@ -34617,6 +36698,28 @@
      "R"
     ],
     "e_en": "Taking clockwise as left with C = 0: B (immediate right of C) = 6, A = 3 (three between A and C counting from C's right), Q = 2 (two between Q and B counting from Q's right). S = 5, R = 4 (R immediate right of S), leaving D = 1. Fourth to the right of D is position 4, which is R.",
+    "tr": "en"
+   },
+   {
+    "id": "pyq-f729c24b59ac",
+    "d": 2,
+    "q_hi": "दूसरा चीन-मध्य एशिया शिखर सम्मेलन 16-18 जून 2025 को _____ में आयोजित हुआ।",
+    "o_hi": [
+     "ताशकंद, उज्बेकिस्तान",
+     "अस्ताना, कजाकिस्तान",
+     "उरुमकी, चीन",
+     "बिश्केक, किर्गिस्तान"
+    ],
+    "a": 1,
+    "e_hi": "दूसरा चीन-मध्य एशिया शिखर सम्मेलन जून 2025 में कज़ाखस्तान के अस्ताना में हुआ; पहला सम्मेलन 2023 में चीन के शीआन में हुआ था।",
+    "q_en": "The second China-Central Asia Summit was held on 16-18 June 2025 in _____",
+    "o_en": [
+     "Tashkent, Uzbekistan",
+     "Astana, Kazakhstan",
+     "Urumqi, China",
+     "Bishkek, Kyrgyzstan"
+    ],
+    "e_en": "The second China-Central Asia Summit was held in Astana, Kazakhstan in June 2025; the first was held in Xi'an, China in 2023.",
     "tr": "en"
    },
    {
@@ -34728,6 +36831,41 @@
     "tr": "hi"
    },
    {
+    "id": "pyq-fd0446002011",
+    "d": 3,
+    "q_en": "If (sin θ + cos θ)/(sin θ - cos θ) = (√3 - 1)/(√3 + 1), then the angle θ is",
+    "o_en": [
+     "45°",
+     "90°",
+     "240°",
+     "300°"
+    ],
+    "a": 3,
+    "e_en": "(tan θ + 1)/(tan θ - 1) = (√3 - 1)/(√3 + 1) gives (t + 1)(√3 + 1) = (t - 1)(√3 - 1), so 2t = -2√3 and tan θ = -√3. Of the options, θ = 300° has tan = -√3. The answer is D (300°)."
+   },
+   {
+    "id": "pyq-fe99a5fa5574",
+    "d": 3,
+    "q_hi": "रमन की आय ₹49,000 है। वह अपनी आय का 27.5% बचाता है। यदि उसकी आय में 34% की वृद्धि होती है और व्यय में 20% की वृद्धि होती है, तो उसकी बचत में _____ होगी।",
+    "o_hi": [
+     "₹9,556 की कमी",
+     "₹9,555 की वृद्धि",
+     "₹9,559 की वृद्धि",
+     "₹9,550 की कमी"
+    ],
+    "a": 1,
+    "e_hi": "बचत = 49,000 का 27.5% = 13,475; व्यय = 35,525। नई आय = 49,000 × 1.34 = 65,660; नया व्यय = 35,525 × 1.2 = 42,630। नई बचत = 23,030। परिवर्तन = 23,030 − 13,475 = 9,555 की वृद्धि।",
+    "q_en": "Raman's income is ₹49,000. He saves 27.5% of his income. If his income increases by 34% and his expenditure increases by 20%, then his savings will _____.",
+    "o_en": [
+     "decrease by ₹9,556",
+     "increase by ₹9,555",
+     "increase by ₹9,559",
+     "decrease by ₹9,550"
+    ],
+    "e_en": "Savings = 27.5% of 49,000 = 13,475; expenditure = 35,525. New income = 49,000 × 1.34 = 65,660; new expenditure = 35,525 × 1.2 = 42,630. New savings = 23,030. Change = 23,030 − 13,475 = 9,555, an increase.",
+    "tr": "en"
+   },
+   {
     "id": "pyq-fedce8806290",
     "d": 3,
     "q_en": "Seven people, B, D, E, F, P, Q and R, are sitting in a row, facing north. No one sits to the left of E. Only four people sit between E and R. Only three people sit to the right of D. F sits to the immediate left of B. P is not an immediate neighbour of D. Who sits third to the left of P?",
@@ -34748,6 +36886,19 @@
     ],
     "e_hi": "E सबसे बाएँ (1st)। R 6वें स्थान पर (बीच में चार)। D 4थे पर (दाएँ तीन)। F-B को 2nd-3rd मिलते हैं। P, D का पड़ोसी (5th) नहीं हो सकता, अतः P 7th और Q 5th। P के बाएँ तीसरा 4th स्थान, यानी D।",
     "tr": "hi"
+   },
+   {
+    "id": "pyq-ff79f362ef31",
+    "d": 2,
+    "q_en": "The value of (sin 23°)/(cos 67°)+(cos 71°)/(sin 19°) is:",
+    "o_en": [
+     "1",
+     "3",
+     "2",
+     "0"
+    ],
+    "a": 2,
+    "e_en": "cos 67° = sin 23° and sin 19° = cos 71°, so each fraction equals 1. Sum = 2. The answer is C (2)."
    }
   ],
   "withdrawn": []
