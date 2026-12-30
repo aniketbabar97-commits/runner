@@ -1,5 +1,5 @@
 {
- "version": 202612301358,
+ "version": 202612301704,
  "fixes": [
   {
    "id": "caauto-00048",
@@ -36902,5 +36902,10 @@
    }
   ],
   "withdrawn": []
+ },
+ "access": {
+  "lock": true,
+  "papers": 1,
+  "questions": 10
  }
 }
